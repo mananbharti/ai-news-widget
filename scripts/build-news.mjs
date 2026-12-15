@@ -13,7 +13,7 @@ const NEWSLETTERS = [
   { name: "Evolving AI", match: /evolving/i },
 ];
 // Bump when the ranking or writing instructions change, so the next run ranks again even with no new issues.
-const RULES = 5;
+const RULES = 6;
 const DAYS = 3, MAX_ISSUES = 14, PER_ISSUE = 18, KEEP = 12, OUT = "news.json";
 const SKIP_HOST = /(^|\.)(beehiiv\.com|instagram\.com|facebook\.com|x\.com|twitter\.com|linkedin\.com|threads\.net|tiktok\.com|youtube\.com\/@|technology\.io|evolvingai\.io|uncoverai\.co|theaifield\.com|typeform\.com|google\.com\/forms|forms\.gle|apple\.com\/app-store|apps\.apple\.com|play\.google\.com|bit\.ly|sparkloop\.app|beehiiv\.net)$/i;
 const SKIP_TEXT = /^(read more|read online|view online|subscribe|sign up|unsubscribe|here|this|link|sponsor|advertise|learn more|try it|get started|click here)$/i;
@@ -128,19 +128,26 @@ async function rank(cands, key) {
 Below are story links from newsletter issues. Each line: #id [newsletter, age] link text :: context.
 Pick the ${KEEP} most important, surprising or impactful DISTINCT stories. Several newsletters often cover the same event: give it ONCE, with its best id in "id" and every other id about the same news in "also", even when the newsletters word it differently. Never list the same news twice. Closely related news of one day (one company's launches, one wave of outages) may be merged into one story.
 Prefer big AI launches, major company moves, research breakthroughs, security incidents and big money or policy news. Skip ads, sponsors, tool lists, tutorials, polls and self-promotion. Newer wins when importance is equal.
-Return JSON only: {"top":[{"id":number,"also":[numbers],"score":1-100}]} from biggest to smallest.
+For each pick also give "event": one plain sentence naming the single news event, and "key": a short lowercase key for that event (company-product-action, e.g. "openai-gpt-6.3-astra-launch"). Two picks must never share an event.
+Return JSON only: {"top":[{"id":number,"also":[numbers],"event":"","key":"","score":1-100}]} from biggest to smallest.
 
 ${list}`, 1500);
   if (!Array.isArray(step1.top)) throw new Error("Gemini step 1 has no top list");
-  const picked = [], used = new Set();
+  // Merge picks that Gemini names as the same event (same key, or the same main link), keeping the higher one.
+  const picked = [], used = new Set(), byKey = new Map();
+  const norm = k => String(k || "").toLowerCase().replace(/[^a-z0-9.]+/g, "-").replace(/^-|-$/g, "");
   for (const t of step1.top) {
-    const c = cands[t.id]; if (!c || used.has(t.id)) continue;
-    const also = (Array.isArray(t.also) ? t.also : []).map(i => cands[i]).filter(x => x && !used.has(cands.indexOf(x)) && x !== c);
-    [t.id, ...also.map(x => cands.indexOf(x))].forEach(i => used.add(i));
-    picked.push({ c, also, score: Math.max(1, Math.min(100, Math.round(+t.score || 50))) });
+    const c = cands[t.id]; if (!c) continue;
+    const ids = [t.id, ...(Array.isArray(t.also) ? t.also : [])].filter(i => cands[i] && !used.has(i));
+    const key = norm(t.key) || "id" + t.id, same = byKey.get(key);
+    if (same) { ids.forEach(i => { used.add(i); if (cands[i] !== same.c && !same.also.includes(cands[i])) same.also.push(cands[i]); }); continue; }
+    if (used.has(t.id)) continue;
+    ids.forEach(i => used.add(i));
+    const p = { c, also: ids.slice(1).map(i => cands[i]), event: clean(t.event), key, score: Math.max(1, Math.min(100, Math.round(+t.score || 50))) };
+    byKey.set(key, p); picked.push(p);
   }
-  const texts = picked.map((p, i) => `=== STORY ${i}\n` + [p.c, ...p.also].map(x => `[${x.newsletter}] ${x.anchor}\n${x.section}`).join("\n---\n").slice(0, 5000)).join("\n\n");
-  const step2 = await gemini(model, key, `For each STORY below, written from newsletter text, write:
+  const texts = picked.map((p, i) => `=== STORY ${i}\nEVENT: ${p.event || p.c.anchor}\n` + [p.c, ...p.also].map(x => `[${x.newsletter}] ${x.anchor}\n${x.section}`).join("\n---\n").slice(0, 5000)).join("\n\n");
+  const step2 = await gemini(model, key, `For each STORY below, written from newsletter text, write about its EVENT only. The text around it may mention other news: leave that out, and never join two news items in one headline.
 - "headline": clear, punchy, factual, max 80 characters
 - "short": the same news for a tiny phone widget, max 42 characters, still specific (name the company or product)
 - "why": why it matters, max 90 characters
