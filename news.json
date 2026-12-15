@@ -1,9 +1,55 @@
 {
- "updated": 1797350218513,
+ "updated": 1797351078591,
  "ranked": false,
  "model": null,
- "input": "aab23fbe45517bed",
+ "input": "2819d66f5a45eaaa",
  "stories": [
+  {
+   "id": "d508b7de7adced7d",
+   "title": "OpenAI Just Launched Skydive: You Talk, ChatGPT Clicks",
+   "short": "",
+   "why": "OpenAI just launched Skydive, which lets ChatGPT click, type and move through your Mac while you talk to it",
+   "source": "The AI Field",
+   "site": "openai.com",
+   "url": "https://openai.com/index/meet-skydive/",
+   "at": 1797343913000,
+   "score": 0,
+   "body": [
+    "OpenAI just launched Skydive, which lets ChatGPT click, type and move through your Mac while you talk to it. Plus, Google's new Gemini agent runs errands in the background for free, and Claude can now build live widgets for your phone."
+   ],
+   "image": null,
+   "points": [],
+   "sources": [
+    {
+     "newsletter": "The AI Field",
+     "url": "https://openai.com/index/meet-skydive/",
+     "site": "openai.com"
+    }
+   ]
+  },
+  {
+   "id": "232054869edd5e49",
+   "title": "OpenAI Just Changed Computers Forever",
+   "short": "OpenAI Just Changed Computers Forever",
+   "why": "Watch the on-demand recording",
+   "source": "Evolving AI",
+   "site": "tabs.com",
+   "url": "https://www.tabs.com/webinar/pricing-usage-webinar?_bhiiv=opp_2e39a1b1-df74-4342-b432-eecf9d421750_b9176391&bhcl_id=d958a0c1-777e-4e61-b197-74062e8f9d7d_d95d7b1b-94b4-4a67-81fb-d5773118188c_b36c7fbe-5fa7-4710-a22a-5e8ba1f63919",
+   "at": 1797329928000,
+   "score": 0,
+   "body": [
+    "How AI-Era Pricing Is Reshaping Finance Operations Usage-based and hybrid pricing models are changing how B2B companies generate revenue — and creating new headaches for the finance teams behind them. Tabs co-founder Rebecca Schwartz and PwC Partner Amit Dhir sat down to unpack exactly what that means in practice: how pricing model decisions ripple into revenue recognition, forecasting, and financial ops — and what it takes to scale without piling on manual work. Watch the on-demand recording to get practical frameworks, real-world examples, and a clear path to operationalizing usage-based revenue — including a forward-looking take on how AI will reshape financial workflows."
+   ],
+   "image": null,
+   "points": [],
+   "sources": [
+    {
+     "newsletter": "Evolving AI",
+     "url": "https://www.tabs.com/webinar/pricing-usage-webinar?_bhiiv=opp_2e39a1b1-df74-4342-b432-eecf9d421750_b9176391&bhcl_id=d958a0c1-777e-4e61-b197-74062e8f9d7d_d95d7b1b-94b4-4a67-81fb-d5773118188c_b36c7fbe-5fa7-4710-a22a-5e8ba1f63919",
+     "site": "tabs.com"
+    }
+   ]
+  },
   {
    "id": "bc6220c6ca2c3c97",
    "title": "Meta's secret plan to cut up 20M books for AI",
@@ -28,6 +74,29 @@
    ]
   },
   {
+   "id": "219bc5efa8a9138e",
+   "title": "Amodei just said \"We don't know how AI works\"",
+   "short": "Amodei just said \"We don't know how AI works\"",
+   "why": "‘we built it, but we can't fully explain it.’",
+   "source": "Uncovering AI",
+   "site": "qz.com",
+   "url": "https://qz.com/anthropic-amodei-nobody-knows-ai-models-work-121426",
+   "at": 1797267229000,
+   "score": 0,
+   "body": [
+    "My fellow AI explorers The G20 rolled into Doral this weekend, practically in my backyard. Half of AI's power players were 20 minutes from my desk, and the biggest headline didn't come from a summit stage."
+   ],
+   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/576a406d-8f75-4606-8e62-aa8996d32938/Uncovering_AI__1_.png?t=1705765619",
+   "points": [],
+   "sources": [
+    {
+     "newsletter": "Uncovering AI",
+     "url": "https://qz.com/anthropic-amodei-nobody-knows-ai-models-work-121426",
+     "site": "qz.com"
+    }
+   ]
+  },
+  {
    "id": "818623021e348743",
    "title": "Anthropic's CEO on 60 Minutes: \"We don't know how they work\"",
    "short": "",
@@ -47,6 +116,29 @@
      "newsletter": "The AI Field",
      "url": "https://www.youtube.com/watch?v=S3NO9K2mSmU",
      "site": "youtube.com"
+    }
+   ]
+  },
+  {
+   "id": "2b8e0a4fe8bda259",
+   "title": "Two firms said no to Trump's AI promenade",
+   "short": "Two firms said no to Trump's AI promenade",
+   "why": "a chatbot image almost became a national monument",
+   "source": "Uncovering AI",
+   "site": "edition.cnn.com",
+   "url": "https://edition.cnn.com/2026/12/11/politics/trump-lincoln-promenade-ai",
+   "at": 1797114795000,
+   "score": 0,
+   "body": [
+    "My fellow AI explorers This week a chatbot image almost became a national monument. Almost. The renderings looked great on a phone screen. Then real architects zoomed in, found cars driving the wrong way, and politely showed themselves out. It's the most 2026 sentence I've written all year. This week, we'll deep dive into what happens when AI-generated images meet the real world."
+   ],
+   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/576a406d-8f75-4606-8e62-aa8996d32938/Uncovering_AI__1_.png?t=1705765619",
+   "points": [],
+   "sources": [
+    {
+     "newsletter": "Uncovering AI",
+     "url": "https://edition.cnn.com/2026/12/11/politics/trump-lincoln-promenade-ai",
+     "site": "edition.cnn.com"
     }
    ]
   }
