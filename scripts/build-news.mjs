@@ -12,6 +12,8 @@ const NEWSLETTERS = [
   { name: "Technology", match: /technology-newsletter|technology news/i },
   { name: "Evolving AI", match: /evolving/i },
 ];
+// Bump when the ranking or writing instructions change, so the next run ranks again even with no new issues.
+const RULES = 3;
 const DAYS = 3, MAX_ISSUES = 14, PER_ISSUE = 18, KEEP = 12, OUT = "news.json";
 const SKIP_HOST = /(^|\.)(beehiiv\.com|instagram\.com|facebook\.com|x\.com|twitter\.com|linkedin\.com|threads\.net|tiktok\.com|youtube\.com\/@|technology\.io|evolvingai\.io|uncoverai\.co|theaifield\.com|typeform\.com|google\.com\/forms|forms\.gle|apple\.com\/app-store|apps\.apple\.com|play\.google\.com|bit\.ly|sparkloop\.app|beehiiv\.net)$/i;
 const SKIP_TEXT = /^(read more|read online|view online|subscribe|sign up|unsubscribe|here|this|link|sponsor|advertise|learn more|try it|get started|click here)$/i;
@@ -155,7 +157,7 @@ async function main() {
   const issues = process.env.ISSUES_FILE ? JSON.parse(readFileSync(process.env.ISSUES_FILE, "utf8")) : await readIssues();
   const cands = [];
   for (const issue of issues.sort((a, b) => b.at - a.at)) for (const s of storiesFrom(issue)) if (!cands.some(c => c.url === s.url)) cands.push({ ...s, newsletter: issue.newsletter, subject: issue.subject, at: issue.at });
-  const input = sha(cands.map(c => c.url).join("|"));
+  const input = sha(RULES + "|" + cands.map(c => c.url).join("|"));
   const old = existsSync(OUT) ? JSON.parse(readFileSync(OUT, "utf8")) : null;
   if (old && old.input === input && old.ranked) { console.log("No new stories; news.json kept."); return; }
 
