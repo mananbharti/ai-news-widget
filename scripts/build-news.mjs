@@ -185,7 +185,14 @@ async function main() {
   for (const issue of issues.sort((a, b) => b.at - a.at)) for (const s of storiesFrom(issue)) if (!cands.some(c => c.url === s.url)) cands.push({ ...s, newsletter: issue.newsletter, subject: issue.subject, at: issue.at });
   const input = sha(RULES + "|" + cands.map(c => c.url).join("|"));
   const old = existsSync(OUT) ? JSON.parse(readFileSync(OUT, "utf8")) : null;
-  if (old && old.input === input && old.ranked) { console.log("No new stories; news.json kept."); return; }
+  // Today's news leads, every run: stories from the last FRESH_H hours first (by rank), older ones after.
+  const fresh = s => Date.now() - s.at < FRESH_H * 3600000;
+  const order = list => [...list.filter(fresh), ...list.filter(s => !fresh(s))];
+  const keep = extra => {
+    const next = { ...old, stories: order(old.stories), ...extra };
+    if (JSON.stringify(next.stories) !== JSON.stringify(old.stories) || extra) writeFileSync(OUT, JSON.stringify(next, null, 1) + "\n");
+  };
+  if (old && old.input === input && old.ranked) { keep(); console.log("No new stories; news.json kept, today's first."); return; }
 
   let result = null, ranked = false, error = null;
   if (process.env.GEMINI_API_KEY && cands.length) {
@@ -193,7 +200,7 @@ async function main() {
   }
   // A failed ranking keeps the last good one, and notes the error for the next look.
   if (!ranked && old && old.ranked && old.stories && old.stories.length) {
-    writeFileSync(OUT, JSON.stringify({ ...old, lastError: error, lastErrorAt: Date.now() }, null, 1) + "\n");
+    keep({ lastError: error, lastErrorAt: Date.now() });
     console.log("Kept the last ranked news.json.");
     return;
   }
@@ -202,9 +209,7 @@ async function main() {
     const leads = []; for (const c of cands) if (!leads.some(l => l.subject === c.subject)) leads.push(c);
     result = { model: null, stories: leads.map(c => ({ ...c, title: c.subject || c.anchor, why: c.subject ? c.anchor : "", score: 0 })) };
   }
-  const fresh = s => Date.now() - s.at < FRESH_H * 3600000;
-  const ordered = [...result.stories.filter(fresh), ...result.stories.filter(s => !fresh(s))];
-  const stories = ordered.slice(0, KEEP).map(s => {
+  const stories = order(result.stories).slice(0, KEEP).map(s => {
     const title = clean(s.title), short = clean(s.short);
     return { id: sha(s.url), title, short: short && short.length <= 48 ? short : title.length <= 48 ? title : "", why: clean(s.why), source: s.newsletter, site: s.host, url: s.url, at: s.at, score: s.score,
       body: s.body && s.body.length ? s.body : leadOf(s.section), image: s.image || (s.also || []).map(x => x.image).find(Boolean) || null, points: s.points || [], sources: s.sources || [{ newsletter: s.newsletter, url: s.url, site: s.host }] };
