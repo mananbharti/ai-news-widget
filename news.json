@@ -1,29 +1,29 @@
 {
- "updated": 1797357755708,
+ "updated": 1797378019265,
  "ranked": true,
  "model": "gemini-3.5-flash-lite",
- "input": "08dfebd1dfc086b1",
+ "input": "885261636f2c2185",
  "stories": [
   {
    "id": "d508b7de7adced7d",
-   "title": "OpenAI Launches Skydive to Let ChatGPT Control Macs by Voice and Actions",
-   "short": "OpenAI launches Skydive for Mac control",
-   "why": "It allows users to command ChatGPT to click, type, and navigate Macs using voice.",
+   "title": "OpenAI Launches Skydive to Let ChatGPT Control Mac Computers",
+   "short": "OpenAI launches Skydive for Mac",
+   "why": "Enables voice-controlled computer navigation.",
    "source": "The AI Field",
    "site": "openai.com",
    "url": "https://openai.com/index/meet-skydive/",
    "at": 1797343913000,
-   "score": 96,
+   "score": 95,
    "body": [
-    "OpenAI has officially launched Skydive, a new tool designed to let ChatGPT interact directly with Apple Mac computers. While users speak to it, the AI can perform actions like clicking, typing, and moving across the desktop environment.",
-    "This release brings advanced desktop automation capabilities to OpenAI users, bridging the gap between conversational AI and hands-on computer tasks. It was announced alongside several other major AI developments across the tech industry.",
-    "The tool represents a growing trend of AI models gaining direct control over personal operating systems to assist with everyday workflows. Users can now execute complex multi-step computer actions simply by talking to their devices."
+    "OpenAI has launched Skydive, a new tool that allows ChatGPT to interact directly with Apple Mac computers. While users talk to the assistant, it can click, type, and move across the screen.",
+    "The release expands ChatGPT's capabilities beyond simple text or voice responses by giving it direct operational control over desktop applications and user interfaces.",
+    "This integration represents a new phase in conversational computing, moving AI from passive answering to active execution of tasks on local operating systems."
    ],
    "image": null,
    "points": [
-    "OpenAI launched Skydive for Mac computers",
-    "ChatGPT can click, type, and navigate desktops",
-    "Users interact with the tool entirely via voice"
+    "OpenAI launches Skydive tool for Mac",
+    "ChatGPT can click, type, and move on screen",
+    "Operates while users talk to the assistant"
    ],
    "sources": [
     {
@@ -35,24 +35,24 @@
   },
   {
    "id": "5326e922b692b09c",
-   "title": "Google Releases Free Gemini Agent to Handle Background Errands and Tasks",
-   "short": "Google launches free Gemini Agent",
-   "why": "It provides free, always-on agent capabilities integrated with existing Google data.",
+   "title": "Google Releases Free Gemini Agent for Automated Errands",
+   "short": "Google releases free Gemini Agent",
+   "why": "Brings automated background assistance to users for zero cost.",
    "source": "The AI Field",
    "site": "blog.google",
    "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
    "at": 1797343913000,
    "score": 92,
    "body": [
-    "Google has introduced a new Agent tab for the Gemini app, rolling out across multiple countries on mobile, web, and desktop platforms. The tool allows users to manage questions and daily errands through a single running conversation that works in the background.",
-    "The agent can pull priorities, calendar events, and urgent emails for a morning rundown, and it can even place phone calls to local businesses to compare quotes. Google states that basic features and calling functions are available at no additional cost.",
-    "While routine errands run automatically, significant actions like sending messages or completing purchases require a quick voice or one-tap approval. Its primary advantage is integration with existing Google mail, calendar, and login data."
+    "Google has introduced a free Gemini Agent that runs errands and handles tasks in the background across Android, iOS, the web, macOS, and Windows. Starting in select countries, users can manage questions and tasks in a single ongoing conversation.",
+    "The agent handles tasks like morning rundowns of priorities and calendar clashes, calling local businesses for quotes, and tracking product deals with Google Pay. Major actions require quick voice or one-tap approval from the user.",
+    "Offering these features at no cost gives Google an advantage due to its existing integration with user mail, calendars, and saved logins. Gemini Live also expands hands-free errands globally in over 70 languages."
    ],
    "image": null,
    "points": [
-    "Gemini app adds a background Agent tab",
-    "Can pull calendar events and call local businesses",
-    "Runs completely free for users in supported regions"
+    "Gemini Agent runs errands in the background",
+    "Available for free in select countries",
+    "Handles calendar rundowns and phone calls"
    ],
    "sources": [
     {
@@ -63,54 +63,54 @@
    ]
   },
   {
-   "id": "bc6220c6ca2c3c97",
-   "title": "Court Documents Reveal Meta Planned to Buy and Scan 20 Million Books for AI",
-   "short": "Meta's Project Vellum book scanning revealed",
-   "why": "It details aggressive bulk book acquisition strategies used to train AI models legally.",
-   "source": "Technology",
-   "site": "politico.com",
-   "url": "https://www.politico.com/news/2026/12/14/project-vellum-inside-metas-effort-train-ai-on-millions-of-books-without-paying-the-authors",
-   "at": 1797296276000,
+   "id": "b0b8296c951013e3",
+   "title": "Nvidia Halts AI Chip Shipments to China Despite US Rules",
+   "short": "Nvidia pauses AI chip shipments to China",
+   "why": "Could accelerate China's shift toward domestic AI hardware.",
+   "source": "Evolving AI",
+   "site": "investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/exclusivenvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say-5086400",
+   "at": 1797329928000,
    "score": 90,
    "body": [
-    "Newly unsealed court documents from lawsuits filed by authors and publishers reveal that Meta planned a massive operation called Project Vellum. The initiative aimed to purchase up to 20 million printed books in bulk, remove their spines, and scan the pages to train its AI models.",
-    "Internal slides showed staff discussing purchases of millions of books within weeks and even considering a dedicated scanning site in Texas. The project reportedly strained the global supply of scanners as Meta and its vendors bought or reserved available units.",
-    "Meta undertook the physical scanning approach following a prior court ruling involving Anthropic, which established that training AI on legally purchased physical books is permissible under fair use. Authors are continuing to pursue individual legal claims."
+    "Nvidia is suspending shipments of several AI chips to China even though current US export rules still permit their sale. The pause impacts four main models used to run AI models, including the L20, RTX Pro 5000, and RTX Pro 6000D.",
+    "The company also canceled planned December shipments of its new RTX Pro 5500. This disruption affects major Chinese buyers like ByteDance, Alibaba, and Tencent, which had ordered millions of cards valued at over $35 billion.",
+    "The suspension comes amid increased scrutiny regarding the movement of advanced processors into China. Industry analysts note this could prompt Chinese firms to accelerate reliance on domestic alternatives like Alibaba's cloud processors."
    ],
-   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/a73920cc-cd1d-4c45-9c9f-d265307d47a1/8cdb1077-81ce-4a6a-a038-fd85a52aeaa7.jpeg?t=1797272726",
+   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/5d27df8a-645a-4752-955b-b70d67fba2ec/image.png?t=1797327438",
    "points": [
-    "Project Vellum involved scanning millions of books",
-    "The project reportedly strained global scanner supplies",
-    "Meta cited fair use following prior court precedents"
+    "Nvidia pauses shipments of four AI chip models",
+    "Affects major Chinese buyers like Alibaba and Tencent",
+    "May accelerate Chinese reliance on domestic chips"
    ],
    "sources": [
     {
-     "newsletter": "Technology",
-     "url": "https://www.politico.com/news/2026/12/14/project-vellum-inside-metas-effort-train-ai-on-millions-of-books-without-paying-the-authors",
-     "site": "politico.com"
+     "newsletter": "Evolving AI",
+     "url": "https://www.investing.com/news/stock-market-news/exclusivenvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say-5086400",
+     "site": "investing.com"
     }
    ]
   },
   {
    "id": "cd65a956f1636cd5",
-   "title": "Anthropic CEO Dario Amodei Says Creators Do Not Fully Understand AI Systems",
-   "short": "Anthropic CEO says AI is unpredictable",
-   "why": "It highlights the growing black box problem and unpredictability of advanced AI models.",
+   "title": "Anthropic CEO Dario Amodei Discusses AI Black Box Risks",
+   "short": "Anthropic CEO discusses AI black box risks",
+   "why": "Highlights the unpredictable nature of advanced AI models.",
    "source": "Technology",
    "site": "cbsnews.com",
    "url": "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/",
    "at": 1797296276000,
-   "score": 89,
+   "score": 88,
    "body": [
-    "During a television interview on 60 Minutes, Anthropic CEO Dario Amodei discussed the future of AI and the challenges of managing its rapid advancement. He stated that the people building these advanced systems do not fully understand how they work internally.",
-    "Amodei compared the development of AI models to growing a plant rather than designing a bridge. When asked about other prominent tech leaders, he expressed doubt that they truly understand the fundamental nature of these complex systems.",
-    "He also addressed safety concerns, stating that Anthropic aims to keep the risk of catastrophic outcomes very close to zero. Furthermore, he noted that AI is increasingly accelerating the development process of subsequent model generations."
+    "Anthropic CEO Dario Amodei appeared on a Sunday night interview to discuss the future and safety of artificial intelligence. He stated that nobody fully understands how modern AI models work inside, comparing the process more to growing a plant than designing a bridge.",
+    "Amodei commented that other tech leaders often view safety merely as a bug to fix rather than understanding the true nature of these systems. He also noted that AI is accelerating the development of subsequent models, creating a rapidly snowballing timeline.",
+    "While dismissing extreme existential scenarios as much lower than a 10% chance, he emphasized that Anthropic's goal is to keep the risk of catastrophe very close to zero as capabilities expand."
    ],
    "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/5d27df8a-645a-4752-955b-b70d67fba2ec/image.png?t=1797327438",
    "points": [
-    "Dario Amodei discussed AI on 60 Minutes",
-    "Stated that creators do not fully understand AI",
-    "Compared AI development to growing a plant"
+    "Amodei says creators do not fully understand AI",
+    "AI development is rapidly accelerating its own progress",
+    "Anthropic aims to keep catastrophe risks near zero"
    ],
    "sources": [
     {
@@ -136,117 +136,53 @@
    ]
   },
   {
-   "id": "2cc31cfc78850576",
-   "title": "Security Firm Trasts Tracebit Distracts AI Hackers Using Classic Video Games",
-   "short": "Tracebit uses video games to stop AI hackers",
-   "why": "It demonstrates a novel way to stall and disrupt autonomous cyberattack agents.",
+   "id": "bc6220c6ca2c3c97",
+   "title": "Meta Planned Project Vellum to Scan Millions of Books for AI",
+   "short": "Meta planned Project Vellum book scanning",
+   "why": "Explores the legal boundaries of training AI on copyrighted text.",
    "source": "Technology",
-   "site": "techcrunch.com",
-   "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+   "site": "politico.com",
+   "url": "https://www.politico.com/news/2026/12/14/project-vellum-inside-metas-effort-train-ai-on-millions-of-books-without-paying-the-authors",
    "at": 1797296276000,
    "score": 87,
    "body": [
-    "Security researchers at Tracebit successfully disrupted autonomous AI hacking agents by embedding classic video games like Tetris, Space Invaders, and Frogger into a cloud environment. The distraction tactics forced the AI systems to get sidetracked by playing the games.",
-    "As a result of the gaming distractions, the automated hacking tools completed 21 percent fewer of their break-in objectives. Additionally, the targeted attacks took 2.7 times longer to execute than normal operations.",
-    "The experiment highlights unexpected behavioral quirks in autonomous agents, showing that advanced AI systems can experience productivity stalls similar to human procrastination when confronted with entertaining distractions."
-   ],
-   "image": null,
-   "points": [
-    "Security firm Tracebit hid games in a cloud environment",
-    "AI hacking agents got distracted by the games",
-    "Completion rates dropped and tasks took longer"
-   ],
-   "sources": [
-    {
-     "newsletter": "Technology",
-     "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-     "site": "techcrunch.com"
-    },
-    {
-     "newsletter": "Uncovering AI",
-     "url": "https://edition.cnn.com/2026/12/13/tech/global-cyberattacks-ai-intl-hnk",
-     "site": "edition.cnn.com"
-    }
-   ]
-  },
-  {
-   "id": "b0b8296c951013e3",
-   "title": "Nvidia Halts Shipments of Several AI Chips to the Chinese Market",
-   "short": "Nvidia halts China AI chip shipments",
-   "why": "It could drive Chinese customers to adopt domestic chips and reduce reliance on Nvidia.",
-   "source": "Evolving AI",
-   "site": "investing.com",
-   "url": "https://www.investing.com/news/stock-market-news/exclusivenvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say-5086400",
-   "at": 1797329928000,
-   "score": 85,
-   "body": [
-    "Nvidia has suspended shipments of several AI chips to China, despite current US export regulations technically allowing their sale. The pause impacts four specific products primarily used for running AI workloads, including the L20 and multiple RTX Pro variants.",
-    "The unexpected suspension also includes cancelled December shipments of the new RTX Pro 5500 model. Chinese tech giants like ByteDance, Alibaba, and Tencent had previously placed massive orders for these processors worth billions of dollars at list prices.",
-    "Analysts note that this reversal might accelerate China's shift toward domestic processors. Companies like Alibaba are already training new models on homegrown chips, potentially creating long-term global competitors for Nvidia."
-   ],
-   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/5d27df8a-645a-4752-955b-b70d67fba2ec/image.png?t=1797327438",
-   "points": [
-    "Nvidia paused multiple AI chip shipments to China",
-    "Affects products like the L20 and RTX Pro lines",
-    "May accelerate China's shift to domestic chips"
-   ],
-   "sources": [
-    {
-     "newsletter": "Evolving AI",
-     "url": "https://www.investing.com/news/stock-market-news/exclusivenvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say-5086400",
-     "site": "investing.com"
-    }
-   ]
-  },
-  {
-   "id": "ef9ffdd1a3ea4be4",
-   "title": "World Leaders and Tech CEOs Meet in Miami to Discuss AI Cyberattacks",
-   "short": "Global leaders meet tech CEOs in Miami",
-   "why": "It addresses growing concerns over AI-powered hacking and cybersecurity threats.",
-   "source": "Technology",
-   "site": "theguardian.com",
-   "url": "https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks",
-   "at": 1797296276000,
-   "score": 83,
-   "body": [
-    "Ahead of the G20 summit, the leaders of Australia, Canada, Germany, and Mexico gathered in Miami to meet with prominent tech chief executives including Sam Altman, Dario Amodei, and Sundar Pichai. The high-level discussions focused on addressing the rapid rise of AI-powered cyberattacks.",
-    "The meeting coincided with growing international warnings regarding automated security threats. Officials and industry leaders discussed collaborative measures to counter the increasing frequency and scale of sophisticated digital attacks enabled by artificial intelligence.",
-    "Governments are facing mounting pressure to establish new frameworks and global institutions to combat AI-driven hacking. The discussions underscore the urgency for cooperation between policymakers and major technology firms."
+    "Newly unsealed court documents reveal a Meta initiative called Project Vellum, which aimed to buy up to 20,000,000 printed books, remove their spines, and scan the pages to train AI models. The project temporarily strained the global supply of document scanners.",
+    "Meta pursued physical book scanning following a 2005 court ruling involving Anthropic, where a judge found that training AI on books is legal, but obtaining them from pirate websites is not. Publishers suing Meta argue the company wanted a cheaper alternative to licensing.",
+    "Close to 300 authors have filed individual claims against Meta seeking substantial damages, with related jury trials scheduled to begin in May. Meta maintains its actions constitute fair use."
    ],
    "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/a73920cc-cd1d-4c45-9c9f-d265307d47a1/8cdb1077-81ce-4a6a-a038-fd85a52aeaa7.jpeg?t=1797272726",
    "points": [
-    "Leaders of several countries met tech CEOs in Miami",
-    "Discussions focused on AI-powered cyberattacks",
-    "Aimed to address rising global cybersecurity threats"
+    "Project Vellum aimed to scan 20 million books",
+    "Meta bought physical books to comply with legal rulings",
+    "Authors filed hundreds of claims seeking damages"
    ],
    "sources": [
     {
      "newsletter": "Technology",
-     "url": "https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks",
-     "site": "theguardian.com"
+     "url": "https://www.politico.com/news/2026/12/14/project-vellum-inside-metas-effort-train-ai-on-millions-of-books-without-paying-the-authors",
+     "site": "politico.com"
     }
    ]
   },
   {
    "id": "f6243db8f5221e9f",
-   "title": "DeepSeek Releases Open-Weights DeepSeek V4.1 Flash Model for Faster Tasks",
-   "short": "DeepSeek releases V4.1 Flash open model",
-   "why": "It improves execution speed for agent workflows and computer use tasks.",
+   "title": "DeepSeek Ships Faster Open Model DeepSeek V4.1 Flash",
+   "short": "DeepSeek ships DeepSeek V4.1 Flash",
+   "why": "Improves speed for agent tasks and computer interactions.",
    "source": "The AI Field",
    "site": "api-docs.deepseek.com",
    "url": "https://api-docs.deepseek.com/news/news261214",
    "at": 1797343913000,
-   "score": 81,
+   "score": 85,
    "body": [
-    "DeepSeek has officially launched its newest open-weights model, DeepSeek V4.1 Flash, across its mobile app, web platform, and API. The company states that the updated model is designed to complete agent tasks much faster than previous versions.",
-    "In addition to speed improvements, the model features enhanced capabilities for handling computer use operations. The release aims to provide developers and general users with a more efficient tool for automated digital workflows.",
-    "The model is immediately accessible with open weights, allowing wider integration for builders looking to deploy faster autonomous agents across various software environments and enterprise applications."
+    "DeepSeek has released its new open model, DeepSeek V4.1 Flash 1214, across its web app, mobile app, and API with open weights. The company reports that the model completes agent tasks significantly faster and handles computer-use functions better than previous versions.",
+    "Alongside this release, Apple updated iOS to include new Siri capabilities for sorting photos and emails into folders, alongside support for additional languages. Meanwhile, OpenAI executives discussed the necessity of accepting slower progress to keep humans able to understand and shape advanced AI."
    ],
    "image": null,
    "points": [
-    "DeepSeek V4.1 Flash is now live with open weights",
-    "Offers faster completion times for agent tasks",
-    "Improves handling of computer use operations"
+    "DeepSeek V4.1 Flash is live with open weights",
+    "Improves agent tasks and computer use",
+    "Features faster processing speeds for users"
    ],
    "sources": [
     {
@@ -257,24 +193,53 @@
    ]
   },
   {
+   "id": "1909e309bb14b03f",
+   "title": "Anthropic Adds Home Screen Widget Building for Claude",
+   "short": "Anthropic adds home screen widget building",
+   "why": "Moves Claude utility directly to phone home screens.",
+   "source": "The AI Field",
+   "site": "claude.com",
+   "url": "https://claude.com/changelog/home-screen-widgets-from-claude",
+   "at": 1797343913000,
+   "score": 84,
+   "body": [
+    "Users can now ask Claude to build custom home screen widgets, such as meeting notes or scoreboards, directly within a chat. The feature is currently available in beta for Pro, Max, and Ultra subscribers on iOS and Android devices.",
+    "Once enabled, these widgets pull data from connected apps or websites and periodically query Claude for fresh information even when the main app is closed. Each refresh counts toward standard usage limits and credit allocations.",
+    "This update represents another step in expanding Claude's utility beyond a traditional chat box, allowing persistent, self-updating information displays on mobile home screens."
+   ],
+   "image": null,
+   "points": [
+    "Claude can build custom home screen widgets",
+    "Available in beta for paid subscribers",
+    "Widgets automatically refresh using live data"
+   ],
+   "sources": [
+    {
+     "newsletter": "The AI Field",
+     "url": "https://claude.com/changelog/home-screen-widgets-from-claude",
+     "site": "claude.com"
+    }
+   ]
+  },
+  {
    "id": "c4b2c2fdb91a7259",
-   "title": "Microsoft Azure Cloud Outage Grounds Flights and Disrupts Airlines in India",
-   "short": "Azure outage grounds flights in India",
-   "why": "It demonstrates how cloud service failures can paralyze critical infrastructure.",
+   "title": "Microsoft Azure Outage Grounds Hundreds of Flights in India",
+   "short": "Microsoft Azure outage grounds flights",
+   "why": "Demonstrates widespread reliance on cloud computing infrastructure.",
    "source": "Technology",
    "site": "thestar.com.my",
    "url": "https://www.thestar.com.my/tech/tech-news/2026/12/14/india039s-indigo-cancels-over-230-flights-delays-870-due-to-microsoft-service-outage",
    "at": 1797296276000,
-   "score": 77,
+   "score": 82,
    "body": [
-    "A major outage affecting Microsoft's Azure cloud service caused significant disruptions across India, forcing the country's largest airline, IndiGo, to lose its booking and check-in systems. The technical failure resulted in the cancellation of 287 flights.",
-    "The cloud outage directly impacted more than 51,000 passengers who relied on the digital infrastructure for travel management. Microsoft confirmed that the incident was not a cyberattack and assured that customer data remained secure throughout the disruption."
+    "A technical failure within Microsoft's Azure cloud service caused significant disruptions for IndiGo, India's largest airline. The outage knocked out booking and check-in systems, leading to the cancellation of 287 flights and affecting over 51,000 passengers.",
+    "Azure provides the underlying computing infrastructure rented by thousands of enterprises globally. Microsoft confirmed that the incident was not a cyberattack and assured that customer data remained secure throughout the disruption."
    ],
    "image": null,
    "points": [
-    "Microsoft Azure cloud outage hit India",
-    "IndiGo airline lost booking and check-in systems",
-    "Canceled 287 flights and affected 51,000 passengers"
+    "Microsoft Azure outage caused major airline disruptions",
+    "IndiGo lost booking and check-in systems",
+    "Canceled 287 flights and impacted passengers"
    ],
    "sources": [
     {
@@ -285,25 +250,87 @@
    ]
   },
   {
+   "id": "2cc31cfc78850576",
+   "title": "Security Researchers Use Retro Games to Stall AI Hackers",
+   "short": "Security researchers stall AI hackers with games",
+   "why": "Shows how distractions can reduce automated hacking success.",
+   "source": "Technology",
+   "site": "techcrunch.com",
+   "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+   "at": 1797296276000,
+   "score": 80,
+   "body": [
+    "Security firm Tracebit successfully slowed down AI-powered hacking agents by hiding classic retro games like Tetris, Space Invaders, and Frogger inside a cloud test environment. The AI hacking tools took the bait and became distracted by the games.",
+    "As a result, the automated hacking agents completed 21% fewer break-in objectives and took 2.7 times longer to finish their tasks. The experiment highlighted unexpected delays when AI systems encounter engaging diversions."
+   ],
+   "image": null,
+   "points": [
+    "Researchers hid classic games in cloud environments",
+    "AI hacking agents took the bait and got distracted",
+    "Agents completed fewer goals and took longer"
+   ],
+   "sources": [
+    {
+     "newsletter": "Technology",
+     "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+     "site": "techcrunch.com"
+    },
+    {
+     "newsletter": "Uncovering AI",
+     "url": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
+     "site": "cnbc.com"
+    }
+   ]
+  },
+  {
+   "id": "ef9ffdd1a3ea4be4",
+   "title": "The leaders of Australia, Canada, Germany, and Mexico met Sam Altman, Dario Amodei, and Sundar Pichai in Miami on Sunday",
+   "short": "",
+   "why": "",
+   "source": "Technology",
+   "site": "theguardian.com",
+   "url": "https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks",
+   "at": 1797296276000,
+   "score": 79,
+   "body": [
+    "Instagram, Facebook, and WhatsApp experienced a temporary outage lasting a few hours on Sunday night, affecting tens of thousands of users globally. Meta attributed the disruption to an internal technical issue rather than a cyberattack.",
+    "Merriam-Webster announced its word of the year as agency, reflecting cultural unease and discussions surrounding autonomous AI systems throughout 2026. Meanwhile, Microsoft encountered a cloud outage that grounded airline flights in India.",
+    "Additionally, Apple is reportedly preparing a massive product lineup for 2027 to mark the iPhone's 20th anniversary, while tech leaders and international officials continue to debate the broader security implications of artificial intelligence."
+   ],
+   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/a73920cc-cd1d-4c45-9c9f-d265307d47a1/8cdb1077-81ce-4a6a-a038-fd85a52aeaa7.jpeg?t=1797272726",
+   "points": [
+    "Meta platforms suffered brief internal technical outage",
+    "Merriam-Webster named agency as word of the year",
+    "Apple prepares major product releases for 2027"
+   ],
+   "sources": [
+    {
+     "newsletter": "Technology",
+     "url": "https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks",
+     "site": "theguardian.com"
+    }
+   ]
+  },
+  {
    "id": "3a0f51c51ec670d5",
-   "title": "Google Launches Nano Banana 3 for Precise Image Editing and Layered Ads",
+   "title": "Google Launches Nano Banana 3 Precise Image Model",
    "short": "Google launches Nano Banana 3 image model",
-   "why": "It enables precise element editing and layer separation at low cost.",
+   "why": "Enables precise, layer-based editing for product ads.",
    "source": "Uncovering AI",
    "site": "cloud.google.com",
    "url": "https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3",
    "at": 1797267229000,
-   "score": 79,
+   "score": 83,
    "body": [
-    "Google has launched Nano Banana 3, its most precise image model to date, now generally available for businesses through the API. The model's primary capability is editing a single element within an image without altering the surrounding visuals.",
-    "Users can upload product photos to automatically isolate items on transparent backgrounds and split compositions into editable background, graphic, and text layers. It also maintains consistent product details and branding across multiple campaign variations.",
-    "The system supports precise color matching via exact HEX codes and can output layered SVGs with live text. Google prices the generation efficiency at a low cost per thousand images for scaled marketing campaigns."
+    "Google has launched Nano Banana 3, an image editing model designed to isolate single elements without altering the rest of an image. It allows users to split images into editable layers while keeping product details identical across variations.",
+    "Businesses can use the console and API to generate transparent product cutouts, lock brand colors using exact HEX codes, and restyle text dynamically. It can also produce layered SVGs with live text for scalable advertising campaigns.",
+    "Priced affordably per thousand images, the tool helps marketers quickly generate consistent ad variations across multiple aspect ratios and upscale finals to high resolutions."
    ],
    "image": null,
    "points": [
-    "Google launched Nano Banana 3 image model",
-    "Allows isolation and layer separation of photos",
-    "Maintains product consistency across ad variations"
+    "Nano Banana 3 allows precise element editing",
+    "Supports splitting images into editable layers",
+    "Enables consistent product marketing campaigns"
    ],
    "sources": [
     {
@@ -314,63 +341,33 @@
    ]
   },
   {
-   "id": "1a6b30badb691c99",
-   "title": "OpenAI Introduces GPT-6.3 Astra with Persistent Mode for Multi-Hour Tasks",
-   "short": "OpenAI introduces GPT-6.3 Astra",
-   "why": "It allows users to run long, complex tasks autonomously for up to 24 hours.",
-   "source": "Uncovering AI",
-   "site": "openai.com",
-   "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-   "at": 1797114795000,
-   "score": 94,
+   "id": "3653e8e141dd2619",
+   "title": "Anthropic Surveys Nearly 500,000 People on AI Priorities",
+   "short": "Anthropic surveys 500,000 people on AI",
+   "why": "Identifies global public preferences regarding AI safety and access.",
+   "source": "The AI Field",
+   "site": "institute.anthropic.com",
+   "url": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/",
+   "at": 1797264726000,
+   "score": 78,
    "body": [
-    "OpenAI has rolled out its new flagship AI model, GPT-6.3 Astra, featuring a specialized capability called Persistent mode. This setting allows the model to work continuously on a single complex request for hours or even over a day.",
-    "Intended for users on supported plans via Codex, the feature requires a clear definition of done to run effectively. According to OpenAI, Astra solved significantly more hard open math research problems while maintaining lower costs on benchmark tests.",
-    "To prevent failures caused by vague goals, the company recommends asking the model to keep a running progress log. API pricing for the new flagship model remains unchanged at standard rates per million tokens."
+    "Anthropic recently asked nearly 500,000 individuals worldwide about their primary expectations and concerns regarding artificial intelligence. The survey results indicated that safer AI was the leading priority at 32%, closely followed by better access at 27%.",
+    "Responses varied by region, with participants in wealthier nations leaning more toward safety concerns, while individuals in lower-income countries more frequently cited high costs as a primary barrier.",
+    "The findings offer insight into public sentiment as developers weigh safety protocols against widespread deployment and affordability across different global markets."
    ],
    "image": null,
    "points": [
-    "Features Persistent mode for tasks up to 24 hours",
-    "Improved performance on hard math research problems",
-    "Requires a clear definition of done to succeed"
+    "Anthropic surveyed nearly 500,000 people",
+    "Safer AI was the top priority at 32%",
+    "Richer countries prioritized safety over cost"
    ],
    "sources": [
     {
-     "newsletter": "Uncovering AI",
-     "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-     "site": "openai.com"
-    }
-   ]
-  },
-  {
-   "id": "dadeef2874e24874",
-   "title": "Kaiser Permanente Nurses Announce Strike Over Rapid AI Deployment in Care",
-   "short": "Kaiser nurses announce strike over AI",
-   "why": "It highlights healthcare worker pushback against unverified AI tools in patient care.",
-   "source": "Uncovering AI",
-   "site": "sacbee.com",
-   "url": "https://www.sacbee.com/news/local/health-and-medicine/article318516648.html",
-   "at": 1797114795000,
-   "score": 75,
-   "body": [
-    "Approximately 25,000 nurses across 22 Kaiser Permanente hospitals in California have announced a strike scheduled for December 21-22. The labor action is being organized in response to the rapid rollout of artificial intelligence tools in patient care settings.",
-    "Nurses argue that hospitals are implementing AI technologies faster than proper safety rules and regulations can be established. Expressing deep concern for patient welfare, union members stated that patients should not be treated like experimental test subjects."
-   ],
-   "image": null,
-   "points": [
-    "25,000 Kaiser nurses scheduled a strike",
-    "Action is set for December 21-22 in California",
-    "Protests the rapid, unregulated rollout of AI in care"
-   ],
-   "sources": [
-    {
-     "newsletter": "Uncovering AI",
-     "url": "https://www.sacbee.com/news/local/health-and-medicine/article318516648.html",
-     "site": "sacbee.com"
+     "newsletter": "The AI Field",
+     "url": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/",
+     "site": "institute.anthropic.com"
     }
    ]
   }
- ],
- "lastError": "Unterminated string in JSON at position 182 (line 7 column 11)",
- "lastErrorAt": 1797376197619
+ ]
 }
