@@ -13,7 +13,7 @@ const NEWSLETTERS = [
   { name: "Evolving AI", match: /evolving/i },
 ];
 // Bump when the ranking or writing instructions change, so the next run ranks again even with no new issues.
-const RULES = 4;
+const RULES = 5;
 const DAYS = 3, MAX_ISSUES = 14, PER_ISSUE = 18, KEEP = 12, OUT = "news.json";
 const SKIP_HOST = /(^|\.)(beehiiv\.com|instagram\.com|facebook\.com|x\.com|twitter\.com|linkedin\.com|threads\.net|tiktok\.com|youtube\.com\/@|technology\.io|evolvingai\.io|uncoverai\.co|theaifield\.com|typeform\.com|google\.com\/forms|forms\.gle|apple\.com\/app-store|apps\.apple\.com|play\.google\.com|bit\.ly|sparkloop\.app|beehiiv\.net)$/i;
 const SKIP_TEXT = /^(read more|read online|view online|subscribe|sign up|unsubscribe|here|this|link|sponsor|advertise|learn more|try it|get started|click here)$/i;
@@ -103,7 +103,13 @@ async function pickModel(key) {
   return lite[0];
 }
 
-async function gemini(model, key, prompt, maxTokens) {
+async function gemini(model, key, prompt, maxTokens, tries = 3) {
+  for (let n = 1; ; n++) {
+    try { return await geminiOnce(model, key, prompt, maxTokens); }
+    catch (e) { if (n >= tries) throw e; console.error(`Gemini try ${n} failed: ${e.message}`); await new Promise(r => setTimeout(r, 20000 * n)); }
+  }
+}
+async function geminiOnce(model, key, prompt, maxTokens) {
   const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
     method: "POST", headers: { "content-type": "application/json", "x-goog-api-key": key },
     body: JSON.stringify({ contents: [{ role: "user", parts: [{ text: prompt }] }], generationConfig: { temperature: 0.3, responseMimeType: "application/json", maxOutputTokens: maxTokens } }),
@@ -161,9 +167,15 @@ async function main() {
   const old = existsSync(OUT) ? JSON.parse(readFileSync(OUT, "utf8")) : null;
   if (old && old.input === input && old.ranked) { console.log("No new stories; news.json kept."); return; }
 
-  let result = null, ranked = false;
+  let result = null, ranked = false, error = null;
   if (process.env.GEMINI_API_KEY && cands.length) {
-    try { result = await rank(cands, process.env.GEMINI_API_KEY); ranked = true; } catch (e) { console.error("Ranking failed, newest first instead:", e.message); }
+    try { result = await rank(cands, process.env.GEMINI_API_KEY); ranked = true; } catch (e) { error = String(e.message).replace(/key=[^&\s]+/g, "key=…").slice(0, 300); console.error("Ranking failed:", error); }
+  }
+  // A failed ranking keeps the last good one, and notes the error for the next look.
+  if (!ranked && old && old.ranked && old.stories && old.stories.length) {
+    writeFileSync(OUT, JSON.stringify({ ...old, lastError: error, lastErrorAt: Date.now() }, null, 1) + "\n");
+    console.log("Kept the last ranked news.json.");
+    return;
   }
   if (!result) {
     // Without Gemini: each issue's lead story, newest first.
@@ -175,7 +187,7 @@ async function main() {
     return { id: sha(s.url), title, short: short && short.length <= 48 ? short : title.length <= 48 ? title : "", why: clean(s.why), source: s.newsletter, site: s.host, url: s.url, at: s.at, score: s.score,
       body: s.body && s.body.length ? s.body : leadOf(s.section), image: s.image || (s.also || []).map(x => x.image).find(Boolean) || null, points: s.points || [], sources: s.sources || [{ newsletter: s.newsletter, url: s.url, site: s.host }] };
   });
-  const out = { updated: Date.now(), ranked, model: result.model, input, stories };
+  const out = { updated: Date.now(), ranked, model: result.model, input, stories, ...(error ? { lastError: error } : {}) };
   writeFileSync(OUT, JSON.stringify(out, null, 1) + "\n");
   console.log(`Wrote ${stories.length} stories from ${issues.length} issues${ranked ? " ranked by " + result.model : " (not ranked)"}.`);
 }
