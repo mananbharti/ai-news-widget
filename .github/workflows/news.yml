@@ -52,10 +52,10 @@ jobs:
           done
       - name: Start the next run of the chain
         if: always() && inputs.keep_running
-        run: gh workflow run news.yml -R "$GITHUB_REPOSITORY" -f keep_running=true
+        run: gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/news.yml/dispatches" -f ref=main -f "inputs[keep_running]=true"
       - name: Restart the chain if it stopped
         if: github.event_name == 'schedule'
         run: |
           n=$(gh run list -R "$GITHUB_REPOSITORY" -w news.yml -e workflow_dispatch -s in_progress --json databaseId -q length)
           q=$(gh run list -R "$GITHUB_REPOSITORY" -w news.yml -e workflow_dispatch -s queued --json databaseId -q length)
-          if [ "$n" = "0" ] && [ "$q" = "0" ]; then gh workflow run news.yml -R "$GITHUB_REPOSITORY" -f keep_running=true; fi
+          if [ "$n" = "0" ] && [ "$q" = "0" ]; then gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/news.yml/dispatches" -f ref=main -f "inputs[keep_running]=true"; fi
