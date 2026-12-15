@@ -118,7 +118,7 @@ async function rank(cands, key) {
   const list = cands.map((c, i) => `#${i} [${c.newsletter}, ${Math.round((Date.now() - c.at) / 3600000)}h ago] ${c.anchor} :: ${c.context}`).join("\n");
   const step1 = await gemini(model, key, `You pick the biggest AI and tech news for a student who follows AI closely.
 Below are story links from newsletter issues. Each line: #id [newsletter, age] link text :: context.
-Pick the ${KEEP} most important, surprising or impactful DISTINCT stories. Several newsletters often cover the same event: give it once, with its best id in "id" and the other ids about the same event in "also".
+Pick the ${KEEP} most important, surprising or impactful DISTINCT stories. Several newsletters often cover the same event: give it once, with its best id in "id" and the other ids about that SAME event in "also". Only merge links about one and the same event (same company, same announcement); two different launches or incidents are two stories, never one.
 Prefer big AI launches, major company moves, research breakthroughs, security incidents and big money or policy news. Skip ads, sponsors, tool lists, tutorials, polls and self-promotion. Newer wins when importance is equal.
 Return JSON only: {"top":[{"id":number,"also":[numbers],"score":1-100}]} from biggest to smallest.
 
@@ -132,7 +132,7 @@ ${list}`, 1500);
     picked.push({ c, also, score: Math.max(1, Math.min(100, Math.round(+t.score || 50))) });
   }
   const texts = picked.map((p, i) => `=== STORY ${i}\n` + [p.c, ...p.also].map(x => `[${x.newsletter}] ${x.anchor}\n${x.section}`).join("\n---\n").slice(0, 5000)).join("\n\n");
-  const step2 = await gemini(model, key, `For each STORY below, written from newsletter text, write:
+  const step2 = await gemini(model, key, `For each STORY below, written from newsletter text, write about its ONE event only (the first link's event; ignore anything else in the text):
 - "headline": clear, punchy, factual, max 80 characters
 - "short": the same news for a tiny phone widget, max 42 characters, still specific (name the company or product)
 - "why": why it matters, max 90 characters
