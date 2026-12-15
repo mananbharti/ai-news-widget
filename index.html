@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AI News Top 3</title>
+<meta name="description" content="The biggest AI and tech stories from your newsletters, picked by Gemini.">
+<meta name="theme-color" content="#0B0D12">
+<link rel="icon" href="assets/byte-excited.png">
+<link rel="apple-touch-icon" href="assets/byte-excited.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #0B0D12; --panel: #12151D; --panel-2: #181C26; --line: #232836;
+    --text: #F3F5F8; --soft: #A9B0C0; --mute: #6E7688;
+    --lime: #C6F65A; --coral: #FF7A59; --sky: #7CCBFF; --lav: #C4B1FF;
+    --radius: 22px; --sans: "Space Grotesk", ui-sans-serif, system-ui, -apple-system, sans-serif; --mono: "JetBrains Mono", ui-monospace, Menlo, monospace;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--ink); color: var(--text); font-family: var(--sans); -webkit-font-smoothing: antialiased; }
+  a { color: inherit; text-decoration: none; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: max(20px, env(safe-area-inset-top)) 20px 64px; }
+
+  /* Header */
+  header { display: flex; align-items: center; gap: 14px; padding: 8px 0 28px; }
+  header img { width: 56px; height: 56px; object-fit: contain; }
+  .brand { display: flex; flex-direction: column; gap: 2px; }
+  .brand b { white-space: nowrap; font-size: 20px; letter-spacing: -0.02em; }
+  .brand span { font-family: var(--mono); font-size: 12px; color: var(--mute); }
+  .live { margin-left: auto; white-space: nowrap; display: flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 12px; color: var(--soft); border: 1px solid var(--line); border-radius: 999px; padding: 8px 12px; }
+  .live i { width: 8px; height: 8px; border-radius: 50%; background: var(--lime); }
+
+  /* Intro */
+  .intro { display: grid; grid-template-columns: 1fr auto; align-items: end; gap: 24px; margin-bottom: 28px; }
+  .intro h1 { margin: 0; font-size: clamp(36px, 7vw, 68px); line-height: 0.98; letter-spacing: -0.04em; font-weight: 700; }
+  .intro h1 em { font-style: normal; color: var(--lime); }
+  .intro p { margin: 12px 0 0; color: var(--soft); font-size: 17px; max-width: 520px; line-height: 1.5; }
+  .mood { width: clamp(110px, 18vw, 180px); aspect-ratio: 1; object-fit: contain; }
+
+  /* Top 3 */
+  .top { display: grid; grid-template-columns: 1.35fr 1fr; grid-template-rows: auto auto; gap: 16px; }
+  .card { position: relative; display: flex; flex-direction: column; gap: 14px; background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; transition: transform .2s ease, border-color .2s ease, background .2s ease; min-height: 0; }
+  .card:hover { transform: translateY(-2px); border-color: #34405a; background: var(--panel-2); }
+  .card.first { grid-row: span 2; background: var(--lime); color: #0E1208; border-color: var(--lime); padding: 28px; }
+  .card.first:hover { background: #D2FA75; }
+  .rank { font-family: var(--mono); font-weight: 700; font-size: 14px; color: var(--lime); display: flex; align-items: center; gap: 10px; }
+  .first .rank { color: #0E1208; }
+  .rank .num { font-size: 15px; }
+  .first .big { font-family: var(--mono); font-weight: 700; font-size: clamp(72px, 12vw, 128px); line-height: 0.85; letter-spacing: -0.06em; margin: 4px 0 4px; }
+  .card h2 { margin: 0; font-size: 22px; line-height: 1.18; letter-spacing: -0.02em; font-weight: 600; }
+  .first h2 { font-size: clamp(28px, 3.4vw, 40px); line-height: 1.06; letter-spacing: -0.03em; font-weight: 700; }
+  .why { margin: 0; color: var(--soft); font-size: 15px; line-height: 1.45; }
+  .first .why { color: #26310F; font-size: 17px; }
+  .meta { margin-top: auto; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-family: var(--mono); font-size: 12px; color: var(--mute); }
+  .first .meta { color: #3B4A15; }
+  .chip { display: inline-flex; align-items: center; gap: 6px; padding: 6px 10px; border-radius: 999px; background: #FFFFFF0D; color: var(--soft); font-family: var(--mono); font-size: 12px; }
+  .first .chip { background: #0E120814; color: #1C250A; }
+  .dot { width: 7px; height: 7px; border-radius: 50%; display: inline-block; }
+
+  /* The rest */
+  .section-title { display: flex; align-items: baseline; gap: 12px; margin: 48px 0 12px; }
+  .section-title h3 { margin: 0; font-size: 22px; letter-spacing: -0.02em; }
+  .section-title span { font-family: var(--mono); font-size: 12px; color: var(--mute); }
+  .list { display: flex; flex-direction: column; }
+  .row { display: grid; grid-template-columns: 48px 1fr auto; align-items: center; gap: 16px; padding: 18px 4px; border-top: 1px solid var(--line); transition: background .15s ease; border-radius: 12px; }
+  .row:hover { background: var(--panel); }
+  .row .n { font-family: var(--mono); font-weight: 700; color: var(--mute); font-size: 15px; }
+  .row h4 { margin: 0 0 4px; font-size: 17px; line-height: 1.3; font-weight: 600; letter-spacing: -0.01em; }
+  .row p { margin: 0; color: var(--mute); font-size: 14px; }
+  .row .src { font-family: var(--mono); font-size: 12px; color: var(--soft); white-space: nowrap; }
+
+  /* Story page */
+  .story { max-width: 720px; margin: 0 auto; }
+  .back { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 13px; color: var(--soft); padding: 10px 14px; border: 1px solid var(--line); border-radius: 999px; margin-bottom: 28px; }
+  .back:hover { color: var(--text); border-color: #34405a; }
+  .story .kicker { display: flex; align-items: center; gap: 12px; font-family: var(--mono); font-size: 13px; color: var(--lime); margin-bottom: 16px; }
+  .story h1 { margin: 0 0 16px; font-size: clamp(32px, 6vw, 52px); line-height: 1.04; letter-spacing: -0.035em; font-weight: 700; }
+  .story .lede { font-size: 20px; line-height: 1.45; color: var(--lime); margin: 0 0 28px; }
+  .story .body p { font-size: 18px; line-height: 1.7; color: #DDE2EA; margin: 0 0 18px; }
+  .points { margin: 32px 0; padding: 22px 24px; background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); }
+  .points h5 { margin: 0 0 12px; font-family: var(--mono); font-size: 12px; color: var(--mute); text-transform: uppercase; letter-spacing: 0.08em; }
+  .points ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; }
+  .points li { display: grid; grid-template-columns: 22px 1fr; gap: 10px; font-size: 16px; line-height: 1.45; }
+  .points li::before { content: ""; width: 14px; height: 14px; margin-top: 4px; border-radius: 4px; background: var(--lime); }
+  .sources { display: flex; flex-direction: column; gap: 10px; margin-top: 8px; }
+  .source { display: flex; align-items: center; gap: 12px; padding: 16px 18px; border: 1px solid var(--line); border-radius: 16px; transition: border-color .15s ease, background .15s ease; }
+  .source:hover { border-color: var(--lime); background: var(--panel); }
+  .source b { font-size: 15px; }
+  .source span { font-family: var(--mono); font-size: 12px; color: var(--mute); }
+  .source .arrow { margin-left: auto; color: var(--lime); font-family: var(--mono); }
+  .reader { display: flex; align-items: center; gap: 14px; margin-top: 40px; color: var(--mute); font-size: 14px; }
+  .reader img { width: 64px; height: 64px; object-fit: contain; }
+
+  /* Story picture, or a cover made from the newsletter's color when the issue has none */
+  .pic { position: relative; width: 100%; aspect-ratio: 16 / 9; border-radius: 16px; overflow: hidden; background: var(--panel-2); }
+  .pic img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .cover { position: absolute; inset: 0; display: flex; align-items: flex-end; justify-content: space-between; padding: 18px; color: #0E1208; }
+  .cover b { font-family: var(--mono); font-size: 64px; line-height: .8; letter-spacing: -0.06em; }
+  .cover span { font-family: var(--mono); font-size: 12px; font-weight: 700; background: #0E120814; padding: 6px 10px; border-radius: 999px; }
+  .card .pic { aspect-ratio: 2 / 1; }
+  .first .pic { aspect-ratio: 16 / 10; border-radius: 14px; }
+  .story .pic { margin: 0 0 28px; border-radius: var(--radius); }
+  .empty { text-align: center; padding: 80px 20px; color: var(--soft); }
+  .empty img { width: 160px; height: 160px; object-fit: contain; }
+  footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line); font-family: var(--mono); font-size: 12px; color: var(--mute); display: flex; flex-wrap: wrap; gap: 8px 20px; }
+
+  @media (max-width: 760px) {
+    .top { grid-template-columns: 1fr; }
+    .card.first { grid-row: auto; }
+    .intro { grid-template-columns: 1fr; }
+    .intro .mood { display: none; }
+    .row { grid-template-columns: 36px 1fr; }
+    .row .src { display: none; }
+    .brand span { display: none; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img id="logo" src="assets/byte-excited.png" alt="Byte, the news bot">
+    <div class="brand"><b>AI News Top 3</b><span>by Byte · ranked by Gemini</span></div>
+    <div class="live" id="live"><i></i><span>loading</span></div>
+  </header>
+  <main id="app"></main>
+  <footer><span>Sources: The AI Field, Uncovering AI, Technology, Evolving AI</span><span>Summaries are written by Gemini from the newsletters. Tap a source to read the original.</span></footer>
+</div>
+<script>
+(() => {
+  const COLORS = { "The AI Field": "var(--lime)", "Uncovering AI": "var(--coral)", "Technology": "var(--sky)", "Evolving AI": "var(--lav)" };
+  const app = document.getElementById("app");
+  let data = null;
+
+  // Small DOM helper. Text goes in as text, never as HTML.
+  const el = (tag, attrs = {}, ...kids) => {
+    const n = document.createElement(tag);
+    for (const [k, v] of Object.entries(attrs)) { if (v == null) continue; if (k === "class") n.className = v; else if (k === "href") { if (/^(https:\/\/|#)/.test(v)) n.setAttribute("href", v); } else n.setAttribute(k, v); }
+    for (const k of kids.flat()) if (k != null && k !== false) n.append(k.nodeType ? k : document.createTextNode(String(k)));
+    return n;
+  };
+  const ago = at => { const m = Math.max(0, Math.round((Date.now() - at) / 60000)); return m < 60 ? m + "m ago" : m < 1440 ? Math.round(m / 60) + "h ago" : Math.round(m / 1440) + "d ago"; };
+  const pad = i => String(i + 1).padStart(2, "0");
+  const chip = name => el("span", { class: "chip" }, el("i", { class: "dot", style: `background:${COLORS[name] || "var(--soft)"}` }), name);
+  const BG = { "The AI Field": "#C6F65A", "Uncovering AI": "#FF9B71", "Technology": "#7CCBFF", "Evolving AI": "#C9B6FF" };
+  const pic = (x, n) => el("div", { class: "pic" }, /^https:\/\/media\.beehiiv\.com\//.test(x.image || "") ? el("img", { src: x.image, alt: "", loading: "lazy", referrerpolicy: "no-referrer" }) :
+    el("div", { class: "cover", style: `background:${BG[x.source] || "#C6F65A"}` }, el("b", {}, n), el("span", {}, x.site || x.source)));
+  const covered = s => (s.sources && s.sources.length ? s.sources : [{ newsletter: s.source }]).map(x => chip(x.newsletter));
+  const mood = () => { const h = new Date().getHours(); if (h >= 23 || h < 6) return "sleepy"; if (data && data.stories[0] && Date.now() - data.stories[0].at < 3 * 3600000) return "excited"; if (h >= 19) return "worried"; return "reading"; };
+
+  function home() {
+    const s = data.stories, m = mood();
+    document.getElementById("logo").src = `assets/byte-${m}.png`;
+    document.title = "AI News Top 3";
+    const top = s.slice(0, 3), rest = s.slice(3);
+    app.replaceChildren(...[
+      el("section", { class: "intro" },
+        el("div", {}, el("h1", {}, "Today's ", el("em", {}, "top 3"), el("br"), "in AI and tech"),
+          el("p", {}, data.ranked ? `Picked by Gemini from ${new Set(s.flatMap(x => (x.sources || []).map(y => y.newsletter))).size || 1} newsletters. The same story from several newsletters is merged into one.` : "Newest stories from your newsletters. Gemini ranking starts with the next update.")),
+        el("img", { class: "mood", src: `assets/byte-${m}.png`, alt: "Byte" })),
+      el("section", { class: "top" }, top.map((x, i) =>
+        el("a", { class: "card" + (i === 0 ? " first" : ""), href: "#/s/" + x.id },
+          el("div", { class: "rank" }, i === 0 ? "TOP STORY" : el("span", { class: "num" }, pad(i)), i === 0 ? null : (x.site || "")),
+          i === 0 ? (x.image ? pic(x, "01") : el("div", { class: "big" }, "01")) : (x.image ? pic(x, pad(i)) : null),
+          el("h2", {}, x.title),
+          x.why ? el("p", { class: "why" }, x.why) : null,
+          el("div", { class: "meta" }, covered(x), el("span", {}, ago(x.at)))))),
+      rest.length ? el("div", { class: "section-title" }, el("h3", {}, "Also big today"), el("span", {}, `${rest.length} more`)) : null,
+      rest.length ? el("section", { class: "list" }, rest.map((x, k) =>
+        el("a", { class: "row", href: "#/s/" + x.id }, el("span", { class: "n" }, pad(k + 3)),
+          el("div", {}, el("h4", {}, x.title), el("p", {}, x.why || x.site || "")),
+          el("span", { class: "src" }, x.source + " · " + ago(x.at))))) : null].filter(Boolean));
+    window.scrollTo(0, 0);
+  }
+
+  function story(id) {
+    const i = data.stories.findIndex(x => x.id === id), x = data.stories[i];
+    if (!x) return home();
+    document.title = x.title + " · AI News Top 3";
+    app.replaceChildren(el("article", { class: "story" },
+      el("a", { class: "back", href: "#/" }, "← Top stories"),
+      el("div", { class: "kicker" }, el("span", {}, "#" + pad(i)), el("span", {}, ago(x.at)), covered(x)),
+      el("h1", {}, x.title),
+      x.why ? el("p", { class: "lede" }, x.why) : null,
+      x.image ? pic(x, "#" + pad(i)) : null,
+      el("div", { class: "body" }, (x.body || []).map(p => el("p", {}, p))),
+      x.points && x.points.length ? el("div", { class: "points" }, el("h5", {}, "Key points"), el("ul", {}, x.points.map(p => el("li", {}, el("span", {}, p))))) : null,
+      el("div", { class: "points" }, el("h5", {}, "Read the original"), el("div", { class: "sources" },
+        (x.sources && x.sources.length ? x.sources : [{ newsletter: x.source, url: x.url, site: x.site }]).map(y =>
+          el("a", { class: "source", href: y.url, target: "_blank", rel: "noopener" }, el("i", { class: "dot", style: `background:${COLORS[y.newsletter] || "var(--soft)"}` }),
+            el("div", {}, el("b", {}, y.site || "Article"), el("br"), el("span", {}, "via " + y.newsletter)), el("span", { class: "arrow" }, "↗"))))),
+      el("div", { class: "reader" }, el("img", { src: "assets/byte-reading.png", alt: "Byte reading" }), "Byte read this so you don't have to. Summaries can miss details, so check the original for anything important.")));
+    window.scrollTo(0, 0);
+  }
+
+  const route = () => { if (!data) return; const m = location.hash.match(/^#\/s\/([\w-]+)/); m ? story(m[1]) : home(); };
+  window.addEventListener("hashchange", route);
+
+  fetch("news.json?t=" + Math.floor(Date.now() / 60000), { cache: "no-store" }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(j => {
+    data = j && Array.isArray(j.stories) ? j : { stories: [] };
+    document.querySelector("#live span").textContent = "updated " + ago(data.updated || Date.now());
+    if (!data.stories.length) { app.replaceChildren(el("div", { class: "empty" }, el("img", { src: "assets/byte-sleepy.png", alt: "Byte sleeping" }), el("h2", {}, "No stories yet"), el("p", {}, "New issues land here as your newsletters arrive."))); return; }
+    route();
+  }).catch(() => {
+    document.querySelector("#live span").textContent = "offline";
+    app.replaceChildren(el("div", { class: "empty" }, el("img", { src: "assets/byte-worried.png", alt: "Byte worried" }), el("h2", {}, "Couldn't load the news"), el("p", {}, "Check your connection and reload.")));
+  });
+})();
+</script>
+</body>
+</html>

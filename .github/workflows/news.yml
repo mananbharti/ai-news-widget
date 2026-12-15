@@ -1,0 +1,39 @@
+name: news
+# Every 30 minutes: read the newsletters from Gmail, rank the stories with Gemini, update news.json.
+on:
+  schedule:
+    - cron: "7,37 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scripts/**", "package.json", ".github/workflows/news.yml"]
+permissions:
+  contents: write
+concurrency:
+  group: news
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - name: Build news.json
+        env:
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: node scripts/build-news.mjs
+      - name: Commit if changed
+        run: |
+          if git diff --quiet -- news.json && git ls-files --error-unmatch news.json >/dev/null 2>&1; then echo "No change"; exit 0; fi
+          git config user.name "Manan Bharti"
+          git config user.email "mananbharti@users.noreply.github.com"
+          git add news.json
+          git commit -m "Update news"
+          git push

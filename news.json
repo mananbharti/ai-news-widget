@@ -1,0 +1,54 @@
+{
+ "updated": 1797350218513,
+ "ranked": false,
+ "model": null,
+ "input": "aab23fbe45517bed",
+ "stories": [
+  {
+   "id": "bc6220c6ca2c3c97",
+   "title": "Meta's secret plan to cut up 20M books for AI",
+   "short": "Meta's secret plan to cut up 20M books for AI",
+   "why": "planned to buy up to 20 million printed books, cut off their spines, and scan the pages to train its AI",
+   "source": "Technology",
+   "site": "politico.com",
+   "url": "https://www.politico.com/news/2026/12/14/project-vellum-inside-metas-effort-train-ai-on-millions-of-books-without-paying-the-authors",
+   "at": 1797296276000,
+   "score": 0,
+   "body": [
+    "Meta planned to buy up to 20 million printed books, cut off their spines, and scan the pages to train its AI, according to court documents unsealed in lawsuits from authors and publishers. Also in this edition: an overnight Instagram and Facebook outage, Apple's packed 2027, TikTok videos on Disney+, and the word of the year."
+   ],
+   "image": null,
+   "points": [],
+   "sources": [
+    {
+     "newsletter": "Technology",
+     "url": "https://www.politico.com/news/2026/12/14/project-vellum-inside-metas-effort-train-ai-on-millions-of-books-without-paying-the-authors",
+     "site": "politico.com"
+    }
+   ]
+  },
+  {
+   "id": "818623021e348743",
+   "title": "Anthropic's CEO on 60 Minutes: \"We don't know how they work\"",
+   "short": "",
+   "why": "Watch the full 60 Minutes interview →",
+   "source": "The AI Field",
+   "site": "youtube.com",
+   "url": "https://www.youtube.com/watch?v=S3NO9K2mSmU",
+   "at": 1797264726000,
+   "score": 0,
+   "body": [
+    "Anthropic's Dario Amodei Tells 60 Minutes AI Is Still Unpredictable Youtube: Dario Amodei: The 60 Minutes Interview Video: 60 Minutes. Watch the interview on YouTube. The AI Field: Anthropic's CEO sat down with 60 Minutes for an interview that aired Sunday night in the US. His main point: the people building AI don't fully know how it works inside. \"It's a little bit more like growing a plant than it is like designing a bridge,\" he said."
+   ],
+   "image": null,
+   "points": [],
+   "sources": [
+    {
+     "newsletter": "The AI Field",
+     "url": "https://www.youtube.com/watch?v=S3NO9K2mSmU",
+     "site": "youtube.com"
+    }
+   ]
+  }
+ ]
+}

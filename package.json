@@ -1,0 +1,8 @@
+{
+  "name": "ai-news-widget",
+  "private": true,
+  "type": "module",
+  "description": "Builds news.json for the AI News Top 3 iPhone widget from newsletter emails, ranked by Gemini.",
+  "scripts": { "build-news": "node scripts/build-news.mjs" },
+  "dependencies": { "imapflow": "^1.0.170", "mailparser": "^3.7.1" }
+}
