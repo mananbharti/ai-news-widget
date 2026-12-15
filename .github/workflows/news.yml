@@ -1,21 +1,36 @@
 name: news
-# Every 30 minutes: read the newsletters from Gmail, rank the stories with Gemini, update news.json.
+# Reads the newsletters from Gmail, ranks the stories with Gemini, and updates news.json.
+# GitHub's own schedule fires late or not at all on many repos, so the news keeps itself running:
+# a "keep running" run checks every 30 minutes for about 5.5 hours, then starts the next one.
+# The schedule below stays as a backup that restarts the chain if it ever stops.
 on:
   schedule:
     - cron: "*/30 * * * *"
   workflow_dispatch:
+    inputs:
+      keep_running:
+        description: "Keep checking every 30 minutes (starts the chain)"
+        type: boolean
+        default: false
   push:
     branches: [main]
     paths: ["scripts/**", "package.json", ".github/workflows/news.yml"]
 permissions:
   contents: write
+  actions: write
 concurrency:
-  group: news
+  group: news-${{ inputs.keep_running && 'chain' || github.run_id }}
   cancel-in-progress: false
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 350
+    env:
+      GMAIL_USER: ${{ secrets.GMAIL_USER }}
+      GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GH_TOKEN: ${{ github.token }}
+      ROUNDS: ${{ inputs.keep_running && '11' || '1' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -23,17 +38,24 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci --no-audit --no-fund
-      - name: Build news.json
-        env:
-          GMAIL_USER: ${{ secrets.GMAIL_USER }}
-          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: node scripts/build-news.mjs
-      - name: Commit if changed
+      - name: Build news.json (every 30 minutes while the chain runs)
         run: |
-          if git diff --quiet -- news.json && git ls-files --error-unmatch news.json >/dev/null 2>&1; then echo "No change"; exit 0; fi
           git config user.name "Manan Bharti"
           git config user.email "mananbharti@users.noreply.github.com"
-          git add news.json
-          git commit -m "Update news"
-          git push
+          for i in $(seq 1 "$ROUNDS"); do
+            git pull -q --rebase origin main || true
+            node scripts/build-news.mjs || echo "Build failed this round"
+            if ! git diff --quiet -- news.json || ! git ls-files --error-unmatch news.json >/dev/null 2>&1; then
+              git add news.json && git commit -qm "Update news" && (git push -q || (git pull -q --rebase origin main && git push -q)) || echo "Push failed this round"
+            else echo "No change"; fi
+            if [ "$i" -lt "$ROUNDS" ]; then sleep 1800; fi
+          done
+      - name: Start the next run of the chain
+        if: always() && inputs.keep_running
+        run: gh workflow run news.yml -R "$GITHUB_REPOSITORY" -f keep_running=true
+      - name: Restart the chain if it stopped
+        if: github.event_name == 'schedule'
+        run: |
+          n=$(gh run list -R "$GITHUB_REPOSITORY" -w news.yml -e workflow_dispatch -s in_progress --json databaseId -q length)
+          q=$(gh run list -R "$GITHUB_REPOSITORY" -w news.yml -e workflow_dispatch -s queued --json databaseId -q length)
+          if [ "$n" = "0" ] && [ "$q" = "0" ]; then gh workflow run news.yml -R "$GITHUB_REPOSITORY" -f keep_running=true; fi

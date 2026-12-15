@@ -199,7 +199,7 @@
 
   fetch("news.json?t=" + Math.floor(Date.now() / 60000), { cache: "no-store" }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(j => {
     data = j && Array.isArray(j.stories) ? j : { stories: [] };
-    document.querySelector("#live span").textContent = "updated " + ago(data.updated || Date.now());
+    document.querySelector("#live span").textContent = "checks every 30 min · new stories " + ago(data.updated || Date.now());
     if (!data.stories.length) { app.replaceChildren(el("div", { class: "empty" }, el("img", { src: "assets/byte-sleepy.png", alt: "Byte sleeping" }), el("h2", {}, "No stories yet"), el("p", {}, "New issues land here as your newsletters arrive."))); return; }
     route();
   }).catch(() => {
