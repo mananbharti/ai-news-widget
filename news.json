@@ -257,6 +257,34 @@
    ]
   },
   {
+   "id": "c4b2c2fdb91a7259",
+   "title": "Microsoft Azure Cloud Outage Grounds Flights and Disrupts Airlines in India",
+   "short": "Azure outage grounds flights in India",
+   "why": "It demonstrates how cloud service failures can paralyze critical infrastructure.",
+   "source": "Technology",
+   "site": "thestar.com.my",
+   "url": "https://www.thestar.com.my/tech/tech-news/2026/12/14/india039s-indigo-cancels-over-230-flights-delays-870-due-to-microsoft-service-outage",
+   "at": 1797296276000,
+   "score": 77,
+   "body": [
+    "A major outage affecting Microsoft's Azure cloud service caused significant disruptions across India, forcing the country's largest airline, IndiGo, to lose its booking and check-in systems. The technical failure resulted in the cancellation of 287 flights.",
+    "The cloud outage directly impacted more than 51,000 passengers who relied on the digital infrastructure for travel management. Microsoft confirmed that the incident was not a cyberattack and assured that customer data remained secure throughout the disruption."
+   ],
+   "image": null,
+   "points": [
+    "Microsoft Azure cloud outage hit India",
+    "IndiGo airline lost booking and check-in systems",
+    "Canceled 287 flights and affected 51,000 passengers"
+   ],
+   "sources": [
+    {
+     "newsletter": "Technology",
+     "url": "https://www.thestar.com.my/tech/tech-news/2026/12/14/india039s-indigo-cancels-over-230-flights-delays-870-due-to-microsoft-service-outage",
+     "site": "thestar.com.my"
+    }
+   ]
+  },
+  {
    "id": "3a0f51c51ec670d5",
    "title": "Google Launches Nano Banana 3 for Precise Image Editing and Layered Ads",
    "short": "Google launches Nano Banana 3 image model",
@@ -282,34 +310,6 @@
      "newsletter": "Uncovering AI",
      "url": "https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3",
      "site": "cloud.google.com"
-    }
-   ]
-  },
-  {
-   "id": "c4b2c2fdb91a7259",
-   "title": "Microsoft Azure Cloud Outage Grounds Flights and Disrupts Airlines in India",
-   "short": "Azure outage grounds flights in India",
-   "why": "It demonstrates how cloud service failures can paralyze critical infrastructure.",
-   "source": "Technology",
-   "site": "thestar.com.my",
-   "url": "https://www.thestar.com.my/tech/tech-news/2026/12/14/india039s-indigo-cancels-over-230-flights-delays-870-due-to-microsoft-service-outage",
-   "at": 1797296276000,
-   "score": 77,
-   "body": [
-    "A major outage affecting Microsoft's Azure cloud service caused significant disruptions across India, forcing the country's largest airline, IndiGo, to lose its booking and check-in systems. The technical failure resulted in the cancellation of 287 flights.",
-    "The cloud outage directly impacted more than 51,000 passengers who relied on the digital infrastructure for travel management. Microsoft confirmed that the incident was not a cyberattack and assured that customer data remained secure throughout the disruption."
-   ],
-   "image": null,
-   "points": [
-    "Microsoft Azure cloud outage hit India",
-    "IndiGo airline lost booking and check-in systems",
-    "Canceled 287 flights and affected 51,000 passengers"
-   ],
-   "sources": [
-    {
-     "newsletter": "Technology",
-     "url": "https://www.thestar.com.my/tech/tech-news/2026/12/14/india039s-indigo-cancels-over-230-flights-delays-870-due-to-microsoft-service-outage",
-     "site": "thestar.com.my"
     }
    ]
   },
@@ -370,5 +370,7 @@
     }
    ]
   }
- ]
+ ],
+ "lastError": "Unterminated string in JSON at position 182 (line 7 column 11)",
+ "lastErrorAt": 1797376197619
 }
