@@ -13,7 +13,8 @@ const NEWSLETTERS = [
   { name: "Evolving AI", match: /evolving/i },
 ];
 // Bump when the ranking or writing instructions change, so the next run ranks again even with no new issues.
-const RULES = 6;
+const RULES = 7;
+const FRESH_H = 30; // today's news leads: stories from the last 30 h come first, older ones only fill the gaps
 const DAYS = 3, MAX_ISSUES = 14, PER_ISSUE = 18, KEEP = 12, OUT = "news.json";
 const SKIP_HOST = /(^|\.)(beehiiv\.com|instagram\.com|facebook\.com|x\.com|twitter\.com|linkedin\.com|threads\.net|tiktok\.com|youtube\.com\/@|technology\.io|evolvingai\.io|uncoverai\.co|theaifield\.com|typeform\.com|google\.com\/forms|forms\.gle|apple\.com\/app-store|apps\.apple\.com|play\.google\.com|bit\.ly|sparkloop\.app|beehiiv\.net)$/i;
 const SKIP_TEXT = /^(read more|read online|view online|subscribe|sign up|unsubscribe|here|this|link|sponsor|advertise|learn more|try it|get started|click here)$/i;
@@ -138,7 +139,7 @@ async function rankWith(model, cands, key) {
   const list = cands.map((c, i) => `#${i} [${c.newsletter}, ${Math.round((Date.now() - c.at) / 3600000)}h ago] ${c.anchor} :: ${c.context}`).join("\n");
   const step1 = await gemini(model, key, `You pick the biggest AI and tech news for a student who follows AI closely.
 Below are story links from newsletter issues. Each line: #id [newsletter, age] link text :: context.
-Pick the ${KEEP} most important, surprising or impactful DISTINCT stories. Several newsletters often cover the same event: give it ONCE, with its best id in "id" and every other id about the same news in "also", even when the newsletters word it differently. Never list the same news twice. Closely related news of one day (one company's launches, one wave of outages) may be merged into one story.
+Today's news matters most: prefer stories from the last ${FRESH_H}h, and take older ones only when they are clearly bigger. Pick the ${KEEP} most important, surprising or impactful DISTINCT stories. Several newsletters often cover the same event: give it ONCE, with its best id in "id" and every other id about the same news in "also", even when the newsletters word it differently. Never list the same news twice. Closely related news of one day (one company's launches, one wave of outages) may be merged into one story.
 Prefer big AI launches, major company moves, research breakthroughs, security incidents and big money or policy news. Skip ads, sponsors, tool lists, tutorials, polls and self-promotion. Newer wins when importance is equal.
 For each pick also give "event": one plain sentence naming the single news event, and "key": a short lowercase key for that event (company-product-action, e.g. "openai-gpt-6.3-astra-launch"). Two picks must never share an event.
 Return JSON only: {"top":[{"id":number,"also":[numbers],"event":"","key":"","score":1-100}]} from biggest to smallest.
@@ -201,7 +202,9 @@ async function main() {
     const leads = []; for (const c of cands) if (!leads.some(l => l.subject === c.subject)) leads.push(c);
     result = { model: null, stories: leads.map(c => ({ ...c, title: c.subject || c.anchor, why: c.subject ? c.anchor : "", score: 0 })) };
   }
-  const stories = result.stories.slice(0, KEEP).map(s => {
+  const fresh = s => Date.now() - s.at < FRESH_H * 3600000;
+  const ordered = [...result.stories.filter(fresh), ...result.stories.filter(s => !fresh(s))];
+  const stories = ordered.slice(0, KEEP).map(s => {
     const title = clean(s.title), short = clean(s.short);
     return { id: sha(s.url), title, short: short && short.length <= 48 ? short : title.length <= 48 ? title : "", why: clean(s.why), source: s.newsletter, site: s.host, url: s.url, at: s.at, score: s.score,
       body: s.body && s.body.length ? s.body : leadOf(s.section), image: s.image || (s.also || []).map(x => x.image).find(Boolean) || null, points: s.points || [], sources: s.sources || [{ newsletter: s.newsletter, url: s.url, site: s.host }] };
