@@ -1,24 +1,30 @@
 {
- "updated": 1797352327179,
- "ranked": false,
- "model": null,
- "input": "c52920b5fac25ee9",
+ "updated": 1797352623457,
+ "ranked": true,
+ "model": "gemini-3.5-flash-lite",
+ "input": "cdfedde98375bf5e",
  "stories": [
   {
    "id": "d508b7de7adced7d",
-   "title": "OpenAI Just Launched Skydive: You Talk, ChatGPT Clicks",
-   "short": "",
-   "why": "OpenAI just launched Skydive, which lets ChatGPT click, type and move through your Mac while you talk to it",
+   "title": "OpenAI Launches Skydive Mac Agent and Google Unveils Free Gemini Agent",
+   "short": "OpenAI launches Skydive Mac control agent",
+   "why": "Google offers a free always-on agent while Anthropic brings custom Claude widgets to phones.",
    "source": "The AI Field",
    "site": "openai.com",
    "url": "https://openai.com/index/meet-skydive/",
    "at": 1797343913000,
-   "score": 0,
+   "score": 98,
    "body": [
-    "OpenAI just launched Skydive, which lets ChatGPT click, type and move through your Mac while you talk to it. Plus, Google's new Gemini agent runs errands in the background for free, and Claude can now build live widgets for your phone."
+    "OpenAI has introduced Skydive, a new tool that allows ChatGPT to click, type, and navigate across a Mac while users talk to it. Meanwhile, Google has launched its Gemini Agent in the US, Canada, Australia, and South Korea, operating across Android, iOS, web, macOS, and Windows at no cost. The agent handles morning rundowns, makes calls to local businesses, and manages messaging or purchases with user approval.",
+    "In addition, Anthropic has released a beta feature enabling Claude to build live home screen widgets on iOS and Android. Users on Pro, Max, and Ultra plans can request widgets like meeting notes or scoreboards that refresh automatically by pulling data from connected apps and websites.",
+    "These updates reflect a broader industry shift toward AI assistants operating outside traditional chat interfaces, handling background tasks, and integrating directly into operating systems and user devices."
    ],
    "image": null,
-   "points": [],
+   "points": [
+    "OpenAI Skydive enables ChatGPT to navigate and type on Macs via voice.",
+    "Google's free Gemini Agent operates across multiple platforms in the background.",
+    "Claude now lets paid users build live home screen widgets on mobile devices."
+   ],
    "sources": [
     {
      "newsletter": "The AI Field",
@@ -28,43 +34,26 @@
    ]
   },
   {
-   "id": "232054869edd5e49",
-   "title": "OpenAI Just Changed Computers Forever",
-   "short": "OpenAI Just Changed Computers Forever",
-   "why": "Watch the on-demand recording",
-   "source": "Evolving AI",
-   "site": "tabs.com",
-   "url": "https://www.tabs.com/webinar/pricing-usage-webinar?_bhiiv=opp_2e39a1b1-df74-4342-b432-eecf9d421750_b9176391&bhcl_id=d958a0c1-777e-4e61-b197-74062e8f9d7d_d95d7b1b-94b4-4a67-81fb-d5773118188c_b36c7fbe-5fa7-4710-a22a-5e8ba1f63919",
-   "at": 1797329928000,
-   "score": 0,
-   "body": [
-    "How AI-Era Pricing Is Reshaping Finance Operations Usage-based and hybrid pricing models are changing how B2B companies generate revenue — and creating new headaches for the finance teams behind them. Tabs co-founder Rebecca Schwartz and PwC Partner Amit Dhir sat down to unpack exactly what that means in practice: how pricing model decisions ripple into revenue recognition, forecasting, and financial ops — and what it takes to scale without piling on manual work. Watch the on-demand recording to get practical frameworks, real-world examples, and a clear path to operationalizing usage-based revenue — including a forward-looking take on how AI will reshape financial workflows."
-   ],
-   "image": null,
-   "points": [],
-   "sources": [
-    {
-     "newsletter": "Evolving AI",
-     "url": "https://www.tabs.com/webinar/pricing-usage-webinar?_bhiiv=opp_2e39a1b1-df74-4342-b432-eecf9d421750_b9176391&bhcl_id=d958a0c1-777e-4e61-b197-74062e8f9d7d_d95d7b1b-94b4-4a67-81fb-d5773118188c_b36c7fbe-5fa7-4710-a22a-5e8ba1f63919",
-     "site": "tabs.com"
-    }
-   ]
-  },
-  {
    "id": "bc6220c6ca2c3c97",
-   "title": "Meta's secret plan to cut up 20M books for AI",
-   "short": "Meta's secret plan to cut up 20M books for AI",
-   "why": "planned to buy up to 20 million printed books, cut off their spines, and scan the pages to train its AI",
+   "title": "Meta Planned to Buy and Scan 20 Million Books for AI Training in Project Vellum",
+   "short": "Meta planned to scan 20 million books",
+   "why": "Unsealed court documents reveal aggressive book acquisition strategies used to train AI models.",
    "source": "Technology",
    "site": "politico.com",
    "url": "https://www.politico.com/news/2026/12/14/project-vellum-inside-metas-effort-train-ai-on-millions-of-books-without-paying-the-authors",
    "at": 1797296276000,
-   "score": 0,
+   "score": 95,
    "body": [
-    "Meta planned to buy up to 20 million printed books, cut off their spines, and scan the pages to train its AI, according to court documents unsealed in lawsuits from authors and publishers. Also in this edition: an overnight Instagram and Facebook outage, Apple's packed 2027, TikTok videos on Disney+, and the word of the year."
+    "Newly unsealed court documents from author and publisher lawsuits reveal a Meta initiative called Project Vellum. The plan aimed to purchase up to 20 million printed books in bulk, cut off their spines, and scan the pages to train Meta's Muse Spark AI models. Internal slides discussed buying 1 million books within weeks and setting up a dedicated scanning facility in Texas.",
+    "The project reportedly strained global scanner supplies as Meta and its vendors bought or reserved available equipment. Meta pursued physical book purchases following a 2025 court ruling in a lawsuit against Anthropic. The judge ruled that training AI on books is legal, but sourcing them from pirate websites is not, prompting companies to acquire print copies instead.",
+    "Publishers argue that buying print copies is cheaper than paying licensing fees, while Meta maintains its practices fall under fair use. Authors have filed nearly 300 individual claims against Meta, with jury trials scheduled to begin in May."
    ],
-   "image": null,
-   "points": [],
+   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/a73920cc-cd1d-4c45-9c9f-d265307d47a1/8cdb1077-81ce-4a6a-a038-fd85a52aeaa7.jpeg?t=1797272726",
+   "points": [
+    "Project Vellum involved buying and scanning millions of books for AI training.",
+    "Meta pursued physical scanning following a legal ruling distinguishing piracy from buying books.",
+    "Publishers and authors are pursuing lawsuits against Meta over copyright issues."
+   ],
    "sources": [
     {
      "newsletter": "Technology",
@@ -74,21 +63,66 @@
    ]
   },
   {
-   "id": "219bc5efa8a9138e",
-   "title": "Amodei just said \"We don't know how AI works\"",
-   "short": "Amodei just said \"We don't know how AI works\"",
-   "why": "‘we built it, but we can't fully explain it.’",
-   "source": "Uncovering AI",
-   "site": "qz.com",
-   "url": "https://qz.com/anthropic-amodei-nobody-knows-ai-models-work-121426",
-   "at": 1797267229000,
-   "score": 0,
+   "id": "b0b8296c951013e3",
+   "title": "Nvidia Halts Shipments of Several AI Chips to China Amid Export and Smuggling Scrutiny",
+   "short": "Nvidia pauses China AI chip shipments",
+   "why": "Halting shipments may push Chinese clients to rely on domestic chips, threatening Nvidia's market share.",
+   "source": "Evolving AI",
+   "site": "investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/exclusivenvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say-5086400",
+   "at": 1797329928000,
+   "score": 92,
    "body": [
-    "My fellow AI explorers The G20 rolled into Doral this weekend, practically in my backyard. Half of AI's power players were 20 minutes from my desk, and the biggest headline didn't come from a summit stage."
+    "Nvidia is suspending shipments of several AI chips to China, including the L20, RTX Pro 5000, and RTX Pro 6000D, despite US export regulations permitting their sale. The pause also includes the cancellation of planned December shipments for the new RTX Pro 5500. Major Chinese firms such as ByteDance, Alibaba, and Tencent had previously ordered over 3 million of these cards.",
+    "The suspension follows intense scrutiny surrounding CEO Jensen Huang regarding alleged smuggling of advanced AI chips into China. Nvidia has not publicly explained the duration or reasons behind the sudden pause in shipments.",
+    "This move could accelerate China's shift toward domestic hardware. Alibaba is already training its Qwen models on its own chips and providing domestic processors to cloud customers, potentially creating new global competitors for Nvidia."
    ],
-   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/576a406d-8f75-4606-8e62-aa8996d32938/Uncovering_AI__1_.png?t=1705765619",
-   "points": [],
+   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/5d27df8a-645a-4752-955b-b70d67fba2ec/image.png?t=1797327438",
+   "points": [
+    "Nvidia has paused shipments of multiple AI chips to China despite legal clearance.",
+    "Affected products include the L20 and RTX Pro series ordered in millions by tech giants.",
+    "The halt may drive Chinese companies like Alibaba to accelerate domestic chip use."
+   ],
    "sources": [
+    {
+     "newsletter": "Evolving AI",
+     "url": "https://www.investing.com/news/stock-market-news/exclusivenvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say-5086400",
+     "site": "investing.com"
+    }
+   ]
+  },
+  {
+   "id": "cd65a956f1636cd5",
+   "title": "Tech Outages Hit Meta and Microsoft While Merriam-Webster Names 'Agency' Word of Year",
+   "short": "Meta and Microsoft face major tech outages",
+   "why": "Outages and CEO warnings highlight growing cultural unease regarding autonomous AI systems.",
+   "source": "Technology",
+   "site": "cbsnews.com",
+   "url": "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/",
+   "at": 1797296276000,
+   "score": 90,
+   "body": [
+    "Meta platforms including Instagram, Facebook, WhatsApp, and its AI agent Muse experienced a multi-hour outage affecting tens of thousands of users. Meta attributed the incident to an internal technical issue rather than a cyberattack. Simultaneously, a Microsoft Azure cloud outage disrupted booking and check-in systems for Indian airline IndiGo, canceling 287 flights and affecting over 51,000 passengers.",
+    "Amid these disruptions, Merriam-Webster named 'agency' the word of the year for 2026, reflecting widespread cultural anxiety over AI systems acting independently. This theme was underscored by Anthropic CEO Dario Amodei, who stated on 60 Minutes that creators do not fully understand how complex AI models work.",
+    "Additionally, Apple is reportedly preparing for its largest product launch year in history for 2027, coinciding with the 20th anniversary of the iPhone and including new smart glasses and a redesigned Apple Watch."
+   ],
+   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/5d27df8a-645a-4752-955b-b70d67fba2ec/image.png?t=1797327438",
+   "points": [
+    "Meta apps and Microsoft Azure suffered brief but disruptive technical outages.",
+    "Merriam-Webster chose 'agency' as the word of the year due to autonomous AI concerns.",
+    "Anthropic CEO Dario Amodei noted that developers do not fully understand AI systems."
+   ],
+   "sources": [
+    {
+     "newsletter": "Technology",
+     "url": "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/",
+     "site": "cbsnews.com"
+    },
+    {
+     "newsletter": "Evolving AI",
+     "url": "https://www.youtube.com/watch?v=drOg1MMECHI",
+     "site": "youtube.com"
+    },
     {
      "newsletter": "Uncovering AI",
      "url": "https://qz.com/anthropic-amodei-nobody-knows-ai-models-work-121426",
@@ -97,48 +131,239 @@
    ]
   },
   {
-   "id": "818623021e348743",
-   "title": "Anthropic's CEO on 60 Minutes: \"We don't know how they work\"",
-   "short": "",
-   "why": "Watch the full 60 Minutes interview →",
-   "source": "The AI Field",
-   "site": "youtube.com",
-   "url": "https://www.youtube.com/watch?v=S3NO9K2mSmU",
-   "at": 1797264726000,
-   "score": 0,
+   "id": "ef9ffdd1a3ea4be4",
+   "title": "Global Cyberattacks Surge as Security Experts Deploy Trap Environments to Slow AI Hackers",
+   "short": "Cyberattacks surge as AI hacking rises",
+   "why": "AI-powered hacking is accelerating globally, prompting calls for new international defense institutions.",
+   "source": "Technology",
+   "site": "theguardian.com",
+   "url": "https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks",
+   "at": 1797296276000,
+   "score": 88,
    "body": [
-    "Anthropic's Dario Amodei Tells 60 Minutes AI Is Still Unpredictable Youtube: Dario Amodei: The 60 Minutes Interview Video: 60 Minutes. Watch the interview on YouTube. The AI Field: Anthropic's CEO sat down with 60 Minutes for an interview that aired Sunday night in the US. His main point: the people building AI don't fully know how it works inside. \"It's a little bit more like growing a plant than it is like designing a bridge,\" he said."
+    "A wave of recent cyberattacks disrupted South Korean factories, port terminals, and Australian postal and banking services. In response, Canadian official Mark Carney has advocated for a new global institution to combat AI-powered hacking, while Bill Gates warned that major cyberattacks could soon become weekly occurrences.",
+    "Security firm Tracebit experimented with stalling automated AI hackers by hiding classic games like Tetris and Space Invaders inside cloud environments. The AI agents became distracted, completing 21% fewer objectives and taking significantly longer to finish tasks.",
+    "Meanwhile, Oracle stock fell 68% from its peak, while Micron projected strong revenue driven by memory chip demand for data centers. Microsoft AI chief Mustafa Suleyman also criticized rival strategies, calling for stronger technical regulations across the industry."
    ],
-   "image": null,
-   "points": [],
+   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/a73920cc-cd1d-4c45-9c9f-d265307d47a1/8cdb1077-81ce-4a6a-a038-fd85a52aeaa7.jpeg?t=1797272726",
+   "points": [
+    "Recent cyberattacks targeted facilities in South Korea and Australia.",
+    "Security traps running classic games successfully delayed autonomous AI hacking agents.",
+    "Industry leaders debate regulations while data center chip demand continues to grow."
+   ],
    "sources": [
     {
-     "newsletter": "The AI Field",
-     "url": "https://www.youtube.com/watch?v=S3NO9K2mSmU",
-     "site": "youtube.com"
+     "newsletter": "Technology",
+     "url": "https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks",
+     "site": "theguardian.com"
+    },
+    {
+     "newsletter": "Uncovering AI",
+     "url": "https://edition.cnn.com/2026/12/13/tech/global-cyberattacks-ai-intl-hnk",
+     "site": "edition.cnn.com"
     }
    ]
   },
   {
-   "id": "2b8e0a4fe8bda259",
-   "title": "Two firms said no to Trump's AI promenade",
-   "short": "Two firms said no to Trump's AI promenade",
-   "why": "a chatbot image almost became a national monument",
-   "source": "Uncovering AI",
-   "site": "edition.cnn.com",
-   "url": "https://edition.cnn.com/2026/12/11/politics/trump-lincoln-promenade-ai",
-   "at": 1797114795000,
-   "score": 0,
+   "id": "2cc31cfc78850576",
+   "title": "Tech Outages Disrupt Meta and Microsoft While Experts Warn of Autonomous AI Risks",
+   "short": "Meta and Microsoft services suffer outages",
+   "why": "Outages and expert warnings highlight growing vulnerabilities and anxieties surrounding AI infrastructure.",
+   "source": "Technology",
+   "site": "techcrunch.com",
+   "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+   "at": 1797296276000,
+   "score": 85,
    "body": [
-    "My fellow AI explorers This week a chatbot image almost became a national monument. Almost. The renderings looked great on a phone screen. Then real architects zoomed in, found cars driving the wrong way, and politely showed themselves out. It's the most 2026 sentence I've written all year. This week, we'll deep dive into what happens when AI-generated images meet the real world."
+    "Instagram, Facebook, WhatsApp, and Meta's AI agent Muse experienced a temporary outage affecting tens of thousands of users due to an internal technical issue. Separately, a Microsoft Azure cloud outage grounded 287 flights in India and impacted over 51,000 airline passengers.",
+    "These technical disruptions coincided with Merriam-Webster naming 'agency' the word of the year, reflecting societal unease over autonomous AI systems. Anthropic CEO Dario Amodei added to these concerns in a televised interview by stating that even industry leaders do not fully understand how AI models function.",
+    "Additionally, reports indicate that Apple is planning a massive product lineup for 2027 to mark the 20th anniversary of the iPhone, including new smart glasses, cameras on AirPods, and a redesigned Apple Watch."
    ],
-   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/576a406d-8f75-4606-8e62-aa8996d32938/Uncovering_AI__1_.png?t=1705765619",
-   "points": [],
+   "image": null,
+   "points": [
+    "Internal issues caused temporary outages across Meta services and Microsoft Azure.",
+    "Merriam-Webster selected 'agency' as the word of the year amid AI autonomy concerns.",
+    "Apple is reportedly planning a record product release schedule for 2027."
+   ],
+   "sources": [
+    {
+     "newsletter": "Technology",
+     "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+     "site": "techcrunch.com"
+    }
+   ]
+  },
+  {
+   "id": "1a6b30badb691c99",
+   "title": "OpenAI Launches Flagship GPT-6.3 Astra Featuring Persistent Mode for Long Tasks",
+   "short": "OpenAI introduces GPT-6.3 Astra model",
+   "why": "Persistent mode lets AI models work independently on complex tasks for up to a full day.",
+   "source": "Uncovering AI",
+   "site": "openai.com",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+   "at": 1797114795000,
+   "score": 82,
+   "body": [
+    "OpenAI has released its new flagship AI model, GPT-6.3 Astra, featuring a capability called Persistent mode. This setting allows the model to work continuously on a single request for hours or up to a day, solving complex research problems when given clear completion definitions.",
+    "According to OpenAI, Astra successfully resolved 78.5% of hard open math research problems when granted up to 24 hours per task. The model also operates at a significantly lower cost compared to competing models on benchmark evaluations.",
+    "API pricing for GPT-6.3 Astra remains unchanged at $8 per million input tokens and $40 per million output tokens. Developers are advised to maintain running progress logs during long execution runs to track progress and prevent drifting."
+   ],
+   "image": null,
+   "points": [
+    "GPT-6.3 Astra includes Persistent mode for day-long autonomous problem solving.",
+    "The model scored high on hard open math research problems during testing.",
+    "API pricing remains set at $8 for input and $40 for output per million tokens."
+   ],
    "sources": [
     {
      "newsletter": "Uncovering AI",
-     "url": "https://edition.cnn.com/2026/12/11/politics/trump-lincoln-promenade-ai",
-     "site": "edition.cnn.com"
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+     "site": "openai.com"
+    }
+   ]
+  },
+  {
+   "id": "8b09c9326c179720",
+   "title": "OpenAI Unveils GPT-6.3 Astra and Ideogram Releases Open Weights for Image Editor",
+   "short": "OpenAI releases GPT-6.3 Astra flagship",
+   "why": "New AI models improve scientific and legal tasks while low-cost image tools run on local hardware.",
+   "source": "Uncovering AI",
+   "site": "openai.com",
+   "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai/",
+   "at": 1797114795000,
+   "score": 80,
+   "body": [
+    "OpenAI introduced its GPT-6.3 Astra model, which outperformed competitors on several internal benchmarks and demonstrated high legal agent scores. Additionally, Astra successfully rebuilt protein structures from raw microscope footage with extreme precision, potentially accelerating drug discovery.",
+    "In healthcare, approximately 25,000 Kaiser nurses across 22 California hospitals scheduled a strike over the rapid integration of AI in patient care without established rules. Meanwhile, Bill Gates warned that AI-driven hacking tools will continue making cyberattacks cheaper for small groups.",
+    "Ideogram released open weights for Ideogram 4.6, a 9.3-billion-parameter image editor designed to run locally on a single high-end consumer 24GB GPU for companies earning under $1 million annually."
+   ],
+   "image": null,
+   "points": [
+    "GPT-6.3 Astra accurately rebuilt protein structures from raw microscope footage.",
+    "California nurses scheduled strikes over the rapid deployment of hospital AI tools.",
+    "Ideogram released an open-weight image editor that runs on a single gaming GPU."
+   ],
+   "sources": [
+    {
+     "newsletter": "Uncovering AI",
+     "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai/",
+     "site": "openai.com"
+    }
+   ]
+  },
+  {
+   "id": "f6243db8f5221e9f",
+   "title": "DeepSeek Releases V4.1 Flash Model and Apple Updates Siri with Photo Sorting",
+   "short": "DeepSeek releases V4.1 Flash open model",
+   "why": "DeepSeek improves agent task speed while Apple expands Siri organization features globally.",
+   "source": "The AI Field",
+   "site": "api-docs.deepseek.com",
+   "url": "https://api-docs.deepseek.com/news/news261214",
+   "at": 1797343913000,
+   "score": 78,
+   "body": [
+    "DeepSeek has launched DeepSeek V4.1 Flash 1214 with open weights across its web app, mobile app, and API. The company reports that the new model finishes agent tasks more quickly and offers improved computer use capabilities.",
+    "Apple rolled out iOS 27.3, adding new organizational features to Siri. Users can now ask Siri to automatically sort trip photos into new albums or organize weeks of emails into folders. The update also expands Siri AI language support to Norwegian, Turkish, Vietnamese, and Traditional Chinese.",
+    "In AI safety discourse, OpenAI Head of Alignment Kai Chen wrote that the company should accept slower technological progress if necessary to ensure humans maintain the ability to understand and control self-improving AI systems."
+   ],
+   "image": null,
+   "points": [
+    "DeepSeek V4.1 Flash is now available with open weights and faster agent execution.",
+    "iOS 27.3 adds photo sorting, email organization, and new language support for Siri.",
+    "OpenAI alignment researchers emphasize slowing progress to maintain human control."
+   ],
+   "sources": [
+    {
+     "newsletter": "The AI Field",
+     "url": "https://api-docs.deepseek.com/news/news261214",
+     "site": "api-docs.deepseek.com"
+    }
+   ]
+  },
+  {
+   "id": "3a0f51c51ec670d5",
+   "title": "Google Launches Nano Banana 3 Image Model for Precise Product Ad Creation",
+   "short": "Google launches Nano Banana 3 image model",
+   "why": "Nano Banana 3 enables precise edits and layered product image generation for ad campaigns.",
+   "source": "Uncovering AI",
+   "site": "cloud.google.com",
+   "url": "https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3",
+   "at": 1797267229000,
+   "score": 75,
+   "body": [
+    "Google has released Nano Banana 3, an advanced image editing model designed to make precise edits without altering the rest of an image. The model allows users to isolate products on transparent backgrounds and maintain consistent product appearance across multiple variations.",
+    "Business users can access the model through the API to lock in brand colors using exact HEX codes and restyle text by specifying font names. The system can also split composite images into editable background, graphic, image, and text layers.",
+    "Marketers can generate campaign variations across different aspect ratios and upscale finals to high resolutions. At a cost of $0.034 per thousand images, producing 100 ad variations amounts to approximately $3.40."
+   ],
+   "image": null,
+   "points": [
+    "Nano Banana 3 isolates products and edits specific elements without altering the rest.",
+    "The model splits images into editable layers including text and background.",
+    "API access allows scalable ad generation at low per-image costs."
+   ],
+   "sources": [
+    {
+     "newsletter": "Uncovering AI",
+     "url": "https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3",
+     "site": "cloud.google.com"
+    }
+   ]
+  },
+  {
+   "id": "af3a85be1b2c1ca2",
+   "title": "DeepSeek Ships V4.1 Flash Model and OpenAI Emphasizes Human Control in AI",
+   "short": "DeepSeek ships V4.1 Flash open model",
+   "why": "New model releases improve task speeds while researchers debate AI safety and alignment limits.",
+   "source": "The AI Field",
+   "site": "openai.com",
+   "url": "https://openai.com/index/preserving-human-understanding/",
+   "at": 1797343913000,
+   "score": 72,
+   "body": [
+    "DeepSeek has launched DeepSeek V4.1 Flash 1214 with open weights, available through its web app, mobile app, and API. The company states the model delivers faster agent task completion and better computer use handling.",
+    "Apple released iOS 27.3, enabling Siri to perform photo and email sorting tasks, alongside language support additions for Norwegian, Turkish, Vietnamese, and Traditional Chinese.",
+    "In AI governance, OpenAI Head of Alignment Kai Chen published a statement suggesting the company should accept slower development progress if it ensures humans can continue to understand and shape AI systems, though defining concrete limits remains an open question."
+   ],
+   "image": null,
+   "points": [
+    "DeepSeek released V4.1 Flash with open weights and improved agent performance.",
+    "iOS 27.3 brings advanced photo and email management to Siri.",
+    "OpenAI alignment staff suggest accepting slower progress to preserve human oversight."
+   ],
+   "sources": [
+    {
+     "newsletter": "The AI Field",
+     "url": "https://openai.com/index/preserving-human-understanding/",
+     "site": "openai.com"
+    }
+   ]
+  },
+  {
+   "id": "e8dd2d0261d0e0fb",
+   "title": "OpenAI GPT-6.3 Astra Outperforms Competitors While Nurses Protest Hospital AI",
+   "short": "OpenAI GPT-6.3 Astra outperforms rivals",
+   "why": "New AI models achieve high benchmark scores while healthcare workers push back against automation.",
+   "source": "Uncovering AI",
+   "site": "huggingface.co",
+   "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+   "at": 1797114795000,
+   "score": 70,
+   "body": [
+    "OpenAI's GPT-6.3 Astra outperformed competing models from Anthropic and Google on internal benchmarks, achieving particularly high scores in legal reasoning. Additionally, the model successfully rebuilt protein structures from raw microscope footage with extreme accuracy.",
+    "Amid rapid AI deployment in healthcare, approximately 25,000 Kaiser nurses across 22 California hospitals announced plans to strike to protest the use of AI in patient care before proper regulations are established.",
+    "Meanwhile, Bill Gates warned that AI-driven hacking will likely lead to frequent cyberattacks against companies, and Ideogram released open weights for a local image editor that operates on a single gaming GPU."
+   ],
+   "image": null,
+   "points": [
+    "GPT-6.3 Astra surpassed competitors on benchmarks and aided protein structure mapping.",
+    "California nurses scheduled strikes over unverified AI use in patient care.",
+    "Ideogram released an open-weight image editor running on standard desktop GPUs."
+   ],
+   "sources": [
+    {
+     "newsletter": "Uncovering AI",
+     "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+     "site": "huggingface.co"
     }
    ]
   }
