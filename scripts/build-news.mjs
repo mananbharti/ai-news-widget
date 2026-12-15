@@ -92,21 +92,24 @@ async function readIssues() {
 }
 
 async function pickModel(key) {
-  if (process.env.GEMINI_MODEL) return process.env.GEMINI_MODEL;
+  if (process.env.GEMINI_MODEL) return [process.env.GEMINI_MODEL];
   const r = await fetch("https://generativelanguage.googleapis.com/v1beta/models?pageSize=200", { headers: { "x-goog-api-key": key } });
   if (!r.ok) throw new Error("Gemini model list: HTTP " + r.status);
   const names = ((await r.json()).models || []).filter(m => (m.supportedGenerationMethods || []).includes("generateContent")).map(m => m.name.replace(/^models\//, ""));
   const lite = names.filter(n => /flash-lite/i.test(n) && !/preview|exp|image|tts|audio|live/i.test(n));
   const ver = n => (n.match(/(\d+(?:\.\d+)?)/) || [0, 0])[1] * 1;
   lite.sort((a, b) => ver(b) - ver(a) || a.length - b.length);
-  if (!lite.length) throw new Error("No Flash-Lite model is available to this key");
-  return lite[0];
+  // Backups for when Flash-Lite is overloaded: the plain Flash models, newest first.
+  const flash = names.filter(n => /flash/i.test(n) && !/lite|preview|exp|image|tts|audio|live/i.test(n)).sort((a, b) => ver(b) - ver(a) || a.length - b.length);
+  const list = [...lite.slice(0, 1), ...flash.slice(0, 2)];
+  if (!list.length) throw new Error("No Flash model is available to this key");
+  return list;
 }
 
 async function gemini(model, key, prompt, maxTokens, tries = 3) {
   for (let n = 1; ; n++) {
     try { return await geminiOnce(model, key, prompt, maxTokens); }
-    catch (e) { if (n >= tries) throw e; console.error(`Gemini try ${n} failed: ${e.message}`); await new Promise(r => setTimeout(r, 20000 * n)); }
+    catch (e) { if (n >= tries || /HTTP 4(00|01|03|04)/.test(e.message)) throw e; console.error(`Gemini try ${n} failed: ${e.message}`); await new Promise(r => setTimeout(r, 20000 * n)); }
   }
 }
 async function geminiOnce(model, key, prompt, maxTokens) {
@@ -122,7 +125,16 @@ async function geminiOnce(model, key, prompt, maxTokens) {
 
 // Step 1 picks and merges; step 2 writes the widget headline and the story page from the newsletters' own text.
 async function rank(cands, key) {
-  const model = await pickModel(key);
+  const models = await pickModel(key);
+  let lastError = null;
+  for (const model of models) {
+    try { return await rankWith(model, cands, key); }
+    catch (e) { lastError = e; console.error(`${model} failed: ${e.message}`); }
+  }
+  throw lastError;
+}
+
+async function rankWith(model, cands, key) {
   const list = cands.map((c, i) => `#${i} [${c.newsletter}, ${Math.round((Date.now() - c.at) / 3600000)}h ago] ${c.anchor} :: ${c.context}`).join("\n");
   const step1 = await gemini(model, key, `You pick the biggest AI and tech news for a student who follows AI closely.
 Below are story links from newsletter issues. Each line: #id [newsletter, age] link text :: context.
