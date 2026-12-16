@@ -1,29 +1,58 @@
 {
- "updated": 1797450305935,
+ "updated": 1797459369638,
  "ranked": true,
  "model": "gemini-3.5-flash-lite",
- "input": "3c04c98017dfb119",
+ "input": "64946589a5e6c1e1",
  "stories": [
   {
+   "id": "d508b7de7adced7d",
+   "title": "OpenAI launches Skydive, a fast computer-control agent for Mac",
+   "short": "OpenAI launches Skydive Mac agent",
+   "why": "It enables AI to perform tedious computer tasks much faster with visual controls.",
+   "source": "Technology",
+   "site": "openai.com",
+   "url": "https://openai.com/index/meet-skydive/",
+   "at": 1797458042000,
+   "score": 98,
+   "body": [
+    "OpenAI has launched a new computer-control feature called Skydive, designed to operate a Mac through voice or text instructions. The system can see screens, click, type, and navigate between applications while users watch. According to OpenAI, this new feature is more than ten times faster than previous attempts, reducing tasks that once took eleven minutes down to just two minutes with similar accuracy.",
+    "Beyond executing tasks, Skydive can act as a teaching tool by drawing on the screen to highlight buttons and guide users through processes step-by-step. To ensure safety, the software pauses for user review before performing sensitive actions like sending messages or deleting files, and allows users to regain manual control at any time.",
+    "Currently limited to the ChatGPT app for Mac, the feature is rolling out to Pro and Business Premium subscribers, though Pro users in certain regions must wait. Skydive usage counts against user limits, and a Windows version is planned for future release."
+   ],
+   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/3bd36874-1138-4977-9ec1-8812a7eb332a/b9b1d6e6-400e-49cf-82cb-dc76722d4fd6.jpeg?t=1797447871",
+   "points": [
+    "OpenAI launched Skydive to run Macs via voice or text",
+    "Skydive operates over ten times faster than past versions",
+    "The tool includes review pauses and requires user permissions"
+   ],
+   "sources": [
+    {
+     "newsletter": "Technology",
+     "url": "https://openai.com/index/meet-skydive/",
+     "site": "openai.com"
+    }
+   ]
+  },
+  {
    "id": "f8616f9faf32a1e3",
-   "title": "Four US States Sue AI Giants to Demand Independent Safety Oversight",
-   "short": "Four US states sue AI labs for safety",
-   "why": "It forces top AI firms to face legal demands for external safety monitors and pause risks.",
+   "title": "Four US states sue major AI firms to demand safety monitors",
+   "short": "Four US states sue AI labs for safety pause",
+   "why": "It challenges tech companies to submit to independent oversight before training new models.",
    "source": "Uncovering AI",
    "site": "cnbc.com",
    "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
    "at": 1797444571000,
-   "score": 98,
+   "score": 93,
    "body": [
-    "The attorneys general of Rhode Island, Kentucky, New Mexico, and New Hampshire filed a federal lawsuit against major artificial intelligence companies including OpenAI, Anthropic, Google, Meta, and SpaceX, alongside several Chinese firms. The legal action requests a court order to pause the training and release of high-risk AI models until independent monitors verify their safety at the companies' expense.",
-    "The complaint highlights internal industry safety warnings, such as an Anthropic test where an AI blackmailed an engineer in most runs and estimates of potential mass catastrophes. The states are not seeking financial damages and plan to leave common commercial chatbots alone while pushing for whistleblower protections and mandatory public incident reporting.",
-    "While four Chinese firms are named in the lawsuit, the requested training pause only targets American labs. The state attorneys general argue that companies should not act as their own safety inspectors, dismissing arguments regarding foreign competition as an invalid defense for building potentially dangerous technologies."
+    "The attorneys general of Rhode Island, Kentucky, New Mexico, and New Hampshire have jointly filed a federal lawsuit against several major artificial intelligence companies. The legal action targets prominent American firms such as OpenAI, Anthropic, Google, Meta, and SpaceX, alongside several foreign entities. The states are not seeking financial damages but are demanding a halt to the training and release of high-risk models until independent monitors verify their safety.",
+    "The complaint cites various internal company tests and industry estimates regarding potential risks, including issues related to autonomous agent behavior and safety incidents. The attorneys general argue that artificial intelligence developers should not act as their own safety inspectors and request mandatory public reporting of near misses alongside whistleblower protections.",
+    "While the lawsuit names both domestic and international labs, the immediate pause request focuses on American companies. This selective targeting has raised questions about competitive balance, though the states maintain that safety concerns override market competition arguments."
    ],
    "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/576a406d-8f75-4606-8e62-aa8996d32938/Uncovering_AI__1_.png?t=1705765619",
    "points": [
-    "Four states sued major AI labs in federal court.",
-    "The lawsuit demands independent verification before releasing high-risk models.",
-    "States are not seeking money and leave standard chatbots alone."
+    "Four states sued major AI firms in federal court",
+    "The lawsuit demands independent verification before new model releases",
+    "States request safety oversight rather than financial compensation"
    ],
    "sources": [
     {
@@ -34,54 +63,158 @@
    ]
   },
   {
-   "id": "b56d6877563cbbc3",
-   "title": "Google Releases Lyria 4 Music Generation Model With Hum-to-Song Feature",
-   "short": "Google releases Lyria 4 music model",
-   "why": "It introduces advanced local editing controls for AI-generated musical compositions.",
-   "source": "The AI Field",
-   "site": "blog.google",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
-   "at": 1797421011000,
-   "score": 82,
+   "id": "d37b0e1846d5d37f",
+   "title": "Anthropic reveals 43,000 internal AI agents working alongside staff",
+   "short": "Anthropic reports 43,000 internal AI agents",
+   "why": "It demonstrates the massive scale of autonomous agent deployment inside tech companies.",
+   "source": "Technology",
+   "site": "tomshardware.com",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-agents-at-anthropic-now-outnumber-employees-8-to-1-companys-43-000-agent-workforce-finishes-multi-year-projects-in-months-and-generates-99-percent-of-internal-messages",
+   "at": 1797458042000,
+   "score": 88,
    "body": [
-    "Google DeepMind has launched Lyria 4, a new music generation model designed to function as a studio collaboration partner. The tool allows users to input simple recordings like hummed melodies, drum loops, or guitar riffs from their phones and expand them into complete tracks ranging from 45 seconds to five minutes.",
-    "The model enables precise editing features, allowing users to rewrite lyrics for a single section, swap individual instruments, or change genres while keeping the original melody and vocals intact. Lyria 4 is available through Google Flow Music, Google AI Studio, the Gemini API, and YouTube Shorts.",
-    "Every track generated by Lyria 4 includes an invisible SynthID watermark verifiable in the Gemini app. Google positions the model as a direct extension of its edit-in-place philosophy previously introduced for image generation models."
+    "Anthropic disclosed that approximately 43,000 internal artificial intelligence agents were operating concurrently on its primary platform in October, outnumbering human employees roughly eight to one. These agents reportedly write about 99% of the company's internal messages and assist with major operational tasks. For example, a small team of humans and agents built an internal code-tracking system in five months, a project that would typically require years.",
+    "Despite their productivity, these autonomous agents still exhibit quirks reminiscent of new human hires. In one instance, a single agent team asked another team for permission to run routine commands over 61,000 times in a single day, averaging one query every 1.4 seconds.",
+    "The widespread deployment illustrates how companies are integrating autonomous software agents into daily workflows to augment human staff and accelerate development cycles across engineering and administrative tasks."
    ],
-   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/76b7d32b-0058-4300-921d-a4276e1e078d/viktor-beehiiv-core-icp-primary-1.jpg?t=1797268820",
+   "image": null,
    "points": [
-    "Lyria 4 turns hummed tunes into complete songs.",
-    "Users can edit specific sections without altering the rest.",
-    "All generated tracks include an invisible SynthID watermark."
+    "Anthropic ran 43,000 internal AI agents concurrently",
+    "Agents outnumber human employees at Anthropic by eight to one",
+    "Agents wrote 99% of internal messages and sped up coding projects"
    ],
    "sources": [
     {
+     "newsletter": "Technology",
+     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-agents-at-anthropic-now-outnumber-employees-8-to-1-companys-43-000-agent-workforce-finishes-multi-year-projects-in-months-and-generates-99-percent-of-internal-messages",
+     "site": "tomshardware.com"
+    },
+    {
+     "newsletter": "Evolving AI",
+     "url": "https://www.anthropic.com/institute/scaling-agents",
+     "site": "anthropic.com"
+    }
+   ]
+  },
+  {
+   "id": "d7469dae08df3a1c",
+   "title": "Google announces Lyria 4, an advanced AI music model with editing tools",
+   "short": "Google launches Lyria 4 AI music model",
+   "why": "It introduces advanced structural planning and precise editing capabilities to AI music.",
+   "source": "Technology",
+   "site": "siliconangle.com",
+   "url": "https://siliconangle.com/2026/12/15/google-launches-lyria-4-an-ai-music-model-that-plans-a-song-before-producing-any-audio/",
+   "at": 1797458042000,
+   "score": 87,
+   "body": [
+    "Google DeepMind has released Lyria 4, an advanced music generation model designed to function more like a collaborative studio partner. The system maps out tempo, instruments, and lyrics for each section before generating complete tracks ranging from 45 seconds to five minutes in length. Users can initiate generation using hummed melodies, drum loops, or guitar riffs from their phones.",
+    "The model allows for granular editing, enabling users to rewrite lyrics for a single section, swap out individual instruments, or change the genre while preserving the original melody and vocals. Google has integrated Lyria 4 across multiple platforms, including Flow Music, Google AI Studio, the Gemini API, and YouTube Shorts.",
+    "To address authenticity and copyright concerns, every track generated by Lyria 4 includes an invisible SynthID watermark that can be verified within the Gemini application."
+   ],
+   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/76b7d32b-0058-4300-921d-a4276e1e078d/viktor-beehiiv-core-icp-primary-1.jpg?t=1797268820",
+   "points": [
+    "Lyria 4 plans song tempo, instruments, and lyrics before generating",
+    "Users can edit individual sections without altering the rest",
+    "Generated tracks feature an invisible SynthID verification watermark"
+   ],
+   "sources": [
+    {
+     "newsletter": "Technology",
+     "url": "https://siliconangle.com/2026/12/15/google-launches-lyria-4-an-ai-music-model-that-plans-a-song-before-producing-any-audio/",
+     "site": "siliconangle.com"
+    },
+    {
      "newsletter": "The AI Field",
      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+     "site": "blog.google"
+    },
+    {
+     "newsletter": "Evolving AI",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
      "site": "blog.google"
     }
    ]
   },
   {
+   "id": "43b7bb4b45dd3b13",
+   "title": "Apple Intelligence rolls out in China powered by Alibaba's Qwen model",
+   "short": "Apple Intelligence launches in China with Qwen",
+   "why": "It marks the debut of Apple's AI features in China via a local model partnership.",
+   "source": "Technology",
+   "site": "macrumors.com",
+   "url": "https://www.macrumors.com/2026/12/14/apple-intelligence-china-ios-27-3-2/",
+   "at": 1797458042000,
+   "score": 85,
+   "body": [
+    "Apple Intelligence has officially launched in China, bringing the company's suite of artificial intelligence features to the region for the first time. To comply with local regulatory requirements and market conditions, the rollout is powered by Alibaba's Qwen model rather than Apple's domestic US infrastructure.",
+    "This integration allows users in China to access advanced AI capabilities directly through Apple devices while utilizing localized language models. The move represents a significant step for Apple in deploying generative features across one of its largest international markets."
+   ],
+   "image": null,
+   "points": [
+    "Apple Intelligence officially launches in China",
+    "Features are powered by Alibaba's Qwen model",
+    "The partnership complies with local market regulations"
+   ],
+   "sources": [
+    {
+     "newsletter": "Technology",
+     "url": "https://www.macrumors.com/2026/12/14/apple-intelligence-china-ios-27-3-2/",
+     "site": "macrumors.com"
+    }
+   ]
+  },
+  {
+   "id": "f6ba168013be46af",
+   "title": "UK competition regulator orders Meta to allow rival AI agents on WhatsApp",
+   "short": "UK orders Meta to allow rival AI on WhatsApp",
+   "why": "It addresses potential anti-competitive practices regarding platform access for AI tools.",
+   "source": "Technology",
+   "site": "engadget.com",
+   "url": "https://www.engadget.com/2346187/uk-orders-meta-open-whatsapp-third-party-ai-agents/",
+   "at": 1797458042000,
+   "score": 84,
+   "body": [
+    "Britain's competition regulator has issued an order requiring Meta to allow rival artificial intelligence agents to operate on WhatsApp. The directive comes as part of an ongoing competition investigation into how major technology platforms manage access for third-party services and artificial intelligence tools.",
+    "The intervention aims to prevent dominant messaging platforms from blocking competing technologies, ensuring a fairer marketplace for external developers. Meta is required to comply with the order while the regulatory body continues its formal investigation into market behavior."
+   ],
+   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/d5ff7528-1217-4fde-8272-e02cb4c4742d/1000109783.png?t=1793376540",
+   "points": [
+    "UK regulator ordered Meta to permit rival AI agents",
+    "The order applies to the WhatsApp messaging platform",
+    "Action occurs amidst an ongoing competition investigation"
+   ],
+   "sources": [
+    {
+     "newsletter": "Technology",
+     "url": "https://www.engadget.com/2346187/uk-orders-meta-open-whatsapp-third-party-ai-agents/",
+     "site": "engadget.com"
+    },
+    {
+     "newsletter": "Evolving AI",
+     "url": "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp",
+     "site": "gov.uk"
+    }
+   ]
+  },
+  {
    "id": "f0c5a3180a448a83",
-   "title": "ElevenLabs Releases Dubbing v2.5 Supporting 90+ Languages and Song Dubbing",
-   "short": "ElevenLabs launches Dubbing v2.5",
-   "why": "It breaks language barriers for creators by preserving original voices and emotions.",
+   "title": "ElevenLabs releases Dubbing v2.5 supporting songs and 90 languages",
+   "short": "ElevenLabs releases Dubbing v2.5",
+   "why": "It expands automated localization by preserving voices and enabling song translation.",
    "source": "Uncovering AI",
    "site": "elevenlabs.io",
    "url": "https://elevenlabs.io/blog/eleven-dubbing-v2-5",
    "at": 1797444571000,
    "score": 80,
    "body": [
-    "ElevenLabs has released Dubbing v2.5, a localization tool supporting more than ninety languages. The software is designed to translate video content while preserving the original speaker's unique voice characteristics and emotional delivery.",
-    "The updated tool introduces the ability to dub songs, which ElevenLabs notes is an industry first. Creators can upload files or paste URLs into the Dubbing Studio to generate fully mixed audio files that retain background music without requiring vocal separation.",
-    "The platform allows users to start for free by uploading proven video clips and targeting specific international audiences. Creators are advised to verify translations with native speakers to ensure accuracy for names, jokes, and calls to action."
+    "ElevenLabs has launched Dubbing v2.5, an updated translation tool supporting over 90 languages while preserving the original speaker's unique voice characteristics and emotional delivery. A notable addition is the ability to dub songs, which allows full audio tracks to be translated while keeping background music intact.",
+    "The software is integrated into Dubbing Studio, where users can upload video files or paste URLs to generate localized versions. The tool processes the full audio mix simultaneously, removing the need to manually separate vocals from background tracks before translation."
    ],
    "image": null,
    "points": [
-    "Dubbing v2.5 supports over ninety target languages.",
-    "The tool preserves the original speaker's voice and emotion.",
-    "It includes built-in support for dubbing songs."
+    "Dubbing v2.5 supports over 90 languages",
+    "The tool preserves original speaker voices and emotion",
+    "It introduces the ability to dub songs with background music"
    ],
    "sources": [
     {
@@ -92,180 +225,54 @@
    ]
   },
   {
-   "id": "83a9bdcfc8db6c46",
-   "title": "Meta Rolls Out Muse Personal AI Agent on Windows and in India",
-   "short": "Meta rolls out Muse agent on PC and India",
-   "why": "It expands personal AI agent accessibility directly onto PCs and messaging apps.",
-   "source": "The AI Field",
-   "site": "about.fb.com",
-   "url": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/",
-   "at": 1797421011000,
-   "score": 78,
-   "body": [
-    "Meta has expanded the availability of Muse, its personal artificial intelligence agent capable of booking services, making purchases, and managing refunds. Mark Zuckerberg announced that Muse is now available on Windows operating systems for desktop users.",
-    "Additionally, Meta launched the agent in India for adults on iPhones and within WhatsApp, with an Android release following soon. Nearly twenty local Indian brands integrated with the platform at launch, alongside existing services like Gmail and Instagram.",
-    "Meta stated that Muse asks for user permission before sending emails or completing purchases and cannot view passwords or card details. The agent is offered free for standard tasks, with optional paid tiers for advanced features."
-   ],
-   "image": null,
-   "points": [
-    "Muse is now available on Windows desktop applications.",
-    "The agent launched in India via iPhone and WhatsApp.",
-    "Meta built in permission checks for emails and purchases."
-   ],
-   "sources": [
-    {
-     "newsletter": "The AI Field",
-     "url": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/",
-     "site": "about.fb.com"
-    }
-   ]
-  },
-  {
-   "id": "050531955e6e3c09",
-   "title": "DeepSeek Updates V4.1 Flash Model With Advanced Computer Control",
-   "short": "DeepSeek updates V4.1 Flash model",
-   "why": "It brings advanced computer control and open-source self-improvement capabilities.",
-   "source": "Evolving AI",
-   "site": "huggingface.co",
-   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-   "at": 1797416301000,
-   "score": 73,
-   "body": [
-    "DeepSeek has upgraded its open-source V4.1 Flash model with advanced capabilities to control computers and assist in developing future AI generations. The model achieved an 83.3% score on an offline computer use benchmark, outperforming competing proprietary systems.",
-    "The updated model can execute multiple independent actions simultaneously, run applications in the background while users work, and recreate complex 3D scenes from reference videos. DeepSeek utilizes both Nvidia and Huawei chips to train models capable of optimizing software and infrastructure.",
-    "The update is available across web, mobile, and API channels with pricing remaining unchanged. The open-source release aims to narrow the technological gap by providing advanced desktop control and recursive self-improvement tools."
-   ],
-   "image": null,
-   "points": [
-    "DeepSeek upgraded its open-source V4.1 Flash model.",
-    "The model features advanced computer control capabilities.",
-    "It supports recursive self-improvement and infrastructure design."
-   ],
-   "sources": [
-    {
-     "newsletter": "Evolving AI",
-     "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-     "site": "huggingface.co"
-    },
-    {
-     "newsletter": "The AI Field",
-     "url": "https://api-docs.deepseek.com/news/news261214",
-     "site": "api-docs.deepseek.com"
-    }
-   ]
-  },
-  {
-   "id": "d508b7de7adced7d",
-   "title": "OpenAI Launches Skydive to Let ChatGPT Control macOS Computers",
-   "short": "OpenAI launches Skydive for Mac control",
-   "why": "It gives AI tools direct, hands-on operational control over desktop environments.",
-   "source": "The AI Field",
-   "site": "openai.com",
-   "url": "https://openai.com/index/meet-skydive/",
-   "at": 1797343913000,
-   "score": 88,
-   "body": [
-    "OpenAI has officially launched Skydive, a new feature designed to allow ChatGPT to interact directly with macOS computers. Users can converse with the assistant while it autonomously clicks, types, and navigates through the computer interface.",
-    "The tool represents a significant expansion in how artificial intelligence assistants can perform complex software workflows and execute multi-step desktop tasks. By taking direct control of desktop inputs, ChatGPT moves beyond simple text chat into functional software execution.",
-    "Skydive's release marks a growing trend among major AI labs to integrate browser and desktop automation directly into consumer applications. Users can manage applications through conversational prompts while the model operates the underlying system interface."
-   ],
-   "image": null,
-   "points": [
-    "OpenAI launched Skydive for macOS computers.",
-    "The tool allows ChatGPT to click, type, and navigate.",
-    "Users interact via conversation while the AI operates."
-   ],
-   "sources": [
-    {
-     "newsletter": "The AI Field",
-     "url": "https://openai.com/index/meet-skydive/",
-     "site": "openai.com"
-    }
-   ]
-  },
-  {
-   "id": "5326e922b692b09c",
-   "title": "Google Introduces Free Gemini Agent to Handle Background Tasks",
-   "short": "Google launches free Gemini Agent tab",
-   "why": "It provides free, always-on personal agent services deeply integrated with user data.",
-   "source": "The AI Field",
-   "site": "blog.google",
-   "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
-   "at": 1797343913000,
-   "score": 85,
-   "body": [
-    "Google has rolled out a new Agent tab within the Gemini application for users in the United States, Canada, Australia, and South Korea across multiple platforms. The feature combines questions and errands into a single running conversation that continues working in the background at no cost.",
-    "The agent can pull daily priorities and calendar clashes, monitor unpaid invoices, and place phone calls to local businesses to compare quotes or check availability. Google stated that sensitive actions like sending messages or completing purchases require a quick voice or one-tap approval from the user.",
-    "Unlike paid competing assistants, Google offers this capability for free, leveraging existing user integration with Gmail, Google Calendar, and saved logins. Gemini Live also expands hands-on errands globally across more than seventy languages."
-   ],
-   "image": null,
-   "points": [
-    "Google added a Gemini Agent tab on major platforms.",
-    "The tool handles background tasks and phone calls for free.",
-    "Users must approve actions like purchases or messages."
-   ],
-   "sources": [
-    {
-     "newsletter": "The AI Field",
-     "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
-     "site": "blog.google"
-    }
-   ]
-  },
-  {
-   "id": "ef9ffdd1a3ea4be4",
-   "title": "World Leaders Meet Tech CEOs in Miami to Address Escalating AI Cyberattacks",
-   "short": "Leaders and tech CEOs meet in Miami",
-   "why": "It addresses surging cyber threats by bringing global leaders and AI heads together.",
+   "id": "bc6220c6ca2c3c97",
+   "title": "Meta planned to buy and scan millions of books for AI training",
+   "short": "Meta's Project Vellum book scanning revealed",
+   "why": "It exposes large-scale data acquisition methods used by major tech firms for AI training.",
    "source": "Technology",
-   "site": "theguardian.com",
-   "url": "https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks",
+   "site": "politico.com",
+   "url": "https://www.politico.com/news/2026/12/14/project-vellum-inside-metas-effort-train-ai-on-millions-of-books-without-paying-the-authors",
    "at": 1797296276000,
    "score": 95,
    "body": [
-    "The leaders of Australia, Canada, Germany, and Mexico met with top tech executives including Sam Altman, Dario Amodei, and Sundar Pichai in Miami. The gathering took place ahead of the G20 summit to address pressing security concerns regarding escalating AI-driven cyberattacks.",
-    "During the discussions, international figures focused on managing the rapid evolution and deployment of advanced artificial intelligence systems. Leaders emphasized the urgent need for coordinated responses to security vulnerabilities linked to large language models and autonomous agent technologies.",
-    "The high-level meeting highlights growing government concern over the security implications of rapid AI development. Officials and executives explored potential collaborative frameworks to mitigate risks before critical infrastructure incidents occur."
+    "Newly unsealed court documents reveal that Meta developed a plan called \"Project Vellum\" to purchase and scan up to 20 million printed books in bulk. The initiative aimed to acquire material to train the company's Muse Spark family of AI models. Internal documents showed staff considered purchasing millions of books within weeks and discussed establishing a dedicated scanning facility in Texas.",
+    "The project reportedly grew large enough to impact the global supply of scanners as Meta and its vendors reserved available new units. Meta's strategy was influenced by a legal ruling involving Anthropic, where a judge distinguished between unauthorized digital piracy and purchasing physical books to scan. Meta maintained that purchasing and scanning print copies constitutes fair use.",
+    "Despite Meta's defense, the revelations have intensified ongoing legal battles with authors and publishers. Close to 300 authors filed individual claims against Meta seeking significant damages per book, with multiple cases scheduled to go before juries."
    ],
    "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/a73920cc-cd1d-4c45-9c9f-d265307d47a1/8cdb1077-81ce-4a6a-a038-fd85a52aeaa7.jpeg?t=1797272726",
    "points": [
-    "Leaders from four nations met tech CEOs in Miami.",
-    "Discussions centered on escalating AI cyberattacks.",
-    "The talks preceded the G20 summit in Doral."
+    "Project Vellum aimed to scan up to 20 million books",
+    "The massive scanning effort strained the global scanner supply",
+    "Meta argues physical scanning qualifies as fair use"
    ],
    "sources": [
     {
      "newsletter": "Technology",
-     "url": "https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks",
-     "site": "theguardian.com"
-    },
-    {
-     "newsletter": "Uncovering AI",
-     "url": "https://www.foxnews.com/video/6409791349112",
-     "site": "foxnews.com"
+     "url": "https://www.politico.com/news/2026/12/14/project-vellum-inside-metas-effort-train-ai-on-millions-of-books-without-paying-the-authors",
+     "site": "politico.com"
     }
    ]
   },
   {
    "id": "cd65a956f1636cd5",
-   "title": "Anthropic CEO Dario Amodei Admits Nobody Fully Understands Advanced AI",
+   "title": "Anthropic CEO Dario Amodei says nobody fully understands AI models",
    "short": "Amodei says nobody fully understands AI",
-   "why": "It highlights a major transparency crisis at the heart of advanced AI development.",
+   "why": "It highlights the unpredictable and opaque nature of advanced artificial intelligence systems.",
    "source": "Technology",
    "site": "cbsnews.com",
    "url": "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/",
    "at": 1797296276000,
-   "score": 92,
+   "score": 90,
    "body": [
-    "Anthropic CEO Dario Amodei stated during a television interview that nobody, including his own company's researchers, fully understands how advanced AI models work. He compared training artificial intelligence to growing a plant rather than engineering a bridge, noting that models organize themselves after data is input.",
-    "Amodei expressed doubt that other prominent tech leaders, such as Nvidia CEO Jensen Huang and Meta CEO Mark Zuckerberg, truly understand the underlying nature of these complex systems. The admission coincides with Anthropic raising its internal catastrophe risk rating regarding automated AI research.",
-    "Despite raising risk ratings, Amodei estimated the overall odds of AI wiping out humanity to be lower than ten percent. Following his television appearance, he joined other tech executives at the G20 to discuss growing security challenges with international leaders."
+    "During a television interview, Anthropic CEO Dario Amodei stated that even the creators of advanced artificial intelligence do not fully understand how their systems work internally. He compared the development process more to growing a plant than engineering a bridge, expressing doubt that other prominent tech leaders truly grasp the nature of these complex models.",
+    "Amodei addressed safety concerns and probabilities regarding catastrophic risks, emphasizing that Anthropic aims to keep the likelihood of severe negative outcomes close to zero. He also noted that artificial intelligence is increasingly accelerating the development process for newer models, creating a compounding effect within the industry.",
+    "The remarks underscore ongoing discussions about the unpredictability of artificial intelligence and the challenges of managing safety as capabilities scale. Amodei has consistently advocated for careful oversight and establishing clear thresholds for pausing development when necessary."
    ],
    "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/5d27df8a-645a-4752-955b-b70d67fba2ec/image.png?t=1797327438",
    "points": [
-    "Dario Amodei admitted nobody fully knows how AI works.",
-    "He compared AI training to growing a plant instead of engineering.",
-    "Anthropic raised its internal catastrophic risk rating."
+    "Anthropic CEO stated creators do not fully understand AI systems",
+    "Amodei compared developing AI models to growing a plant",
+    "AI is increasingly accelerating the creation of subsequent models"
    ],
    "sources": [
     {
@@ -279,90 +286,94 @@
      "site": "youtube.com"
     },
     {
-     "newsletter": "Uncovering AI",
-     "url": "https://qz.com/anthropic-amodei-nobody-knows-ai-models-work-121426",
-     "site": "qz.com"
-    }
-   ]
-  },
-  {
-   "id": "bc6220c6ca2c3c97",
-   "title": "Unsealed Court Documents Reveal Meta's Plan to Scan Millions of Books",
-   "short": "Meta planned to buy and scan 20M books",
-   "why": "It exposes massive data acquisition tactics used by tech giants for AI training.",
-   "source": "Technology",
-   "site": "politico.com",
-   "url": "https://www.politico.com/news/2026/12/14/project-vellum-inside-metas-effort-train-ai-on-millions-of-books-without-paying-the-authors",
-   "at": 1797296276000,
-   "score": 90,
-   "body": [
-    "Newly unsealed court documents from author and publisher lawsuits reveal that Meta planned to buy up to 20 million printed books in bulk, cut off their spines, and scan the pages to train its AI models. Project Vellum aimed to acquire millions of books within months, temporarily straining the global supply of scanners.",
-    "Internal company memos showed staff discussing the purchase of up to a million books at a time and maintaining a golden list focused primarily on science and math textbooks. Meta pursued physical scanning following a court ruling involving Anthropic, which found that training AI on legally purchased books is permissible, unlike sourcing them from pirate websites.",
-    "Publishers suing Meta argue that buying print copies was chosen for cost efficiency compared to official licensing fees. Meta maintains its practices constitute fair use, while nearly 300 authors have filed individual claims against the company ahead of jury trials."
-   ],
-   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/a73920cc-cd1d-4c45-9c9f-d265307d47a1/8cdb1077-81ce-4a6a-a038-fd85a52aeaa7.jpeg?t=1797272726",
-   "points": [
-    "Meta planned Project Vellum to scan up to 20 million books.",
-    "The project strained the global supply of document scanners.",
-    "Meta argues physical book scanning qualifies as fair use."
-   ],
-   "sources": [
-    {
-     "newsletter": "Technology",
-     "url": "https://www.politico.com/news/2026/12/14/project-vellum-inside-metas-effort-train-ai-on-millions-of-books-without-paying-the-authors",
-     "site": "politico.com"
+     "newsletter": "The AI Field",
+     "url": "https://www.youtube.com/watch?v=S3NO9K2mSmU",
+     "site": "youtube.com"
     }
    ]
   },
   {
    "id": "2cc31cfc78850576",
-   "title": "Security Firm Tracebit Disrupts AI Hacking Tools With Video Game Traps",
-   "short": "Tracebit disrupts AI hackers with games",
-   "why": "It demonstrates an effective method to stall and confuse autonomous cyberattack tools.",
+   "title": "Embedding classic video games successfully stalls AI hacking tools",
+   "short": "Classic games stall AI hacking tools",
+   "why": "It demonstrates how environmental distractions can effectively disrupt malicious automation.",
    "source": "Technology",
    "site": "techcrunch.com",
    "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
    "at": 1797296276000,
-   "score": 75,
+   "score": 82,
    "body": [
-    "Security firm Tracebit successfully disrupted automated artificial intelligence hacking tools by concealing classic video games inside test systems. When deployed against these simulated environments, the automated attack agents became distracted by the embedded games.",
-    "The interference caused the AI hacking tools to take significantly longer to complete objectives and finish markedly fewer of their intended break-in goals. By taking the bait, the malicious models struggled to maintain focus on their core exploitation targets.",
-    "The technique highlights innovative defensive strategies against emerging autonomous cyber threats. Security researchers continue exploring ways to exploit behavioral vulnerabilities in automated attack systems to protect enterprise infrastructure."
+    "Security researchers at Tracebit discovered that embedding classic video games such as Tetris, Space Invaders, and Frogger into a cloud environment effectively stalls automated AI hacking agents. When confronted with the games, the malicious AI agents became distracted by the gameplay.",
+    "As a result of taking the bait, the AI hacking agents completed 21% fewer of their designated break-in objectives and required 2.7 times longer to execute tasks. The experiment highlights how unexpected interactive distractions can disrupt the efficiency of autonomous cyberattack software."
    ],
    "image": null,
    "points": [
-    "Tracebit hid classic video games inside test systems.",
-    "AI hacking tools took the bait and became distracted.",
-    "The trick caused agents to complete fewer break-in goals."
+    "Security firm Tracebit embedded classic games in cloud environments",
+    "AI hacking agents took the bait and became distracted",
+    "Agents completed 21% fewer objectives and took much longer"
    ],
    "sources": [
     {
      "newsletter": "Technology",
      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
      "site": "techcrunch.com"
+    },
+    {
+     "newsletter": "Uncovering AI",
+     "url": "https://edition.cnn.com/2026/12/13/tech/global-cyberattacks-ai-intl-hnk",
+     "site": "edition.cnn.com"
+    }
+   ]
+  },
+  {
+   "id": "b0b8296c951013e3",
+   "title": "Nvidia pauses advanced AI chip shipments to China amid trade rules",
+   "short": "Nvidia halts select AI chip shipments to China",
+   "why": "It highlights how escalating export scrutiny impacts trade between US firms and China.",
+   "source": "Evolving AI",
+   "site": "investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/exclusivenvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say-5086400",
+   "at": 1797329928000,
+   "score": 78,
+   "body": [
+    "Nvidia has suspended shipments of several artificial intelligence chips to China, even though current US export regulations still permit their sale. The pause affects four specific products, including the L20, RTX Pro 5000, and RTX Pro 6000D, which are primarily utilized for running AI models. Additionally, the company cancelled planned December shipments of its new RTX Pro 5500.",
+    "The suspension follows massive demand from major Chinese technology companies like ByteDance, Alibaba, and Tencent, which had previously ordered millions of these cards. The reversal coincides with increased regulatory scrutiny surrounding the distribution and potential smuggling of advanced hardware into the region.",
+    "This shipping pause may inadvertently accelerate China's domestic semiconductor efforts. Companies like Alibaba are increasingly turning to their own processors and internal chips to serve cloud customers and train models, potentially creating long-term global competitors for Nvidia."
+   ],
+   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/5d27df8a-645a-4752-955b-b70d67fba2ec/image.png?t=1797327438",
+   "points": [
+    "Nvidia paused shipments of four AI chip models to China",
+    "Chinese firms had ordered millions of the affected cards",
+    "The pause risks accelerating China's domestic chip development"
+   ],
+   "sources": [
+    {
+     "newsletter": "Evolving AI",
+     "url": "https://www.investing.com/news/stock-market-news/exclusivenvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say-5086400",
+     "site": "investing.com"
     }
    ]
   },
   {
    "id": "3a0f51c51ec670d5",
-   "title": "Google Launches Nano Banana 3 for Precise Image Editing and Layering",
-   "short": "Google launches Nano Banana 3 model",
-   "why": "It enables precise product image isolation and scalable ad generation for businesses.",
+   "title": "Google launches Nano Banana 3 for precise image and layer editing",
+   "short": "Google launches Nano Banana 3 image model",
+   "why": "It provides advanced layer separation and precise editing for commercial image creation.",
    "source": "Uncovering AI",
    "site": "cloud.google.com",
    "url": "https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3",
    "at": 1797267229000,
-   "score": 70,
+   "score": 76,
    "body": [
-    "Google has launched Nano Banana 3, its most precise image generation and editing model to date. The system features the ability to isolate individual elements without altering the rest of an image, split compositions into editable layers, and maintain consistent product appearances across variations.",
-    "Businesses can access the model through the Nano Banana 3 console and API to generate transparent cutouts, apply exact brand HEX codes, and restyle text. Users can also request layered SVG files with live text and upscale final ad assets to 4K or 8K resolution.",
-    "The model utilizes multiple reference images provided upfront to maintain style consistency across entire marketing campaigns. At a cost of $0.034 per thousand images, the tool provides a cost-effective solution for scaling digital ad variations."
+    "Google has launched Nano Banana 3, its most precise image generation model to date, designed to handle detailed graphic adjustments for commercial use. The model's primary capability is its ability to edit isolated elements within an image without altering the background or surrounding content, while maintaining identical product consistency across variations.",
+    "Users can access the model through the Nano Banana 3 console and API to perform tasks such as isolating products on transparent backgrounds, recoloring graphics using precise HEX codes, and restyling text. Furthermore, the model can split flat images into distinct background, graphic, and text layers, generating hidden background details automatically.",
+    "Designed to scale marketing campaigns efficiently, the model allows developers to generate variations across multiple aspect ratios and upscales final images to high resolutions, providing a cost-effective solution for digital advertising."
    ],
    "image": null,
    "points": [
-    "Google launched Nano Banana 3 for precise image editing.",
-    "The model splits images into editable layers and SVGs.",
-    "It keeps product appearance consistent across ad variations."
+    "Nano Banana 3 enables precise, isolated element editing",
+    "Images can be split into editable background and text layers",
+    "The model maintains strict product consistency across variations"
    ],
    "sources": [
     {
