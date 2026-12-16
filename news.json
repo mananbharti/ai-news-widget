@@ -34,64 +34,6 @@
    ]
   },
   {
-   "id": "d508b7de7adced7d",
-   "title": "OpenAI Launches Skydive to Let ChatGPT Control macOS Computers",
-   "short": "OpenAI launches Skydive for Mac control",
-   "why": "It gives AI tools direct, hands-on operational control over desktop environments.",
-   "source": "The AI Field",
-   "site": "openai.com",
-   "url": "https://openai.com/index/meet-skydive/",
-   "at": 1797343913000,
-   "score": 88,
-   "body": [
-    "OpenAI has officially launched Skydive, a new feature designed to allow ChatGPT to interact directly with macOS computers. Users can converse with the assistant while it autonomously clicks, types, and navigates through the computer interface.",
-    "The tool represents a significant expansion in how artificial intelligence assistants can perform complex software workflows and execute multi-step desktop tasks. By taking direct control of desktop inputs, ChatGPT moves beyond simple text chat into functional software execution.",
-    "Skydive's release marks a growing trend among major AI labs to integrate browser and desktop automation directly into consumer applications. Users can manage applications through conversational prompts while the model operates the underlying system interface."
-   ],
-   "image": null,
-   "points": [
-    "OpenAI launched Skydive for macOS computers.",
-    "The tool allows ChatGPT to click, type, and navigate.",
-    "Users interact via conversation while the AI operates."
-   ],
-   "sources": [
-    {
-     "newsletter": "The AI Field",
-     "url": "https://openai.com/index/meet-skydive/",
-     "site": "openai.com"
-    }
-   ]
-  },
-  {
-   "id": "5326e922b692b09c",
-   "title": "Google Introduces Free Gemini Agent to Handle Background Tasks",
-   "short": "Google launches free Gemini Agent tab",
-   "why": "It provides free, always-on personal agent services deeply integrated with user data.",
-   "source": "The AI Field",
-   "site": "blog.google",
-   "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
-   "at": 1797343913000,
-   "score": 85,
-   "body": [
-    "Google has rolled out a new Agent tab within the Gemini application for users in the United States, Canada, Australia, and South Korea across multiple platforms. The feature combines questions and errands into a single running conversation that continues working in the background at no cost.",
-    "The agent can pull daily priorities and calendar clashes, monitor unpaid invoices, and place phone calls to local businesses to compare quotes or check availability. Google stated that sensitive actions like sending messages or completing purchases require a quick voice or one-tap approval from the user.",
-    "Unlike paid competing assistants, Google offers this capability for free, leveraging existing user integration with Gmail, Google Calendar, and saved logins. Gemini Live also expands hands-on errands globally across more than seventy languages."
-   ],
-   "image": null,
-   "points": [
-    "Google added a Gemini Agent tab on major platforms.",
-    "The tool handles background tasks and phone calls for free.",
-    "Users must approve actions like purchases or messages."
-   ],
-   "sources": [
-    {
-     "newsletter": "The AI Field",
-     "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
-     "site": "blog.google"
-    }
-   ]
-  },
-  {
    "id": "b56d6877563cbbc3",
    "title": "Google Releases Lyria 4 Music Generation Model With Hum-to-Song Feature",
    "short": "Google releases Lyria 4 music model",
@@ -209,6 +151,64 @@
      "newsletter": "The AI Field",
      "url": "https://api-docs.deepseek.com/news/news261214",
      "site": "api-docs.deepseek.com"
+    }
+   ]
+  },
+  {
+   "id": "d508b7de7adced7d",
+   "title": "OpenAI Launches Skydive to Let ChatGPT Control macOS Computers",
+   "short": "OpenAI launches Skydive for Mac control",
+   "why": "It gives AI tools direct, hands-on operational control over desktop environments.",
+   "source": "The AI Field",
+   "site": "openai.com",
+   "url": "https://openai.com/index/meet-skydive/",
+   "at": 1797343913000,
+   "score": 88,
+   "body": [
+    "OpenAI has officially launched Skydive, a new feature designed to allow ChatGPT to interact directly with macOS computers. Users can converse with the assistant while it autonomously clicks, types, and navigates through the computer interface.",
+    "The tool represents a significant expansion in how artificial intelligence assistants can perform complex software workflows and execute multi-step desktop tasks. By taking direct control of desktop inputs, ChatGPT moves beyond simple text chat into functional software execution.",
+    "Skydive's release marks a growing trend among major AI labs to integrate browser and desktop automation directly into consumer applications. Users can manage applications through conversational prompts while the model operates the underlying system interface."
+   ],
+   "image": null,
+   "points": [
+    "OpenAI launched Skydive for macOS computers.",
+    "The tool allows ChatGPT to click, type, and navigate.",
+    "Users interact via conversation while the AI operates."
+   ],
+   "sources": [
+    {
+     "newsletter": "The AI Field",
+     "url": "https://openai.com/index/meet-skydive/",
+     "site": "openai.com"
+    }
+   ]
+  },
+  {
+   "id": "5326e922b692b09c",
+   "title": "Google Introduces Free Gemini Agent to Handle Background Tasks",
+   "short": "Google launches free Gemini Agent tab",
+   "why": "It provides free, always-on personal agent services deeply integrated with user data.",
+   "source": "The AI Field",
+   "site": "blog.google",
+   "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+   "at": 1797343913000,
+   "score": 85,
+   "body": [
+    "Google has rolled out a new Agent tab within the Gemini application for users in the United States, Canada, Australia, and South Korea across multiple platforms. The feature combines questions and errands into a single running conversation that continues working in the background at no cost.",
+    "The agent can pull daily priorities and calendar clashes, monitor unpaid invoices, and place phone calls to local businesses to compare quotes or check availability. Google stated that sensitive actions like sending messages or completing purchases require a quick voice or one-tap approval from the user.",
+    "Unlike paid competing assistants, Google offers this capability for free, leveraging existing user integration with Gmail, Google Calendar, and saved logins. Gemini Live also expands hands-on errands globally across more than seventy languages."
+   ],
+   "image": null,
+   "points": [
+    "Google added a Gemini Agent tab on major platforms.",
+    "The tool handles background tasks and phone calls for free.",
+    "Users must approve actions like purchases or messages."
+   ],
+   "sources": [
+    {
+     "newsletter": "The AI Field",
+     "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+     "site": "blog.google"
     }
    ]
   },
