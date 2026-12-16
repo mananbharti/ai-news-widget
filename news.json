@@ -92,6 +92,63 @@
    ]
   },
   {
+   "id": "f6243db8f5221e9f",
+   "title": "DeepSeek Ships Faster Open Model DeepSeek V4.1 Flash",
+   "short": "DeepSeek ships DeepSeek V4.1 Flash",
+   "why": "Improves speed for agent tasks and computer interactions.",
+   "source": "The AI Field",
+   "site": "api-docs.deepseek.com",
+   "url": "https://api-docs.deepseek.com/news/news261214",
+   "at": 1797343913000,
+   "score": 85,
+   "body": [
+    "DeepSeek has released its new open model, DeepSeek V4.1 Flash 1214, across its web app, mobile app, and API with open weights. The company reports that the model completes agent tasks significantly faster and handles computer-use functions better than previous versions.",
+    "Alongside this release, Apple updated iOS to include new Siri capabilities for sorting photos and emails into folders, alongside support for additional languages. Meanwhile, OpenAI executives discussed the necessity of accepting slower progress to keep humans able to understand and shape advanced AI."
+   ],
+   "image": null,
+   "points": [
+    "DeepSeek V4.1 Flash is live with open weights",
+    "Improves agent tasks and computer use",
+    "Features faster processing speeds for users"
+   ],
+   "sources": [
+    {
+     "newsletter": "The AI Field",
+     "url": "https://api-docs.deepseek.com/news/news261214",
+     "site": "api-docs.deepseek.com"
+    }
+   ]
+  },
+  {
+   "id": "1909e309bb14b03f",
+   "title": "Anthropic Adds Home Screen Widget Building for Claude",
+   "short": "Anthropic adds home screen widget building",
+   "why": "Moves Claude utility directly to phone home screens.",
+   "source": "The AI Field",
+   "site": "claude.com",
+   "url": "https://claude.com/changelog/home-screen-widgets-from-claude",
+   "at": 1797343913000,
+   "score": 84,
+   "body": [
+    "Users can now ask Claude to build custom home screen widgets, such as meeting notes or scoreboards, directly within a chat. The feature is currently available in beta for Pro, Max, and Ultra subscribers on iOS and Android devices.",
+    "Once enabled, these widgets pull data from connected apps or websites and periodically query Claude for fresh information even when the main app is closed. Each refresh counts toward standard usage limits and credit allocations.",
+    "This update represents another step in expanding Claude's utility beyond a traditional chat box, allowing persistent, self-updating information displays on mobile home screens."
+   ],
+   "image": null,
+   "points": [
+    "Claude can build custom home screen widgets",
+    "Available in beta for paid subscribers",
+    "Widgets automatically refresh using live data"
+   ],
+   "sources": [
+    {
+     "newsletter": "The AI Field",
+     "url": "https://claude.com/changelog/home-screen-widgets-from-claude",
+     "site": "claude.com"
+    }
+   ]
+  },
+  {
    "id": "cd65a956f1636cd5",
    "title": "Anthropic CEO Dario Amodei Discusses AI Black Box Risks",
    "short": "Anthropic CEO discusses AI black box risks",
@@ -161,63 +218,6 @@
      "newsletter": "Technology",
      "url": "https://www.politico.com/news/2026/12/14/project-vellum-inside-metas-effort-train-ai-on-millions-of-books-without-paying-the-authors",
      "site": "politico.com"
-    }
-   ]
-  },
-  {
-   "id": "f6243db8f5221e9f",
-   "title": "DeepSeek Ships Faster Open Model DeepSeek V4.1 Flash",
-   "short": "DeepSeek ships DeepSeek V4.1 Flash",
-   "why": "Improves speed for agent tasks and computer interactions.",
-   "source": "The AI Field",
-   "site": "api-docs.deepseek.com",
-   "url": "https://api-docs.deepseek.com/news/news261214",
-   "at": 1797343913000,
-   "score": 85,
-   "body": [
-    "DeepSeek has released its new open model, DeepSeek V4.1 Flash 1214, across its web app, mobile app, and API with open weights. The company reports that the model completes agent tasks significantly faster and handles computer-use functions better than previous versions.",
-    "Alongside this release, Apple updated iOS to include new Siri capabilities for sorting photos and emails into folders, alongside support for additional languages. Meanwhile, OpenAI executives discussed the necessity of accepting slower progress to keep humans able to understand and shape advanced AI."
-   ],
-   "image": null,
-   "points": [
-    "DeepSeek V4.1 Flash is live with open weights",
-    "Improves agent tasks and computer use",
-    "Features faster processing speeds for users"
-   ],
-   "sources": [
-    {
-     "newsletter": "The AI Field",
-     "url": "https://api-docs.deepseek.com/news/news261214",
-     "site": "api-docs.deepseek.com"
-    }
-   ]
-  },
-  {
-   "id": "1909e309bb14b03f",
-   "title": "Anthropic Adds Home Screen Widget Building for Claude",
-   "short": "Anthropic adds home screen widget building",
-   "why": "Moves Claude utility directly to phone home screens.",
-   "source": "The AI Field",
-   "site": "claude.com",
-   "url": "https://claude.com/changelog/home-screen-widgets-from-claude",
-   "at": 1797343913000,
-   "score": 84,
-   "body": [
-    "Users can now ask Claude to build custom home screen widgets, such as meeting notes or scoreboards, directly within a chat. The feature is currently available in beta for Pro, Max, and Ultra subscribers on iOS and Android devices.",
-    "Once enabled, these widgets pull data from connected apps or websites and periodically query Claude for fresh information even when the main app is closed. Each refresh counts toward standard usage limits and credit allocations.",
-    "This update represents another step in expanding Claude's utility beyond a traditional chat box, allowing persistent, self-updating information displays on mobile home screens."
-   ],
-   "image": null,
-   "points": [
-    "Claude can build custom home screen widgets",
-    "Available in beta for paid subscribers",
-    "Widgets automatically refresh using live data"
-   ],
-   "sources": [
-    {
-     "newsletter": "The AI Field",
-     "url": "https://claude.com/changelog/home-screen-widgets-from-claude",
-     "site": "claude.com"
     }
    ]
   },
