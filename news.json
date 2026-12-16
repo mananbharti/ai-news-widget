@@ -377,6 +377,6 @@
    ]
   }
  ],
- "lastError": "Unterminated string in JSON at position 197 (line 7 column 11)",
- "lastErrorAt": 1797446056385
+ "lastError": "Gemini gemini-3.7-flash: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai",
+ "lastErrorAt": 1797446392449
 }
