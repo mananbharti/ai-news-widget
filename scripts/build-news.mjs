@@ -5,6 +5,7 @@
 // 4. Writes news.json with headlines, newsletter names, times and article links only.
 import { readFileSync, writeFileSync, existsSync } from "node:fs";
 import { createHash } from "node:crypto";
+import { buildWidget } from "./build-widget.mjs";
 
 const NEWSLETTERS = [
   { name: "The AI Field", match: /theaifield/i },
@@ -18,6 +19,17 @@ const FRESH_H = 30; // today's news leads: stories from the last 30 h come first
 const DAYS = 3, MAX_ISSUES = 14, PER_ISSUE = 18, KEEP = 12, OUT = "news.json";
 const SKIP_HOST = /(^|\.)(beehiiv\.com|instagram\.com|facebook\.com|x\.com|twitter\.com|linkedin\.com|threads\.net|tiktok\.com|youtube\.com\/@|technology\.io|evolvingai\.io|uncoverai\.co|theaifield\.com|typeform\.com|google\.com\/forms|forms\.gle|apple\.com\/app-store|apps\.apple\.com|play\.google\.com|bit\.ly|sparkloop\.app|beehiiv\.net)$/i;
 const SKIP_TEXT = /^(read more|read online|view online|subscribe|sign up|unsubscribe|here|this|link|sponsor|advertise|learn more|try it|get started|click here)$/i;
+
+
+// Widgy fields (count pill, Byte state/line, flat story1_* strings) ride along
+// at the top level of news.json, so the existing workflow publishes them with
+// no extra step. Fail-safe: if the adapter throws, news.json still writes.
+const withWidget = out => {
+  try {
+    const { stories, ranked, model, generated_at, ...flat } = buildWidget(out);
+    return { ...out, ...flat };
+  } catch (e) { console.error("Widget fields failed:", e.message); return out; }
+};
 
 const sha = s => createHash("sha256").update(s).digest("hex").slice(0, 16);
 const clean = s => String(s || "").replace(/[\p{Extended_Pictographic}️‍͏­​‌]/gu, "").replace(/\*\*|__/g, "").replace(/\s+/g, " ").trim();
@@ -189,8 +201,8 @@ async function main() {
   const fresh = s => Date.now() - s.at < FRESH_H * 3600000;
   const order = list => [...list.filter(fresh), ...list.filter(s => !fresh(s))];
   const keep = extra => {
-    const next = { ...old, stories: order(old.stories), ...extra };
-    if (JSON.stringify(next.stories) !== JSON.stringify(old.stories) || extra) writeFileSync(OUT, JSON.stringify(next, null, 1) + "\n");
+    const next = withWidget({ ...old, stories: order(old.stories), ...extra });
+    if (JSON.stringify(next) !== JSON.stringify(old)) writeFileSync(OUT, JSON.stringify(next, null, 1) + "\n");
   };
   if (old && old.input === input && old.ranked) { keep(); console.log("No new stories; news.json kept, today's first."); return; }
 
@@ -214,7 +226,7 @@ async function main() {
     return { id: sha(s.url), title, short: short && short.length <= 48 ? short : title.length <= 48 ? title : "", why: clean(s.why), source: s.newsletter, site: s.host, url: s.url, at: s.at, score: s.score,
       body: s.body && s.body.length ? s.body : leadOf(s.section), image: s.image || (s.also || []).map(x => x.image).find(Boolean) || null, points: s.points || [], sources: s.sources || [{ newsletter: s.newsletter, url: s.url, site: s.host }] };
   });
-  const out = { updated: Date.now(), ranked, model: result.model, input, stories, ...(error ? { lastError: error } : {}) };
+  const out = withWidget({ updated: Date.now(), ranked, model: result.model, input, stories, ...(error ? { lastError: error } : {}) });
   writeFileSync(OUT, JSON.stringify(out, null, 1) + "\n");
   console.log(`Wrote ${stories.length} stories from ${issues.length} issues${ranked ? " ranked by " + result.model : " (not ranked)"}.`);
 }
