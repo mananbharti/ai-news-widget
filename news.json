@@ -1,63 +1,58 @@
 {
- "updated": 1797556399041,
+ "updated": 1797590834667,
  "ranked": true,
  "model": "gemini-3.5-flash-lite",
- "input": "00e918281b5826e9",
+ "input": "eec345cdacccb928",
  "stories": [
   {
    "id": "82c960500bae17b2",
-   "title": "Google launches Gemini Live Duplex 1 and Agent tab",
-   "short": "Google launches Gemini Duplex 1",
-   "why": "It provides hands-free, always-on AI assistance across devices at no extra cost.",
+   "title": "Google Launches Gemini Live Duplex 1",
+   "short": "Google launches Gemini Live Duplex 1",
+   "why": "It makes AI voice conversations feel more natural by eliminating turn-taking limits.",
    "source": "Evolving AI",
    "site": "blog.google",
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
    "at": 1797504019000,
-   "score": 92,
+   "score": 95,
    "body": [
-    "Google has launched Gemini Live Duplex 1, its first AI model capable of seeing, listening, and speaking simultaneously without taking turns. It keeps listening while speaking and is optimized primarily for English.",
-    "Alongside Duplex 1, Google introduced a new Agent tab in the Gemini app across multiple platforms. The free agent aggregates daily priorities, handles phone calls to local businesses, and monitors products for deals.",
-    "Gemini Live 1 was also released, supporting over 70 languages and more than 2,000 voices. Both Duplex 1 and Live 1 ranked highly on Artificial Analysis’ Speech-to-Speech Index."
+    "Google has released Gemini Live Duplex 1, marking its first AI model capable of seeing, listening, and speaking simultaneously. The new system removes traditional turn-taking, allowing users to talk naturally and say things like got it without interrupting the AI's explanation.",
+    "The model continues to process your shared screen or camera feed while speaking. Alongside this, Google also introduced Gemini Live 1, which supports over 70 languages and more than 2,000 voices.",
+    "Both models are available in Google AI Studio, while the Gemini Live 1 version is rolling out directly to the mobile application for users."
    ],
-   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/093e8934-0287-48dc-a713-eaa3101ad311/image.png?t=1797500878",
+   "image": null,
    "points": [
-    "Gemini Live Duplex 1 speaks and listens at the same time.",
-    "Google added a free Agent tab to the Gemini app.",
-    "The agent can make phone calls and track priorities."
+    "Gemini Live Duplex 1 sees, listens, and speaks at once",
+    "Removes traditional turn-taking constraints during chats",
+    "Supports over 70 languages and thousands of voices"
    ],
    "sources": [
     {
      "newsletter": "Evolving AI",
      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
      "site": "blog.google"
-    },
-    {
-     "newsletter": "The AI Field",
-     "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
-     "site": "blog.google"
     }
    ]
   },
   {
    "id": "604b7ae9f863c963",
-   "title": "Meta launches Muse Video 2 and Muse Image 2 for short films",
-   "short": "Meta launches Muse Video 2 and Image 2",
-   "why": "It enables creators to generate multi-scene videos and images with advanced consistency.",
+   "title": "Meta Releases Muse Video 2 and Muse Image 2",
+   "short": "Meta releases Muse Video 2 and Image 2",
+   "why": "It shows how AI video tools are starting to generate complex multi-scene clips cheaply.",
    "source": "Evolving AI",
    "site": "about.fb.com",
    "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
    "at": 1797504019000,
-   "score": 83,
+   "score": 94,
    "body": [
-    "Meta has launched Muse Video 2 and Muse Image 2, with the video model debuting at the top of major AI video leaderboards. Muse Video 2 generates 30-second videos with synchronized dialogue, sound effects, and multiple camera angles.",
-    "The video model turns a single prompt into a multi-scene clip by stitching segments together. Users can utilize reference images and videos to maintain consistent characters and environments throughout a story.",
-    "Both models are rolling out through Muse and Meta's API. Additionally, Instagram users gain the ability to turn photos into animated Stories using the new technology."
+    "Meta has launched Muse Video 2 and Muse Image 2, bringing advanced multi-scene generation and image creation to users. Muse Video 2 can turn a single prompt into a 30-second video with synchronized dialogue and multiple camera angles.",
+    "The video model allows users to replicate filmmaking styles, modify specific scenes with follow-up instructions, and use reference assets to maintain character consistency. It ranks first on major AI video leaderboards.",
+    "Both tools are available via Muse and Meta's API, and Instagram users can now turn personal photos into animated Stories."
    ],
    "image": null,
    "points": [
-    "Muse Video 2 generates 30-second multi-scene videos.",
-    "Reference images help maintain character consistency.",
-    "The models are rolling out via Muse, APIs, and Instagram."
+    "Muse Video 2 creates 30-second multi-scene videos",
+    "Maintains consistent characters using reference media",
+    "Rolling out via Muse, Meta API, and Instagram"
    ],
    "sources": [
     {
@@ -68,25 +63,83 @@
    ]
   },
   {
+   "id": "2fc4686162fc2a23",
+   "title": "Anthropic Launches Claude Quick Write",
+   "short": "Anthropic launches Claude Quick Write",
+   "why": "It embeds AI directly into everyday desktop applications for seamless text editing.",
+   "source": "Evolving AI",
+   "site": "claude.com",
+   "url": "https://claude.com/resources/articles/talk-instead-of-type",
+   "at": 1797589690000,
+   "score": 80,
+   "body": [
+    "Anthropic has launched new voice and text capabilities for Claude, introducing Quick Write across desktop applications. The feature lets users transcribe speech and draft replies using keyboard shortcuts.",
+    "Quick Write is available in beta on Mac, Windows, and Linux for individual plans. Paid subscribers can also use live translation features on iOS and Android devices.",
+    "Claude's voice mode has also been expanded to support dictation in 60 languages and voice conversations in 50 languages while users work on documents and spreadsheets."
+   ],
+   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/9c688d2b-ce25-4c01-830e-c23e50d7fa16/higgsfieldpng.png?t=1797013844",
+   "points": [
+    "Quick Write works across Mac, Windows, and Linux apps",
+    "Supports live translation and expanded voice dictation",
+    "Allows hands-free writing while updating documents"
+   ],
+   "sources": [
+    {
+     "newsletter": "Evolving AI",
+     "url": "https://claude.com/resources/articles/talk-instead-of-type",
+     "site": "claude.com"
+    }
+   ]
+  },
+  {
+   "id": "699859a80f98f8df",
+   "title": "Anthropic Launches Claude Conjectures Biology Study",
+   "short": "Anthropic launches Claude Conjectures",
+   "why": "It shows how AI agents can rapidly generate novel scientific hypotheses from old data.",
+   "source": "Evolving AI",
+   "site": "anthropic.com",
+   "url": "https://www.anthropic.com/conjectures",
+   "at": 1797589690000,
+   "score": 78,
+   "body": [
+    "Anthropic has launched Claude Conjectures, a life sciences research initiative utilizing thousands of AI agents to study biology. The agents scanned vast biological databases to find overlooked patterns.",
+    "In two months, the agents generated tens of thousands of potential discoveries and 270 published conjectures. Findings include a potential new family of DNA-cutting enzymes and new smell receptors.",
+    "Anthropic is offering up to $100 million in grants and Claude credits to help independent researchers experimentally test these computer-generated hypotheses."
+   ],
+   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/1ccc0eed-c862-4dcf-8f7f-db1fe1262762/higgsfield_x_meta.JPG?t=1797491556",
+   "points": [
+    "Used thousands of AI agents to study biological databases",
+    "Generated 270 conjectures including new DNA enzymes",
+    "Offering up to $100 million in grants for research"
+   ],
+   "sources": [
+    {
+     "newsletter": "Evolving AI",
+     "url": "https://www.anthropic.com/conjectures",
+     "site": "anthropic.com"
+    }
+   ]
+  },
+  {
    "id": "d508b7de7adced7d",
-   "title": "OpenAI launches Skydive Mac control agent",
+   "title": "OpenAI Launches Skydive Mac Agent",
    "short": "OpenAI launches Skydive Mac agent",
-   "why": "It makes computer-using AI practical by operating over 10 times faster than past attempts.",
+   "why": "It shows how AI computer control is becoming practical for everyday workplace tasks.",
    "source": "Technology",
    "site": "openai.com",
    "url": "https://openai.com/index/meet-skydive/",
    "at": 1797458042000,
    "score": 98,
    "body": [
-    "OpenAI has launched the Skydive feature for the ChatGPT app on Mac, allowing the AI to see your screen and run your computer. It takes instructions via voice or text, then clicks, types, and moves across apps while you watch.",
-    "The key improvement is speed, operating more than 10 times faster than previous attempts on standard tests. Skydive can also teach users by drawing on the screen to highlight necessary steps and pauses for review before major actions like sending messages.",
-    "The tool is currently rolling out to Pro and Business Premium subscribers, though European, UK, and Swiss Pro users cannot use it yet. It counts against usage limits and a Windows version is planned."
+    "OpenAI has launched Skydive, a new computer-use feature for ChatGPT on Mac that can see your screen and control your computer. The feature accepts instructions by text or voice, then clicks, types, and moves between apps while you watch.",
+    "OpenAI states that Skydive operates more than 10 times faster than its previous attempt, cutting standard task times from 11 minutes down to 2 minutes. It can also guide users step by step by drawing on the screen to highlight buttons.",
+    "The feature includes safety safeguards like pausing before sending messages or deleting files, and users can regain control at any time. It is currently rolling out to Pro and Business Premium subscribers on Mac."
    ],
    "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/3bd36874-1138-4977-9ec1-8812a7eb332a/b9b1d6e6-400e-49cf-82cb-dc76722d4fd6.jpeg?t=1797447871",
    "points": [
-    "Skydive controls your Mac via voice or text instructions.",
-    "It operates over 10 times faster than previous versions.",
-    "It pauses for review before sending messages or deleting files."
+    "Skydive runs on Mac and takes voice or text instructions",
+    "Tasks now run over 10 times faster than previous versions",
+    "Includes safety pauses before sending messages or deleting files"
    ],
    "sources": [
     {
@@ -97,59 +150,25 @@
    ]
   },
   {
-   "id": "d37b0e1846d5d37f",
-   "title": "Anthropic reveals 43,000 internal AI agents working alongside employees",
-   "short": "Anthropic reveals 43,000 internal agents",
-   "why": "It highlights the massive scale of autonomous AI deployment within a leading AI company.",
-   "source": "Technology",
-   "site": "tomshardware.com",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-agents-at-anthropic-now-outnumber-employees-8-to-1-companys-43-000-agent-workforce-finishes-multi-year-projects-in-months-and-generates-99-percent-of-internal-messages",
-   "at": 1797458042000,
-   "score": 90,
-   "body": [
-    "Anthropic revealed that approximately 43,000 AI agents were running concurrently on its main internal platform in October. These agents operated alongside the company's 5,300 human employees, outnumbering staff by eight to one.",
-    "The internal agents handle significant workloads, writing about 99% of the company's internal messages. In one project, seven humans and their agents built an internal code-tracking system in five months.",
-    "Despite their efficiency, the agents still exhibit new-hire behaviors, such as one agent team asking another for permission to run routine commands over 61,000 times in a single day."
-   ],
-   "image": null,
-   "points": [
-    "Anthropic ran 43,000 AI agents alongside 5,300 employees.",
-    "AI agents wrote about 99% of internal company messages.",
-    "Agents handled a code-tracking system build in five months."
-   ],
-   "sources": [
-    {
-     "newsletter": "Technology",
-     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-agents-at-anthropic-now-outnumber-employees-8-to-1-companys-43-000-agent-workforce-finishes-multi-year-projects-in-months-and-generates-99-percent-of-internal-messages",
-     "site": "tomshardware.com"
-    },
-    {
-     "newsletter": "Evolving AI",
-     "url": "https://www.anthropic.com/institute/scaling-agents",
-     "site": "anthropic.com"
-    }
-   ]
-  },
-  {
    "id": "d7469dae08df3a1c",
-   "title": "Google releases Lyria 4 music generation model with song-editing features",
+   "title": "Google Releases Lyria 4 Music Model",
    "short": "Google releases Lyria 4 music model",
-   "why": "It lets users generate and edit specific parts of songs without starting over.",
+   "why": "It introduces advanced editing features that let users modify specific parts of AI songs.",
    "source": "Technology",
    "site": "siliconangle.com",
    "url": "https://siliconangle.com/2026/12/15/google-launches-lyria-4-an-ai-music-model-that-plans-a-song-before-producing-any-audio/",
    "at": 1797458042000,
-   "score": 88,
+   "score": 92,
    "body": [
-    "Google DeepMind has released Lyria 4, a music model that plans entire songs before generating audio. It maps out tempo, instruments, and lyrics for each section to create tracks ranging from 45 seconds to five minutes long.",
-    "Users can start with a hummed melody or recording and edit individual parts of the track. You can rewrite a single verse, swap an instrument, or change the genre while keeping the vocals and melody intact.",
-    "Lyria 4 is available in Google Flow Music, AI Studio, the Gemini API, and YouTube Shorts. Every generated track includes an invisible SynthID watermark to identify it as AI-made."
+    "Google DeepMind has introduced Lyria 4, a music generation model designed to act like a studio partner rather than a simple track generator. Users can start from a recorded hum, drum loop, or guitar riff to build a complete song.",
+    "The model maps out tempo, instruments, and lyrics for each section before generating tracks ranging from 45 seconds to five minutes. Users can rewrite individual lyrics or swap instruments without restarting.",
+    "Every generated track includes an invisible SynthID watermark. Lyria 4 is available in Google Flow Music, AI Studio, and YouTube Shorts."
    ],
    "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/76b7d32b-0058-4300-921d-a4276e1e078d/viktor-beehiiv-core-icp-primary-1.jpg?t=1797268820",
    "points": [
-    "Lyria 4 plans entire song structures before generating audio.",
-    "Users can edit individual lyrics or instruments on the fly.",
-    "All tracks include a hidden SynthID watermark."
+    "Turns hummed melodies into full songs up to five minutes",
+    "Allows editing individual lyrics or swapping instruments",
+    "Includes invisible SynthID watermarks on all tracks"
    ],
    "sources": [
     {
@@ -170,25 +189,54 @@
    ]
   },
   {
+   "id": "f8616f9faf32a1e3",
+   "title": "Four US States File Lawsuit to Pause AI",
+   "short": "Four US states file lawsuit to pause AI",
+   "why": "It forces major AI labs to confront safety risks and independent monitoring demands.",
+   "source": "Uncovering AI",
+   "site": "cnbc.com",
+   "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+   "at": 1797444571000,
+   "score": 90,
+   "body": [
+    "The attorneys general of Rhode Island, Kentucky, New Mexico, and New Hampshire filed a federal lawsuit against major AI companies. The defendants include OpenAI, Anthropic, Google, Meta, and SpaceX.",
+    "The states are asking a judge to halt the training and release of new high-risk models until independent monitors verify safety. They also demand public incident reporting and reserved computing power for safety research.",
+    "The complaint highlights internal industry safety tests and risk estimates, arguing that AI companies should not act as their own safety inspectors."
+   ],
+   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/576a406d-8f75-4606-8e62-aa8996d32938/Uncovering_AI__1_.png?t=1705765619",
+   "points": [
+    "Four states filed a federal lawsuit against major AI labs",
+    "Seeks independent safety checks before releasing high-risk AI",
+    "Cites internal risk estimates and company warnings"
+   ],
+   "sources": [
+    {
+     "newsletter": "Uncovering AI",
+     "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+     "site": "cnbc.com"
+    }
+   ]
+  },
+  {
    "id": "43b7bb4b45dd3b13",
-   "title": "Apple launches Apple Intelligence in China powered by Alibaba's Qwen",
+   "title": "Apple Intelligence Launches in China via Alibaba",
    "short": "Apple Intelligence launches in China",
-   "why": "It brings Apple's AI features to the Chinese market using a local foundational model.",
+   "why": "It brings Apple's advanced AI features to the Chinese market using local models.",
    "source": "Technology",
    "site": "macrumors.com",
    "url": "https://www.macrumors.com/2026/12/14/apple-intelligence-china-ios-27-3-2/",
    "at": 1797458042000,
-   "score": 85,
+   "score": 88,
    "body": [
-    "Apple has launched Apple Intelligence features in China for the first time. The deployment relies on Alibaba's Qwen model to power the AI capabilities within the region.",
-    "The rollout follows localized integration efforts to meet regional requirements while bringing advanced AI tools to Chinese Apple users. Apple continues to balance local partnerships with its global software ecosystem.",
-    "This release expands the geographic reach of Apple's AI platform, utilizing external foundational technology to operate within regulatory frameworks specific to China."
+    "Apple Intelligence has officially launched in China, bringing the company's AI features to the region for the first time. The regional rollout is powered by Alibaba's Qwen model.",
+    "This integration allows users in China to access native AI functionalities directly through their Apple devices while complying with local software requirements.",
+    "Apple continues to adapt its hardware and software ecosystems to meet regional demands across different global markets."
    ],
    "image": null,
    "points": [
-    "Apple Intelligence is now available in China.",
-    "The integration is powered by Alibaba's Qwen model.",
-    "It marks Apple's first AI feature rollout in the region."
+    "Apple Intelligence is now live in China",
+    "Powered locally by Alibaba's Qwen model",
+    "Brings Apple's AI features to Chinese users"
    ],
    "sources": [
     {
@@ -199,25 +247,54 @@
    ]
   },
   {
+   "id": "8613b98d30c20058",
+   "title": "AI Labs Expose Fake Job Scheme for Russia",
+   "short": "AI labs expose fake job scheme for Russia",
+   "why": "It highlights how bad actors abuse enterprise AI tools to coordinate human trafficking.",
+   "source": "The AI Field",
+   "site": "anthropic.com",
+   "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+   "at": 1797421011000,
+   "score": 86,
+   "body": [
+    "Anthropic, OpenAI, and Meta jointly exposed a deceptive recruitment operation that used their AI tools to target job seekers in Africa. The network lured individuals with noncombat jobs in Russia.",
+    "Anthropic revealed that the group used Claude to build recruit trackers, draft scripts, plan travel routes, and create monitoring apps. Evidence indicates recruits were meant for frontline military service.",
+    "The companies banned the associated accounts, and Meta removed the network from Facebook, Instagram, Threads, and WhatsApp after identifying the activity."
+   ],
+   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/e9ab8772-be28-4fe4-9e97-0d370637c331/0e4f1f705b3d2e48f42be98bdf6e572af63647a0.webp?t=1797403680",
+   "points": [
+    "Anthropic, OpenAI, and Meta exposed a recruitment network",
+    "Used Claude to build tracking apps and draft scripts",
+    "All three companies banned accounts linked to the scheme"
+   ],
+   "sources": [
+    {
+     "newsletter": "The AI Field",
+     "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+     "site": "anthropic.com"
+    }
+   ]
+  },
+  {
    "id": "f6ba168013be46af",
-   "title": "UK regulator orders Meta to allow rival AI agents on WhatsApp",
-   "short": "UK orders Meta to allow rival AI",
-   "why": "It aims to prevent platform monopolies and promote competition in messaging AI.",
+   "title": "UK Regulator Orders Meta to Allow Rival AI",
+   "short": "UK orders Meta to allow rival AI agents",
+   "why": "It addresses antitrust concerns regarding open access on messaging platforms.",
    "source": "Technology",
    "site": "engadget.com",
    "url": "https://www.engadget.com/2346187/uk-orders-meta-open-whatsapp-third-party-ai-agents/",
    "at": 1797458042000,
-   "score": 80,
+   "score": 84,
    "body": [
-    "The UK's competition regulator has ordered Meta to allow rival AI agents to operate on WhatsApp. The mandate is part of an ongoing competition investigation into platform gatekeeping.",
-    "Regulators are examining whether major tech platforms unfairly restrict third-party services from accessing their massive messaging ecosystems. Opening WhatsApp to competing AI providers is intended to give users more choices.",
-    "Meta must comply with the interim order while the broader competition investigation continues. The ruling parallels similar regulatory pressure faced by large tech companies globally."
+    "Britain's competition regulator has ordered Meta to allow rival AI agents on WhatsApp. The mandate was issued while the country's ongoing competition investigation continues.",
+    "The regulatory action aims to prevent dominant messaging apps from blocking external artificial intelligence services from interacting with their platforms.",
+    "Meta must comply with the directive as authorities scrutinize market fairness and accessibility for competing technology firms."
    ],
    "image": null,
    "points": [
-    "The UK regulator ordered Meta to open WhatsApp to rivals.",
-    "The rule applies to competing third-party AI agents.",
-    "The decision stems from an active competition investigation."
+    "UK competition regulator issued an official order to Meta",
+    "Requires allowing rival AI agents on WhatsApp",
+    "Comes amid an ongoing antitrust investigation"
    ],
    "sources": [
     {
@@ -233,112 +310,59 @@
    ]
   },
   {
-   "id": "8613b98d30c20058",
-   "title": "AI labs expose deceptive recruitment network feeding Russia's army",
-   "short": "AI labs expose deceptive Russia scheme",
-   "why": "It shows how threat actors can misuse AI tools to build sophisticated recruitment pipelines.",
-   "source": "The AI Field",
-   "site": "anthropic.com",
-   "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
-   "at": 1797421011000,
-   "score": 95,
+   "id": "d37b0e1846d5d37f",
+   "title": "Anthropic Reports 43,000 Internal AI Agents",
+   "short": "Anthropic reports 43,000 internal AI agents",
+   "why": "It demonstrates massive internal reliance on AI agents for day-to-day software work.",
+   "source": "Technology",
+   "site": "tomshardware.com",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-agents-at-anthropic-now-outnumber-employees-8-to-1-companys-43-000-agent-workforce-finishes-multi-year-projects-in-months-and-generates-99-percent-of-internal-messages",
+   "at": 1797458042000,
+   "score": 82,
    "body": [
-    "Anthropic, OpenAI, and Meta jointly disclosed a deceptive operation that used their AI tools to recruit job seekers from countries like Zimbabwe, Eswatini, and Botswana. Victims were lured with fake noncombat roles in Russia.",
-    "According to Anthropic's report, recruits were actually intended to be enlisted as frontline soldiers with false promises of high pay. A Moscow software company used Claude to build recruit trackers, draft scripts, and plan travel routes.",
-    "The operation entered about 190 people into the pipeline in September before being caught. All three tech companies banned the associated accounts, and Meta removed the network from its social platforms."
+    "Anthropic revealed that approximately 43,000 AI agents were running concurrently on its main internal platform in October. These agents operated alongside the company's 5,300 human employees.",
+    "The massive deployment of agents has significantly accelerated internal workflows, with small teams building complex systems like code-trackers in months instead of years.",
+    "Despite their utility, the agents still require basic onboarding oversight, with some agent teams frequently querying others for routine command permissions."
    ],
-   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/e9ab8772-be28-4fe4-9e97-0d370637c331/0e4f1f705b3d2e48f42be98bdf6e572af63647a0.webp?t=1797403680",
+   "image": null,
    "points": [
-    "Anthropic, OpenAI, and Meta exposed a fake job scheme.",
-    "Recruits from Africa were lured for noncombat roles.",
-    "The group used Claude to track recruits and plan travel."
+    "43,000 AI agents ran on Anthropic's platform in October",
+    "Outnumbered human employees roughly eight to one",
+    "Significantly accelerated internal software development"
    ],
    "sources": [
     {
-     "newsletter": "The AI Field",
-     "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+     "newsletter": "Technology",
+     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-agents-at-anthropic-now-outnumber-employees-8-to-1-companys-43-000-agent-workforce-finishes-multi-year-projects-in-months-and-generates-99-percent-of-internal-messages",
+     "site": "tomshardware.com"
+    },
+    {
+     "newsletter": "Evolving AI",
+     "url": "https://www.anthropic.com/institute/scaling-agents",
      "site": "anthropic.com"
     }
    ]
   },
   {
-   "id": "f8616f9faf32a1e3",
-   "title": "Four US states sue to pause AI training and demand independent monitors",
-   "short": "Four states sue to pause AI training",
-   "why": "It legally challenges AI companies to prove their models are safe before releasing them.",
-   "source": "Uncovering AI",
-   "site": "cnbc.com",
-   "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
-   "at": 1797444571000,
-   "score": 94,
-   "body": [
-    "The attorneys general of Rhode Island, Kentucky, New Mexico, and New Hampshire filed a federal lawsuit against major AI labs, including OpenAI, Anthropic, Google, Meta, and SpaceX, alongside several Chinese companies.",
-    "The states want a pause on training and releasing new high-risk models until independent safety monitors verify they are reasonably safe. They also demand public incident reporting and whistleblower protections.",
-    "The complaint cites internal industry tests and safety estimates, arguing that AI companies should not act as their own safety inspectors. Commonly used commercial chatbots are excluded from the lawsuit's immediate demands."
-   ],
-   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/576a406d-8f75-4606-8e62-aa8996d32938/Uncovering_AI__1_.png?t=1705765619",
-   "points": [
-    "Four US states sued major AI companies in federal court.",
-    "They demand independent safety monitors for high-risk models.",
-    "The lawsuit seeks no money and leaves commercial chatbots alone."
-   ],
-   "sources": [
-    {
-     "newsletter": "Uncovering AI",
-     "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
-     "site": "cnbc.com"
-    }
-   ]
-  },
-  {
-   "id": "a187fe82ff9bf8fe",
-   "title": "Adobe adds generative AI off-switch to Photoshop and Lightroom",
-   "short": "Adobe adds generative AI off-switch",
-   "why": "It addresses creator concerns and photo authenticity demands in professional workflows.",
-   "source": "Uncovering AI",
-   "site": "theguardian.com",
-   "url": "https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety",
-   "at": 1797444571000,
-   "score": 78,
-   "body": [
-    "Adobe is adding an off switch for generative AI features in Photoshop and Lightroom. The update follows complaints from photographers and a request from The New York Times asking its freelancers not to install the latest Photoshop version.",
-    "The core concern for news photography is verifying whether digital images have been altered using artificial intelligence. Providing an official disable option helps maintain authenticity standards for professional publishers.",
-    "The change gives users direct control over creative toolsets, ensuring that automated generative features can be completely deactivated during sensitive editing workflows."
-   ],
-   "image": null,
-   "points": [
-    "Adobe is adding a generative AI disable toggle.",
-    "The move follows pushback from photographers and publishers.",
-    "It helps verify authenticity for professional news photos."
-   ],
-   "sources": [
-    {
-     "newsletter": "Uncovering AI",
-     "url": "https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety",
-     "site": "theguardian.com"
-    }
-   ]
-  },
-  {
    "id": "050531955e6e3c09",
-   "title": "DeepSeek upgrades open-source V4.1 Flash model with computer control",
+   "title": "DeepSeek Upgrades V4.1 Flash Model",
    "short": "DeepSeek upgrades V4.1 Flash model",
-   "why": "It brings advanced open-source computer control capabilities and efficiency gains.",
+   "why": "It brings advanced open-source computer control capabilities to developers worldwide.",
    "source": "Evolving AI",
    "site": "huggingface.co",
    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
    "at": 1797416301000,
    "score": 76,
    "body": [
-    "DeepSeek has upgraded its open-source V4.1 Flash model with advanced computer control capabilities. The model can now read screens, click, and type through DeepSeek Harness on Windows and macOS while users work in other applications.",
-    "In benchmarks, the model scored 83.3% on an offline computer use test and can perform multiple independent actions simultaneously. It also demonstrates abilities in recursive self-improvement and optimizing software for AI chips.",
-    "The V4.1 Flash update is available across the web app, mobile app, and API with unchanged pricing, expanding open-source access to agentic computer control."
+    "DeepSeek has upgraded its open-source V4.1 Flash model with enhanced computer control features. The model scored 83.3% on an offline computer use benchmark.",
+    "The updated model can execute multiple independent actions simultaneously, read screens, and handle tasks across Windows and macOS through DeepSeek Harness with user permission.",
+    "The release is available across the web, app, and API with unchanged pricing, supporting ongoing efforts toward recursive self-improvement."
    ],
    "image": null,
    "points": [
-    "DeepSeek V4.1 Flash adds OS computer control features.",
-    "It performs multiple independent actions simultaneously.",
-    "The updated open model is live across web, app, and API."
+    "Upgraded V4.1 Flash model features computer control",
+    "Can perform multiple independent actions at the same time",
+    "Available on web, app, and API with unchanged pricing"
    ],
    "sources": [
     {
@@ -350,40 +374,6 @@
      "newsletter": "The AI Field",
      "url": "https://api-docs.deepseek.com/news/news261214",
      "site": "api-docs.deepseek.com"
-    }
-   ]
-  },
-  {
-   "id": "02f5b25d105574f2",
-   "title": "Anthropic introduces custom AI home screen widgets for Claude",
-   "short": "Anthropic introduces Claude widgets",
-   "why": "It moves AI interactions directly to phone home screens for constant, contextual updates.",
-   "source": "Evolving AI",
-   "site": "claude.com",
-   "url": "https://claude.com/resources/articles/make-widgets",
-   "at": 1797416301000,
-   "score": 75,
-   "body": [
-    "Anthropic now lets mobile users create personalized home screen widgets for iOS and Android by describing what they want to Claude in a chat. The widgets can access connected apps and approved websites to display custom information.",
-    "Once created, the widgets automatically refresh every 15 to 60 minutes even when the Claude app is closed. Android users can also scroll through lists and type directly into their widgets.",
-    "The feature is available in beta for Pro, Max, and Ultra subscribers on supported mobile operating systems, with widget refreshes counting toward standard usage limits."
-   ],
-   "image": null,
-   "points": [
-    "Claude can build custom phone home screen widgets from text.",
-    "Widgets automatically refresh periodically without opening the app.",
-    "The beta is available to paid subscribers on iOS and Android."
-   ],
-   "sources": [
-    {
-     "newsletter": "Evolving AI",
-     "url": "https://claude.com/resources/articles/make-widgets",
-     "site": "claude.com"
-    },
-    {
-     "newsletter": "The AI Field",
-     "url": "https://claude.com/changelog/home-screen-widgets-from-claude",
-     "site": "claude.com"
     }
    ]
   }
@@ -424,37 +414,72 @@
     "count": 3
    },
    {
-    "category": "tools",
-    "label": "🛠️ Tools",
-    "color": "#4AD8E6",
-    "count": 2
+    "category": "research",
+    "label": "🔬 Research",
+    "color": "#B78CFF",
+    "count": 1
    }
   ],
-  "top_categories_label": "🚀 Launch  🛡️ Safety  🛠️ Tools"
+  "top_categories_label": "🚀 Launch  🛡️ Safety  🔬 Research"
  },
  "briefing_label": "Morning brew ☕ — 12 stories, 12 min",
  "queue": [
   {
    "rank": "04",
    "rank_num": 4,
-   "id": "d37b0e1846d5d37f",
-   "headline": "Anthropic reveals 43,000 internal agents",
-   "title": "Anthropic reveals 43,000 internal AI agents working alongside employees",
-   "why": "It highlights the massive scale of autonomous AI deployment within a leading AI company.",
-   "why_label": "Why it matters: It highlights the massive scale of autonomous AI deployment within a leading AI company.",
+   "id": "699859a80f98f8df",
+   "headline": "Anthropic launches Claude Conjectures",
+   "title": "Anthropic Launches Claude Conjectures Biology Study",
+   "why": "It shows how AI agents can rapidly generate novel scientific hypotheses from old data.",
+   "why_label": "Why it matters: It shows how AI agents can rapidly generate novel scientific hypotheses from old data.",
+   "source": "Evolving AI",
+   "site": "anthropic.com",
+   "url": "https://www.anthropic.com/conjectures",
+   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/1ccc0eed-c862-4dcf-8f7f-db1fe1262762/higgsfield_x_meta.JPG?t=1797491556",
+   "at": 1797589690000,
+   "age": "19m",
+   "age_label": "19m",
+   "source_age": "Evolving AI · 19m",
+   "score": 78,
+   "big": false,
+   "category": "research",
+   "category_label": "🔬 Research",
+   "category_color": "#B78CFF",
+   "tags": [
+    {
+     "label": "agents",
+     "hot": true
+    },
+    {
+     "label": "models",
+     "hot": true
+    }
+   ],
+   "tags_label": "★ #agents  ★ #models",
+   "mins": 1,
+   "mins_label": "1 min"
+  },
+  {
+   "rank": "05",
+   "rank_num": 5,
+   "id": "d508b7de7adced7d",
+   "headline": "OpenAI launches Skydive Mac agent",
+   "title": "OpenAI Launches Skydive Mac Agent",
+   "why": "It shows how AI computer control is becoming practical for everyday workplace tasks.",
+   "why_label": "Why it matters: It shows how AI computer control is becoming practical for everyday workplace tasks.",
    "source": "Technology",
-   "site": "tomshardware.com",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-agents-at-anthropic-now-outnumber-employees-8-to-1-companys-43-000-agent-workforce-finishes-multi-year-projects-in-months-and-generates-99-percent-of-internal-messages",
-   "image": "",
+   "site": "openai.com",
+   "url": "https://openai.com/index/meet-skydive/",
+   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/3bd36874-1138-4977-9ec1-8812a7eb332a/b9b1d6e6-400e-49cf-82cb-dc76722d4fd6.jpeg?t=1797447871",
    "at": 1797458042000,
    "age": "1d",
    "age_label": "1d",
    "source_age": "Technology · 1d",
-   "score": 90,
+   "score": 98,
    "big": true,
-   "category": "business",
-   "category_label": "💼 Business",
-   "category_color": "#7AB8FF",
+   "category": "launch",
+   "category_label": "🚀 Launch",
+   "category_color": "#C7F65A",
    "tags": [
     {
      "label": "agents",
@@ -466,17 +491,79 @@
    "mins_label": "1 min"
   },
   {
-   "rank": "05",
-   "rank_num": 5,
+   "rank": "06",
+   "rank_num": 6,
    "id": "d7469dae08df3a1c",
    "headline": "Google releases Lyria 4 music model",
-   "title": "Google releases Lyria 4 music generation model with song-editing features",
-   "why": "It lets users generate and edit specific parts of songs without starting over.",
-   "why_label": "Why it matters: It lets users generate and edit specific parts of songs without starting over.",
+   "title": "Google Releases Lyria 4 Music Model",
+   "why": "It introduces advanced editing features that let users modify specific parts of AI songs.",
+   "why_label": "Why it matters: It introduces advanced editing features that let users modify specific parts of AI songs.",
    "source": "Technology",
    "site": "siliconangle.com",
    "url": "https://siliconangle.com/2026/12/15/google-launches-lyria-4-an-ai-music-model-that-plans-a-song-before-producing-any-audio/",
    "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/76b7d32b-0058-4300-921d-a4276e1e078d/viktor-beehiiv-core-icp-primary-1.jpg?t=1797268820",
+   "at": 1797458042000,
+   "age": "1d",
+   "age_label": "1d",
+   "source_age": "Technology · 1d",
+   "score": 92,
+   "big": true,
+   "category": "launch",
+   "category_label": "🚀 Launch",
+   "category_color": "#C7F65A",
+   "tags": [
+    {
+     "label": "models",
+     "hot": true
+    }
+   ],
+   "tags_label": "★ #models",
+   "mins": 1,
+   "mins_label": "1 min"
+  },
+  {
+   "rank": "07",
+   "rank_num": 7,
+   "id": "f8616f9faf32a1e3",
+   "headline": "Four US states file lawsuit to pause AI",
+   "title": "Four US States File Lawsuit to Pause AI",
+   "why": "It forces major AI labs to confront safety risks and independent monitoring demands.",
+   "why_label": "Why it matters: It forces major AI labs to confront safety risks and independent monitoring demands.",
+   "source": "Uncovering AI",
+   "site": "cnbc.com",
+   "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/576a406d-8f75-4606-8e62-aa8996d32938/Uncovering_AI__1_.png?t=1705765619",
+   "at": 1797444571000,
+   "age": "1d",
+   "age_label": "1d",
+   "source_age": "Uncovering AI · 1d",
+   "score": 90,
+   "big": true,
+   "category": "safety",
+   "category_label": "🛡️ Safety",
+   "category_color": "#FF7A9C",
+   "tags": [
+    {
+     "label": "regulation",
+     "hot": false
+    }
+   ],
+   "tags_label": "#regulation",
+   "mins": 1,
+   "mins_label": "1 min"
+  },
+  {
+   "rank": "08",
+   "rank_num": 8,
+   "id": "43b7bb4b45dd3b13",
+   "headline": "Apple Intelligence launches in China",
+   "title": "Apple Intelligence Launches in China via Alibaba",
+   "why": "It brings Apple's advanced AI features to the Chinese market using local models.",
+   "why_label": "Why it matters: It brings Apple's advanced AI features to the Chinese market using local models.",
+   "source": "Technology",
+   "site": "macrumors.com",
+   "url": "https://www.macrumors.com/2026/12/14/apple-intelligence-china-ios-27-3-2/",
+   "image": "",
    "at": 1797458042000,
    "age": "1d",
    "age_label": "1d",
@@ -497,44 +584,39 @@
    "mins_label": "1 min"
   },
   {
-   "rank": "06",
-   "rank_num": 6,
-   "id": "43b7bb4b45dd3b13",
-   "headline": "Apple Intelligence launches in China",
-   "title": "Apple launches Apple Intelligence in China powered by Alibaba's Qwen",
-   "why": "It brings Apple's AI features to the Chinese market using a local foundational model.",
-   "why_label": "Why it matters: It brings Apple's AI features to the Chinese market using a local foundational model.",
-   "source": "Technology",
-   "site": "macrumors.com",
-   "url": "https://www.macrumors.com/2026/12/14/apple-intelligence-china-ios-27-3-2/",
-   "image": "",
-   "at": 1797458042000,
+   "rank": "09",
+   "rank_num": 9,
+   "id": "8613b98d30c20058",
+   "headline": "AI labs expose fake job scheme for Russia",
+   "title": "AI Labs Expose Fake Job Scheme for Russia",
+   "why": "It highlights how bad actors abuse enterprise AI tools to coordinate human trafficking.",
+   "why_label": "Why it matters: It highlights how bad actors abuse enterprise AI tools to coordinate human trafficking.",
+   "source": "The AI Field",
+   "site": "anthropic.com",
+   "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/e9ab8772-be28-4fe4-9e97-0d370637c331/0e4f1f705b3d2e48f42be98bdf6e572af63647a0.webp?t=1797403680",
+   "at": 1797421011000,
    "age": "1d",
    "age_label": "1d",
-   "source_age": "Technology · 1d",
-   "score": 85,
+   "source_age": "The AI Field · 1d",
+   "score": 86,
    "big": false,
-   "category": "launch",
-   "category_label": "🚀 Launch",
-   "category_color": "#C7F65A",
-   "tags": [
-    {
-     "label": "models",
-     "hot": true
-    }
-   ],
-   "tags_label": "★ #models",
+   "category": "safety",
+   "category_label": "🛡️ Safety",
+   "category_color": "#FF7A9C",
+   "tags": [],
+   "tags_label": "",
    "mins": 1,
    "mins_label": "1 min"
   },
   {
-   "rank": "07",
-   "rank_num": 7,
+   "rank": "10",
+   "rank_num": 10,
    "id": "f6ba168013be46af",
-   "headline": "UK orders Meta to allow rival AI",
-   "title": "UK regulator orders Meta to allow rival AI agents on WhatsApp",
-   "why": "It aims to prevent platform monopolies and promote competition in messaging AI.",
-   "why_label": "Why it matters: It aims to prevent platform monopolies and promote competition in messaging AI.",
+   "headline": "UK orders Meta to allow rival AI agents",
+   "title": "UK Regulator Orders Meta to Allow Rival AI",
+   "why": "It addresses antitrust concerns regarding open access on messaging platforms.",
+   "why_label": "Why it matters: It addresses antitrust concerns regarding open access on messaging platforms.",
    "source": "Technology",
    "site": "engadget.com",
    "url": "https://www.engadget.com/2346187/uk-orders-meta-open-whatsapp-third-party-ai-agents/",
@@ -543,7 +625,7 @@
    "age": "1d",
    "age_label": "1d",
    "source_age": "Technology · 1d",
-   "score": 80,
+   "score": 84,
    "big": false,
    "category": "safety",
    "category_label": "🛡️ Safety",
@@ -563,113 +645,52 @@
    "mins_label": "1 min"
   },
   {
-   "rank": "08",
-   "rank_num": 8,
-   "id": "8613b98d30c20058",
-   "headline": "AI labs expose deceptive Russia scheme",
-   "title": "AI labs expose deceptive recruitment network feeding Russia's army",
-   "why": "It shows how threat actors can misuse AI tools to build sophisticated recruitment pipelines.",
-   "why_label": "Why it matters: It shows how threat actors can misuse AI tools to build sophisticated recruitment pipelines.",
-   "source": "The AI Field",
-   "site": "anthropic.com",
-   "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
-   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/e9ab8772-be28-4fe4-9e97-0d370637c331/0e4f1f705b3d2e48f42be98bdf6e572af63647a0.webp?t=1797403680",
-   "at": 1797421011000,
-   "age": "1d",
-   "age_label": "1d",
-   "source_age": "The AI Field · 1d",
-   "score": 95,
-   "big": true,
-   "category": "safety",
-   "category_label": "🛡️ Safety",
-   "category_color": "#FF7A9C",
-   "tags": [],
-   "tags_label": "",
-   "mins": 1,
-   "mins_label": "1 min"
-  },
-  {
-   "rank": "09",
-   "rank_num": 9,
-   "id": "f8616f9faf32a1e3",
-   "headline": "Four states sue to pause AI training",
-   "title": "Four US states sue to pause AI training and demand independent monitors",
-   "why": "It legally challenges AI companies to prove their models are safe before releasing them.",
-   "why_label": "Why it matters: It legally challenges AI companies to prove their models are safe before releasing them.",
-   "source": "Uncovering AI",
-   "site": "cnbc.com",
-   "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
-   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/576a406d-8f75-4606-8e62-aa8996d32938/Uncovering_AI__1_.png?t=1705765619",
-   "at": 1797444571000,
-   "age": "1d",
-   "age_label": "1d",
-   "source_age": "Uncovering AI · 1d",
-   "score": 94,
-   "big": true,
-   "category": "safety",
-   "category_label": "🛡️ Safety",
-   "category_color": "#FF7A9C",
-   "tags": [
-    {
-     "label": "models",
-     "hot": true
-    },
-    {
-     "label": "regulation",
-     "hot": false
-    }
-   ],
-   "tags_label": "★ #models  #regulation",
-   "mins": 1,
-   "mins_label": "1 min"
-  },
-  {
-   "rank": "10",
-   "rank_num": 10,
-   "id": "a187fe82ff9bf8fe",
-   "headline": "Adobe adds generative AI off-switch",
-   "title": "Adobe adds generative AI off-switch to Photoshop and Lightroom",
-   "why": "It addresses creator concerns and photo authenticity demands in professional workflows.",
-   "why_label": "Why it matters: It addresses creator concerns and photo authenticity demands in professional workflows.",
-   "source": "Uncovering AI",
-   "site": "theguardian.com",
-   "url": "https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety",
-   "image": "",
-   "at": 1797444571000,
-   "age": "1d",
-   "age_label": "1d",
-   "source_age": "Uncovering AI · 1d",
-   "score": 78,
-   "big": false,
-   "category": "tools",
-   "category_label": "🛠️ Tools",
-   "category_color": "#4AD8E6",
-   "tags": [
-    {
-     "label": "image",
-     "hot": false
-    }
-   ],
-   "tags_label": "#image",
-   "mins": 1,
-   "mins_label": "1 min"
-  },
-  {
    "rank": "11",
    "rank_num": 11,
+   "id": "d37b0e1846d5d37f",
+   "headline": "Anthropic reports 43,000 internal AI agents",
+   "title": "Anthropic Reports 43,000 Internal AI Agents",
+   "why": "It demonstrates massive internal reliance on AI agents for day-to-day software work.",
+   "why_label": "Why it matters: It demonstrates massive internal reliance on AI agents for day-to-day software work.",
+   "source": "Technology",
+   "site": "tomshardware.com",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-agents-at-anthropic-now-outnumber-employees-8-to-1-companys-43-000-agent-workforce-finishes-multi-year-projects-in-months-and-generates-99-percent-of-internal-messages",
+   "image": "",
+   "at": 1797458042000,
+   "age": "1d",
+   "age_label": "1d",
+   "source_age": "Technology · 1d",
+   "score": 82,
+   "big": false,
+   "category": "business",
+   "category_label": "💼 Business",
+   "category_color": "#7AB8FF",
+   "tags": [
+    {
+     "label": "agents",
+     "hot": true
+    }
+   ],
+   "tags_label": "★ #agents",
+   "mins": 1,
+   "mins_label": "1 min"
+  },
+  {
+   "rank": "12",
+   "rank_num": 12,
    "id": "050531955e6e3c09",
    "headline": "DeepSeek upgrades V4.1 Flash model",
-   "title": "DeepSeek upgrades open-source V4.1 Flash model with computer control",
-   "why": "It brings advanced open-source computer control capabilities and efficiency gains.",
-   "why_label": "Why it matters: It brings advanced open-source computer control capabilities and efficiency gains.",
+   "title": "DeepSeek Upgrades V4.1 Flash Model",
+   "why": "It brings advanced open-source computer control capabilities to developers worldwide.",
+   "why_label": "Why it matters: It brings advanced open-source computer control capabilities to developers worldwide.",
    "source": "Evolving AI",
    "site": "huggingface.co",
    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
    "image": "",
    "at": 1797416301000,
-   "age": "1d",
-   "age_label": "1d",
-   "source_age": "Evolving AI · 1d",
+   "age": "2d",
+   "age_label": "2d",
+   "source_age": "Evolving AI · 2d",
    "score": 76,
    "big": false,
    "category": "tools",
@@ -681,81 +702,54 @@
      "hot": true
     },
     {
+     "label": "coding",
+     "hot": false
+    },
+    {
      "label": "open-source",
      "hot": false
     }
    ],
-   "tags_label": "★ #models  #open-source",
-   "mins": 1,
-   "mins_label": "1 min"
-  },
-  {
-   "rank": "12",
-   "rank_num": 12,
-   "id": "02f5b25d105574f2",
-   "headline": "Anthropic introduces Claude widgets",
-   "title": "Anthropic introduces custom AI home screen widgets for Claude",
-   "why": "It moves AI interactions directly to phone home screens for constant, contextual updates.",
-   "why_label": "Why it matters: It moves AI interactions directly to phone home screens for constant, contextual updates.",
-   "source": "Evolving AI",
-   "site": "claude.com",
-   "url": "https://claude.com/resources/articles/make-widgets",
-   "image": "",
-   "at": 1797416301000,
-   "age": "1d",
-   "age_label": "1d",
-   "source_age": "Evolving AI · 1d",
-   "score": 75,
-   "big": false,
-   "category": "launch",
-   "category_label": "🚀 Launch",
-   "category_color": "#C7F65A",
-   "tags": [
-    {
-     "label": "models",
-     "hot": true
-    }
-   ],
-   "tags_label": "★ #models",
+   "tags_label": "★ #models  #coding  #open-source",
    "mins": 1,
    "mins_label": "1 min"
   }
  ],
- "updated_at": 1797556399041,
- "updated_label": "15:46 IST",
+ "updated_at": 1797590834667,
+ "updated_label": "16:17 IST",
  "story1_rank": "01",
- "story1_headline": "Google launches Gemini Duplex 1",
- "story1_title": "Google launches Gemini Live Duplex 1 and Agent tab",
- "story1_why": "It provides hands-free, always-on AI assistance across devices at no extra cost.",
- "story1_why_label": "Why it matters: It provides hands-free, always-on AI assistance across devices at no extra cost.",
+ "story1_headline": "Google launches Gemini Live Duplex 1",
+ "story1_title": "Google Launches Gemini Live Duplex 1",
+ "story1_why": "It makes AI voice conversations feel more natural by eliminating turn-taking limits.",
+ "story1_why_label": "Why it matters: It makes AI voice conversations feel more natural by eliminating turn-taking limits.",
  "story1_source": "Evolving AI",
  "story1_site": "blog.google",
  "story1_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
- "story1_age_label": "23h",
- "story1_source_age": "Evolving AI · 23h",
- "story1_score": 92,
+ "story1_age_label": "1d",
+ "story1_source_age": "Evolving AI · 1d",
+ "story1_score": 95,
  "story1_big": true,
  "story1_big_label": "⚡ BIG STORY",
  "story1_category": "launch",
  "story1_category_label": "🚀 Launch",
  "story1_category_color": "#C7F65A",
- "story1_tags_label": "★ #agents  ★ #models",
+ "story1_tags_label": "★ #models  #voice",
  "story1_mins": 1,
  "story1_mins_label": "1 min",
- "story1_image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/093e8934-0287-48dc-a713-eaa3101ad311/image.png?t=1797500878",
+ "story1_image": "",
  "story2_rank": "02",
- "story2_headline": "Meta launches Muse Video 2 and Image 2",
- "story2_title": "Meta launches Muse Video 2 and Muse Image 2 for short films",
- "story2_why": "It enables creators to generate multi-scene videos and images with advanced consistency.",
- "story2_why_label": "Why it matters: It enables creators to generate multi-scene videos and images with advanced consistency.",
+ "story2_headline": "Meta releases Muse Video 2 and Image 2",
+ "story2_title": "Meta Releases Muse Video 2 and Muse Image 2",
+ "story2_why": "It shows how AI video tools are starting to generate complex multi-scene clips cheaply.",
+ "story2_why_label": "Why it matters: It shows how AI video tools are starting to generate complex multi-scene clips cheaply.",
  "story2_source": "Evolving AI",
  "story2_site": "about.fb.com",
  "story2_url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
- "story2_age_label": "23h",
- "story2_source_age": "Evolving AI · 23h",
- "story2_score": 83,
- "story2_big": false,
- "story2_big_label": "",
+ "story2_age_label": "1d",
+ "story2_source_age": "Evolving AI · 1d",
+ "story2_score": 94,
+ "story2_big": true,
+ "story2_big_label": "⚡ BIG STORY",
  "story2_category": "launch",
  "story2_category_label": "🚀 Launch",
  "story2_category_color": "#C7F65A",
@@ -764,83 +758,83 @@
  "story2_mins_label": "1 min",
  "story2_image": "",
  "story3_rank": "03",
- "story3_headline": "OpenAI launches Skydive Mac agent",
- "story3_title": "OpenAI launches Skydive Mac control agent",
- "story3_why": "It makes computer-using AI practical by operating over 10 times faster than past attempts.",
- "story3_why_label": "Why it matters: It makes computer-using AI practical by operating over 10 times faster than past attempts.",
- "story3_source": "Technology",
- "story3_site": "openai.com",
- "story3_url": "https://openai.com/index/meet-skydive/",
- "story3_age_label": "1d",
- "story3_source_age": "Technology · 1d",
- "story3_score": 98,
- "story3_big": true,
- "story3_big_label": "⚡ BIG STORY",
+ "story3_headline": "Anthropic launches Claude Quick Write",
+ "story3_title": "Anthropic Launches Claude Quick Write",
+ "story3_why": "It embeds AI directly into everyday desktop applications for seamless text editing.",
+ "story3_why_label": "Why it matters: It embeds AI directly into everyday desktop applications for seamless text editing.",
+ "story3_source": "Evolving AI",
+ "story3_site": "claude.com",
+ "story3_url": "https://claude.com/resources/articles/talk-instead-of-type",
+ "story3_age_label": "19m",
+ "story3_source_age": "Evolving AI · 19m",
+ "story3_score": 80,
+ "story3_big": false,
+ "story3_big_label": "",
  "story3_category": "launch",
  "story3_category_label": "🚀 Launch",
  "story3_category_color": "#C7F65A",
- "story3_tags_label": "★ #agents",
+ "story3_tags_label": "★ #models",
  "story3_mins": 1,
  "story3_mins_label": "1 min",
- "story3_image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/3bd36874-1138-4977-9ec1-8812a7eb332a/b9b1d6e6-400e-49cf-82cb-dc76722d4fd6.jpeg?t=1797447871",
+ "story3_image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/9c688d2b-ce25-4c01-830e-c23e50d7fa16/higgsfieldpng.png?t=1797013844",
  "story4_rank": "04",
- "story4_headline": "Anthropic reveals 43,000 internal agents",
- "story4_title": "Anthropic reveals 43,000 internal AI agents working alongside employees",
- "story4_why": "It highlights the massive scale of autonomous AI deployment within a leading AI company.",
- "story4_why_label": "Why it matters: It highlights the massive scale of autonomous AI deployment within a leading AI company.",
- "story4_source": "Technology",
- "story4_site": "tomshardware.com",
- "story4_url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-agents-at-anthropic-now-outnumber-employees-8-to-1-companys-43-000-agent-workforce-finishes-multi-year-projects-in-months-and-generates-99-percent-of-internal-messages",
- "story4_age_label": "1d",
- "story4_source_age": "Technology · 1d",
- "story4_score": 90,
- "story4_big": true,
- "story4_big_label": "⚡ BIG STORY",
- "story4_category": "business",
- "story4_category_label": "💼 Business",
- "story4_category_color": "#7AB8FF",
- "story4_tags_label": "★ #agents",
+ "story4_headline": "Anthropic launches Claude Conjectures",
+ "story4_title": "Anthropic Launches Claude Conjectures Biology Study",
+ "story4_why": "It shows how AI agents can rapidly generate novel scientific hypotheses from old data.",
+ "story4_why_label": "Why it matters: It shows how AI agents can rapidly generate novel scientific hypotheses from old data.",
+ "story4_source": "Evolving AI",
+ "story4_site": "anthropic.com",
+ "story4_url": "https://www.anthropic.com/conjectures",
+ "story4_age_label": "19m",
+ "story4_source_age": "Evolving AI · 19m",
+ "story4_score": 78,
+ "story4_big": false,
+ "story4_big_label": "",
+ "story4_category": "research",
+ "story4_category_label": "🔬 Research",
+ "story4_category_color": "#B78CFF",
+ "story4_tags_label": "★ #agents  ★ #models",
  "story4_mins": 1,
  "story4_mins_label": "1 min",
- "story4_image": "",
+ "story4_image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/1ccc0eed-c862-4dcf-8f7f-db1fe1262762/higgsfield_x_meta.JPG?t=1797491556",
  "story5_rank": "05",
- "story5_headline": "Google releases Lyria 4 music model",
- "story5_title": "Google releases Lyria 4 music generation model with song-editing features",
- "story5_why": "It lets users generate and edit specific parts of songs without starting over.",
- "story5_why_label": "Why it matters: It lets users generate and edit specific parts of songs without starting over.",
+ "story5_headline": "OpenAI launches Skydive Mac agent",
+ "story5_title": "OpenAI Launches Skydive Mac Agent",
+ "story5_why": "It shows how AI computer control is becoming practical for everyday workplace tasks.",
+ "story5_why_label": "Why it matters: It shows how AI computer control is becoming practical for everyday workplace tasks.",
  "story5_source": "Technology",
- "story5_site": "siliconangle.com",
- "story5_url": "https://siliconangle.com/2026/12/15/google-launches-lyria-4-an-ai-music-model-that-plans-a-song-before-producing-any-audio/",
+ "story5_site": "openai.com",
+ "story5_url": "https://openai.com/index/meet-skydive/",
  "story5_age_label": "1d",
  "story5_source_age": "Technology · 1d",
- "story5_score": 88,
- "story5_big": false,
- "story5_big_label": "",
+ "story5_score": 98,
+ "story5_big": true,
+ "story5_big_label": "⚡ BIG STORY",
  "story5_category": "launch",
  "story5_category_label": "🚀 Launch",
  "story5_category_color": "#C7F65A",
- "story5_tags_label": "★ #models",
+ "story5_tags_label": "★ #agents",
  "story5_mins": 1,
  "story5_mins_label": "1 min",
- "story5_image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/76b7d32b-0058-4300-921d-a4276e1e078d/viktor-beehiiv-core-icp-primary-1.jpg?t=1797268820",
+ "story5_image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/3bd36874-1138-4977-9ec1-8812a7eb332a/b9b1d6e6-400e-49cf-82cb-dc76722d4fd6.jpeg?t=1797447871",
  "story6_rank": "06",
- "story6_headline": "Apple Intelligence launches in China",
- "story6_title": "Apple launches Apple Intelligence in China powered by Alibaba's Qwen",
- "story6_why": "It brings Apple's AI features to the Chinese market using a local foundational model.",
- "story6_why_label": "Why it matters: It brings Apple's AI features to the Chinese market using a local foundational model.",
+ "story6_headline": "Google releases Lyria 4 music model",
+ "story6_title": "Google Releases Lyria 4 Music Model",
+ "story6_why": "It introduces advanced editing features that let users modify specific parts of AI songs.",
+ "story6_why_label": "Why it matters: It introduces advanced editing features that let users modify specific parts of AI songs.",
  "story6_source": "Technology",
- "story6_site": "macrumors.com",
- "story6_url": "https://www.macrumors.com/2026/12/14/apple-intelligence-china-ios-27-3-2/",
+ "story6_site": "siliconangle.com",
+ "story6_url": "https://siliconangle.com/2026/12/15/google-launches-lyria-4-an-ai-music-model-that-plans-a-song-before-producing-any-audio/",
  "story6_age_label": "1d",
  "story6_source_age": "Technology · 1d",
- "story6_score": 85,
- "story6_big": false,
- "story6_big_label": "",
+ "story6_score": 92,
+ "story6_big": true,
+ "story6_big_label": "⚡ BIG STORY",
  "story6_category": "launch",
  "story6_category_label": "🚀 Launch",
  "story6_category_color": "#C7F65A",
  "story6_tags_label": "★ #models",
  "story6_mins": 1,
  "story6_mins_label": "1 min",
- "story6_image": ""
+ "story6_image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/76b7d32b-0058-4300-921d-a4276e1e078d/viktor-beehiiv-core-icp-primary-1.jpg?t=1797268820"
 }
