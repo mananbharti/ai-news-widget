@@ -716,7 +716,7 @@
   }
  ],
  "updated_at": 1797590834667,
- "updated_label": "19:18 IST",
+ "updated_label": "19:53 IST",
  "story1_rank": "01",
  "story1_headline": "Google launches Gemini Live Duplex 1",
  "story1_title": "Google Launches Gemini Live Duplex 1",
@@ -836,5 +836,7 @@
  "story6_tags_label": "★ #models",
  "story6_mins": 1,
  "story6_mins_label": "1 min",
- "story6_image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/76b7d32b-0058-4300-921d-a4276e1e078d/viktor-beehiiv-core-icp-primary-1.jpg?t=1797268820"
+ "story6_image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/76b7d32b-0058-4300-921d-a4276e1e078d/viktor-beehiiv-core-icp-primary-1.jpg?t=1797268820",
+ "lastError": "Gemini gemini-3.7-flash: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+ "lastErrorAt": 1797603824135
 }
