@@ -1,29 +1,58 @@
 {
- "updated": 1797708967082,
+ "updated": 1797718001602,
  "ranked": true,
  "model": "gemini-3.5-flash-lite",
- "input": "f02c233cf45ef3e3",
+ "input": "f5a0d9e3d1bceb3a",
  "stories": [
   {
+   "id": "d6aa18c5f02ff355",
+   "title": "Anthropic Delays Next Model Training and Pledges AI Will Refuse Scaling Aid",
+   "short": "Anthropic delays training and limits AI help",
+   "why": "It signals a major shift as AI labs grapple with safety risks and rapid scaling pressures.",
+   "source": "Uncovering AI",
+   "site": "anthropic.com",
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "at": 1797708418000,
+   "score": 95,
+   "body": [
+    "Anthropic announced that starting with its upcoming Opus model, Claude will refuse to assist with AI pretraining, architecture, and scaling research. This decision introduces a novel restriction where an AI model declines to help build its successors.",
+    "In addition to this policy change, the company delayed its own next major training run by at least six weeks. Supporters view the move as a principled safety measure, while critics suggest it might inconvenience industry competitors who rely on Claude.",
+    "The announcement arrives amid growing industry scrutiny regarding safety, following departures of key safety researchers and emerging concerns about the speed of autonomous AI development and oversight."
+   ],
+   "image": null,
+   "points": [
+    "Claude will refuse to assist with AI pretraining and scaling research",
+    "Anthropic delayed its next major model training run by six weeks",
+    "The policy change addresses growing safety and scaling oversight concerns"
+   ],
+   "sources": [
+    {
+     "newsletter": "Uncovering AI",
+     "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+     "site": "anthropic.com"
+    }
+   ]
+  },
+  {
    "id": "2163a2528bd2a923",
-   "title": "Thinking Machines opens free US preview of Inkling Interaction",
-   "short": "Thinking Machines previews Inkling",
-   "why": "It enables users to interact with AI while handling multiple concurrent tasks.",
+   "title": "Thinking Machines Launches Free US Preview of Inkling Interaction",
+   "short": "Thinking Machines opens free Inkling preview",
+   "why": "It gives users direct access to early multi-tasking AI tools from former OpenAI leadership.",
    "source": "Technology",
    "site": "thenextweb.com",
    "url": "https://thenextweb.com/news/inkling-interaction-thinking-machines-real-time-ai",
    "at": 1797653742000,
-   "score": 93,
+   "score": 92,
    "body": [
-    "Thinking Machines has launched a free US preview of Inkling Interaction, a tool designed to let users communicate with artificial intelligence while it simultaneously works on multiple tasks.",
-    "The preview provides early access for users within the United States to test the capabilities of the system in managing complex workflows.",
-    "The release forms part of a broader wave of interactive AI tool updates across the industry."
+    "Thinking Machines has opened a free US preview of Inkling Interaction. The new offering lets users talk with artificial intelligence while the system actively works on multiple tasks simultaneously.",
+    "The preview provides early public access to the startup's technology. It allows users to test conversational interactions alongside background task processing capabilities in everyday workflows.",
+    "The company, founded by former OpenAI CTO Mira Murati, aims to gather user feedback and showcase its developing interactive assistant technology through this initial release."
    ],
    "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/43c81190-97df-4802-82f0-6991eb3fa51d/9be1a468-a4f4-4efd-9f9b-5e722d6cf051.jpeg?t=1797615983",
    "points": [
-    "Inkling Interaction launched a free US preview.",
-    "It allows users to talk with AI during multitasking workflows.",
-    "The preview is offered by Thinking Machines."
+    "Thinking Machines launched a free US preview of Inkling Interaction",
+    "The preview is currently available to users in the United States",
+    "Users can interact with AI while it handles multiple tasks"
    ],
    "sources": [
     {
@@ -39,25 +68,59 @@
    ]
   },
   {
+   "id": "658123a98215be81",
+   "title": "Anthropic Deploys Claude Agents to Study Biology and Find New Receptors",
+   "short": "Anthropic uses Claude agents for biology study",
+   "why": "It demonstrates how AI can rapidly generate scientific conjectures from public data.",
+   "source": "Technology",
+   "site": "tech.yahoo.com",
+   "url": "https://tech.yahoo.com/ai/claude/articles/anthropic-offers-scientists-100-million-182036747.html",
+   "at": 1797653742000,
+   "score": 86,
+   "body": [
+    "Anthropic's life sciences team deployed thousands of Claude agents to comb through vast public DNA and protein data over a two-month period. The initiative aims to uncover overlooked patterns in biological research.",
+    "The AI agents generated hundreds of research conjectures, including an overlooked group of genes active in shark noses that may represent a new family of smell receptors. Most findings require experimental confirmation.",
+    "To support further testing, Anthropic is offering up to $100 million in grants and Claude credits for independent scientists to experimentally verify the AI-generated conjectures."
+   ],
+   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/1ccc0eed-c862-4dcf-8f7f-db1fe1262762/higgsfield_x_meta.JPG?t=1797491556",
+   "points": [
+    "Thousands of Claude agents analyzed public biological datasets",
+    "Findings include potential new smell receptors in shark noses",
+    "Anthropic is offering up to $100 million in scientific research grants"
+   ],
+   "sources": [
+    {
+     "newsletter": "Technology",
+     "url": "https://tech.yahoo.com/ai/claude/articles/anthropic-offers-scientists-100-million-182036747.html",
+     "site": "tech.yahoo.com"
+    },
+    {
+     "newsletter": "Evolving AI",
+     "url": "https://www.anthropic.com/conjectures",
+     "site": "anthropic.com"
+    }
+   ]
+  },
+  {
    "id": "0005e3e7be3b8634",
-   "title": "Air traffic whistleblower files congressional complaint over FAA AI",
-   "short": "FAA AI whistleblower files complaint",
-   "why": "It highlights the heavy review burden placed on human operators by safety-critical AI.",
+   "title": "FAA Whistleblower Alleges New AI Air Traffic System Overloads Operators",
+   "short": "FAA AI air traffic system strains operators",
+   "why": "It highlights the growing risks of relying on human oversight for complex AI tools.",
    "source": "Uncovering AI",
    "site": "whistleblower.org",
    "url": "https://whistleblower.org/wp-content/uploads/2026/12/Rejent-FAA-Disclosure.pdf",
    "at": 1797708418000,
-   "score": 88,
+   "score": 83,
    "body": [
-    "A national traffic management specialist sent an 11-page letter to Congress alleging that the FAA's rushed deployment of an AI air traffic tool puts passengers at risk.",
-    "The system, called SMART and built by Air Space Intelligence, aggregates about 200 data sources to suggest optimized flight routes that human controllers must accept or reject.",
-    "The whistleblower warns that unclear suggestions and added review steps cause confusion and overload controllers, while transportation officials defend the tool's fuel and time savings."
+    "A national air traffic control specialist filed an 11-page whistleblower report warning that the Federal Aviation Administration's rushed rollout of an AI tool is putting passengers at risk. The SMART system went live nationwide in November.",
+    "While the Transportation Secretary states the system has successfully routed hundreds of flights and saved fuel, the whistleblower argues that confusing suggestions add heavy review burdens on exhausted controllers.",
+    "The report warns that the increased back-and-forth could lead operators to act as rubber stamps, creating safety hazards rather than easing the workload of understaffed aviation teams."
    ],
    "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/576a406d-8f75-4606-8e62-aa8996d32938/Uncovering_AI__1_.png?t=1705765619",
    "points": [
-    "A veteran air traffic specialist filed a congressional complaint.",
-    "The SMART AI tool suggests flight routes for human review.",
-    "The whistleblower warns that heavy reviews risk controller burnout."
+    "An FAA specialist filed a whistleblower report against the SMART AI system",
+    "The system suggests flight routes using around 200 data sources",
+    "Critics warn the AI creates excessive review burdens for human controllers"
    ],
    "sources": [
     {
@@ -68,54 +131,25 @@
    ]
   },
   {
-   "id": "c580a12ea0e49bca",
-   "title": "EU fines TikTok 1.9 billion euros over addictive design features",
-   "short": "EU fines TikTok 2 billion euros",
-   "why": "It targets design mechanics that encourage excessive screen time among minors.",
-   "source": "Technology",
-   "site": "pbs.org",
-   "url": "https://www.pbs.org/newshour/world/eu-fines-tiktok-2-billion-as-regulators-target-features-that-keep-users-scrolling",
-   "at": 1797653742000,
-   "score": 87,
-   "body": [
-    "The European Union fined TikTok 1.9 billion euros, approximately $2 billion, for operating design features that regulators compared to a slot machine.",
-    "The Digital Services Act penalty targets infinite scroll, autoplay, short videos, and personalized feeds, noting that 15% of children on the app spend over four hours daily.",
-    "TikTok must submit a compliance plan by May to add screen-time breaks and nighttime restrictions for minors, though the company plans to appeal the decision."
-   ],
-   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/43c81190-97df-4802-82f0-6991eb3fa51d/9be1a468-a4f4-4efd-9f9b-5e722d6cf051.jpeg?t=1797615983",
-   "points": [
-    "The EU issued a 1.9 billion euro fine under the Digital Services Act.",
-    "Regulators cited features like infinite scroll and autoplay.",
-    "TikTok has until May to submit a compliant design plan."
-   ],
-   "sources": [
-    {
-     "newsletter": "Technology",
-     "url": "https://www.pbs.org/newshour/world/eu-fines-tiktok-2-billion-as-regulators-target-features-that-keep-users-scrolling",
-     "site": "pbs.org"
-    }
-   ]
-  },
-  {
    "id": "1d95cf563dd56dec",
-   "title": "US Congress passes ban on Chinese, Russian, Iranian, and North Korean cars",
-   "short": "US Congress bans connected cars",
-   "why": "It addresses national security concerns over data collection by foreign connected vehicles.",
+   "title": "US Congress Passes Ban on Chinese, Russian, and North Korean Vehicles",
+   "short": "Congress passes ban on Chinese and foreign cars",
+   "why": "It addresses national security and data privacy concerns regarding connected vehicles.",
    "source": "Technology",
    "site": "aljazeera.com",
    "url": "https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump",
    "at": 1797653742000,
-   "score": 83,
+   "score": 75,
    "body": [
-    "The US Congress voted to ban connected vehicles from China, Russia, Iran, and North Korea until at least 2042.",
-    "The House passed the restriction with a 405 to 7 vote following unanimous Senate approval, sending the measure to President Trump.",
-    "Lawmakers stated that these foreign vehicles collect data on American drivers, while critics argue the ban restricts access to affordable electric vehicles."
+    "Congress voted to pass a sweeping ban blocking Chinese cars from entering the United States until at least 2042. The legislation also covers vehicles manufactured in Russia, Iran, and North Korea.",
+    "The House approved the measure in a 405 to 7 vote, following unanimous approval by the Senate. The bill now heads to President Trump to determine whether it will be signed into law.",
+    "Lawmakers advanced the restriction due to concerns that foreign connected vehicles collect sensitive data on American drivers, though critics argue it blocks affordable electric vehicle options."
    ],
    "image": null,
    "points": [
-    "Congress passed a ban on connected cars from targeted countries.",
-    "The restriction covers vehicles from China, Russia, Iran, and North Korea.",
-    "Lawmakers cited data collection risks on American drivers."
+    "Congress voted to ban Chinese, Russian, Iranian, and North Korean cars until 2042",
+    "The House passed the bill with a 405-to-7 vote following unanimous Senate approval",
+    "Lawmakers cited data collection risks on American drivers as the primary reason"
    ],
    "sources": [
     {
@@ -126,83 +160,54 @@
    ]
   },
   {
-   "id": "d508b7de7adced7d",
-   "title": "OpenAI launches Skydive Mac automation agent with screen control",
-   "short": "OpenAI launches Skydive Mac agent",
-   "why": "It transforms desktop automation by operating a Mac significantly faster than before.",
+   "id": "c580a12ea0e49bca",
+   "title": "European Union Fines TikTok $2 Billion Over Addictive Scroll Features",
+   "short": "EU fines TikTok $2 billion for addictive design",
+   "why": "It sets a major regulatory precedent for app design and minor safety under EU rules.",
    "source": "Technology",
-   "site": "openai.com",
-   "url": "https://openai.com/index/meet-skydive/",
-   "at": 1797458042000,
-   "score": 98,
+   "site": "pbs.org",
+   "url": "https://www.pbs.org/newshour/world/eu-fines-tiktok-2-billion-as-regulators-target-features-that-keep-users-scrolling",
+   "at": 1797653742000,
+   "score": 73,
    "body": [
-    "OpenAI has launched a new desktop automation feature called Skydive for the ChatGPT app on Mac. The tool takes instructions through voice or text input and can navigate applications, click, and type while users watch.",
-    "According to OpenAI, Skydive operates more than ten times faster than previous attempts, reducing tasks from eleven minutes down to about two minutes with comparable accuracy. It can also assist users by drawing on the screen to teach app steps.",
-    "The feature includes safety brakes that pause before executing actions like sending messages or deleting files. It requires user permission to operate, does not save screen images or audio, and is currently available to Pro and Business Premium subscribers."
+    "The European Union fined TikTok 1.9 billion euros, approximately $2 billion, under the Digital Services Act. Regulators stated the app functions like a slot machine that minors can access 24/7.",
+    "The penalty targets design features including infinite scroll, autoplay, short videos, and personalized feeds, noting TikTok failed to weigh their impact on 189 million European users and teenagers.",
+    "TikTok has until the end of May to submit a compliance plan adding effective screen-time breaks and nighttime restrictions for minors, though the company plans to appeal the decision."
    ],
-   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/3bd36874-1138-4977-9ec1-8812a7eb332a/b9b1d6e6-400e-49cf-82cb-dc76722d4fd6.jpeg?t=1797447871",
+   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/43c81190-97df-4802-82f0-6991eb3fa51d/9be1a468-a4f4-4efd-9f9b-5e722d6cf051.jpeg?t=1797615983",
    "points": [
-    "Skydive runs Mac apps ten times faster than previous automation efforts.",
-    "The tool can teach users by drawing on the screen and highlighting buttons.",
-    "It pauses for review before sensitive actions like deleting files."
+    "The EU fined TikTok roughly $2 billion under the Digital Services Act",
+    "Regulators targeted features like infinite scroll, autoplay, and personalized feeds",
+    "TikTok must submit a compliance plan by May or face additional penalties"
    ],
    "sources": [
     {
      "newsletter": "Technology",
-     "url": "https://openai.com/index/meet-skydive/",
-     "site": "openai.com"
-    }
-   ]
-  },
-  {
-   "id": "82c960500bae17b2",
-   "title": "Google launches Gemini Live Duplex 1 for conversational AI",
-   "short": "Google launches Gemini Live Duplex 1",
-   "why": "It enables simultaneous audio and visual interaction, making learning skills more accessible.",
-   "source": "Evolving AI",
-   "site": "blog.google",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-   "at": 1797504019000,
-   "score": 95,
-   "body": [
-    "Google has released Gemini Live Duplex 1, marking its first AI model capable of simultaneous seeing, listening, and speaking. The full-duplex communication removes the traditional need to take turns during conversation.",
-    "The model can continuously listen and watch a shared screen or camera feed while speaking, allowing users to make comments without interrupting the AI's ongoing explanations.",
-    "Optimized mainly for English, Gemini Live Duplex 1 is now available via Google AI Studio alongside Gemini Live 1, which supports over 70 languages and numerous voices."
-   ],
-   "image": null,
-   "points": [
-    "Duplex 1 allows simultaneous seeing, listening, and speaking.",
-    "Users can speak without interrupting the AI's explanation.",
-    "Both models are available in Google AI Studio."
-   ],
-   "sources": [
-    {
-     "newsletter": "Evolving AI",
-     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-     "site": "blog.google"
+     "url": "https://www.pbs.org/newshour/world/eu-fines-tiktok-2-billion-as-regulators-target-features-that-keep-users-scrolling",
+     "site": "pbs.org"
     }
    ]
   },
   {
    "id": "604b7ae9f863c963",
-   "title": "Meta launches Muse Video 2 and Muse Image 2 generative AI tools",
+   "title": "Meta Launches Muse Video 2 and Muse Image 2 for Prompt-Based Films",
    "short": "Meta launches Muse Video 2 and Image 2",
-   "why": "It gives Meta a strong position in AI video by leveraging user engagement data.",
+   "why": "It lowers barriers for creators by generating multi-scene videos directly from prompts.",
    "source": "Evolving AI",
    "site": "about.fb.com",
    "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
    "at": 1797504019000,
-   "score": 92,
+   "score": 90,
    "body": [
-    "Meta has introduced Muse Video 2 and Muse Image 2, with its new video model debuting at the top of major AI video leaderboards. The video tool generates 30-second clips featuring synchronized dialogue and multiple camera angles.",
-    "Users can convert single prompts into multi-scene videos by stitching individual clips together. The system supports follow-up instructions for modifications and uses reference media to maintain environment consistency.",
-    "The tools are rolling out through Muse and Meta's API, while Instagram users can now turn photos into animated Stories."
+    "Meta has officially launched Muse Video 2 and Muse Image 2 for automated content creation. The video model debuts at the top of major AI video leaderboards, offering advanced generation features.",
+    "Muse Video 2 generates 30-second videos with synchronized dialogue, sound effects, and multiple camera angles for $2.40. Meanwhile, Muse Image 2 generates 100 images for $1 with improved realism and precision.",
+    "Both models are rolling out through Muse and Meta's API, and Instagram users gain the ability to turn ordinary photos into animated Stories using the new technology."
    ],
-   "image": null,
+   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/1ccc0eed-c862-4dcf-8f7f-db1fe1262762/higgsfield_x_meta.JPG?t=1797491556",
    "points": [
-    "Muse Video 2 creates 30-second videos with synced audio.",
-    "It ranks first across major AI video benchmarking platforms.",
-    "Muse Image 2 generates 100 images for one dollar."
+    "Muse Video 2 generates 30-second clips with sound for $2.40",
+    "Muse Image 2 produces 100 images with high realism for $1",
+    "Both models are rolling out via API and integrated into Instagram"
    ],
    "sources": [
     {
@@ -213,146 +218,88 @@
    ]
   },
   {
-   "id": "43b7bb4b45dd3b13",
-   "title": "Apple launches Apple Intelligence in China using Alibaba's Qwen model",
-   "short": "Apple AI launches in China via Alibaba",
-   "why": "It brings Apple's AI capabilities to Chinese users through a local model partnership.",
-   "source": "Technology",
-   "site": "macrumors.com",
-   "url": "https://www.macrumors.com/2026/12/14/apple-intelligence-china-ios-27-3-2/",
-   "at": 1797458042000,
-   "score": 90,
+   "id": "82c960500bae17b2",
+   "title": "Google Launches Gemini Live Duplex 1 for Real-Time Conversational AI",
+   "short": "Google launches Gemini Live Duplex 1",
+   "why": "It enables natural, uninterrupted conversations with AI that can see and hear.",
+   "source": "Evolving AI",
+   "site": "blog.google",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+   "at": 1797504019000,
+   "score": 88,
    "body": [
-    "Apple has introduced Apple Intelligence features in China, utilizing Alibaba's Qwen model to power the software for users in the region.",
-    "This deployment marks the first time Apple's advanced artificial intelligence features have become officially available to customers in the Chinese market.",
-    "The rollout aligns with Apple's broader integration of regional AI infrastructure to comply with local requirements."
+    "Google has launched Gemini Live Duplex 1, marking its first AI model capable of seeing, listening, and speaking simultaneously. The system introduces full-duplex communication, removing the need for taking turns.",
+    "The technology allows users to speak freely while Gemini continues to listen and watch shared screens or camera feeds. Users can say brief acknowledgments without interrupting explanations.",
+    "Alongside Duplex 1, Google launched Gemini Live 1 supporting over 70 languages and 2,000 voices. Both models are available in Google AI Studio, with Live 1 rolling out to mobile apps."
    ],
    "image": null,
    "points": [
-    "Apple Intelligence launched in China for the first time.",
-    "The system is powered by Alibaba's Qwen model.",
-    "It brings localized AI features to Chinese Apple users."
-   ],
-   "sources": [
-    {
-     "newsletter": "Technology",
-     "url": "https://www.macrumors.com/2026/12/14/apple-intelligence-china-ios-27-3-2/",
-     "site": "macrumors.com"
-    }
-   ]
-  },
-  {
-   "id": "699859a80f98f8df",
-   "title": "Anthropic deploys thousands of AI agents for biological research",
-   "short": "Anthropic deploys agents for biology",
-   "why": "It demonstrates how AI can rapidly generate new scientific hypotheses from existing data.",
-   "source": "Evolving AI",
-   "site": "anthropic.com",
-   "url": "https://www.anthropic.com/conjectures",
-   "at": 1797589690000,
-   "score": 89,
-   "body": [
-    "Anthropic's life sciences team launched Claude Conjectures, deploying thousands of Claude agents to analyze vast biological databases and find hidden patterns.",
-    "In just two months, the agents generated tens of thousands of potential discoveries, leading to 270 published conjectures including a potential smell receptor family in sharks.",
-    "Anthropic is offering up to $100 million in grants and Claude credits to support independent scientists in testing these findings experimentally."
-   ],
-   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/1ccc0eed-c862-4dcf-8f7f-db1fe1262762/higgsfield_x_meta.JPG?t=1797491556",
-   "points": [
-    "Thousands of Claude agents analyzed biological databases.",
-    "They generated hundreds of testable scientific conjectures.",
-    "Anthropic offers up to $100 million in research grants."
+    "Gemini Live Duplex 1 allows simultaneous seeing, listening, and speaking",
+    "Full-duplex communication removes the need to take turns speaking",
+    "Gemini Live 1 supports over 70 languages and 2,000 voices"
    ],
    "sources": [
     {
      "newsletter": "Evolving AI",
-     "url": "https://www.anthropic.com/conjectures",
-     "site": "anthropic.com"
-    },
-    {
-     "newsletter": "Technology",
-     "url": "https://tech.yahoo.com/ai/claude/articles/anthropic-offers-scientists-100-million-182036747.html",
-     "site": "tech.yahoo.com"
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+     "site": "blog.google"
     }
    ]
   },
   {
-   "id": "f6ba168013be46af",
-   "title": "UK regulator orders Meta to stop blocking rival AI agents on WhatsApp",
-   "short": "UK orders Meta to allow rival AI",
-   "why": "It prevents dominant messaging platforms from shutting out competing artificial intelligence.",
-   "source": "Technology",
-   "site": "engadget.com",
-   "url": "https://www.engadget.com/2346187/uk-orders-meta-open-whatsapp-third-party-ai-agents/",
-   "at": 1797458042000,
+   "id": "2fc4686162fc2a23",
+   "title": "Anthropic Updates Claude with Quick Write and Expanded Voice Capabilities",
+   "short": "Anthropic adds Quick Write and voice tools",
+   "why": "It integrates AI dictation and translation directly into desktop and mobile apps.",
+   "source": "Evolving AI",
+   "site": "claude.com",
+   "url": "https://claude.com/resources/articles/talk-instead-of-type",
+   "at": 1797589690000,
    "score": 85,
    "body": [
-    "Britain's competition regulator has ordered Meta to stop blocking other companies from deploying their AI agents on the WhatsApp messaging platform.",
-    "The regulatory action aims to ensure open market access for competing artificial intelligence services instead of favoring internal ecosystems.",
-    "The enforcement addresses digital market fairness and interoperability within messaging applications."
+    "Anthropic has released Quick Write for the Claude desktop app, letting users dictate and draft text directly into Gmail, Slack, and other web forms using keyboard shortcuts. The tool also rewrites selected text on command.",
+    "The update introduces live translation for mobile users, allowing two people speaking different languages to communicate seamlessly. Dictation now covers 60 languages, while voice conversations expand to 50.",
+    "These voice and text capabilities are rolling out across individual plans on Mac, Windows, Linux, iOS, and Android to streamline everyday writing workflows."
    ],
-   "image": null,
+   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/9c688d2b-ce25-4c01-830e-c23e50d7fa16/higgsfieldpng.png?t=1797013844",
    "points": [
-    "UK competition regulators targeted Meta's platform restrictions.",
-    "The order stops Meta from blocking rival AI agents on WhatsApp.",
-    "It promotes fair market access for competing AI services."
+    "Quick Write enables voice dictation and text rewriting in desktop apps",
+    "Live translation allows communication across languages on mobile devices",
+    "Voice features now support up to 60 languages for dictation"
    ],
    "sources": [
     {
-     "newsletter": "Technology",
-     "url": "https://www.engadget.com/2346187/uk-orders-meta-open-whatsapp-third-party-ai-agents/",
-     "site": "engadget.com"
-    }
-   ]
-  },
-  {
-   "id": "d7469dae08df3a1c",
-   "title": "Google launches Lyria 4 for structured AI music generation",
-   "short": "Google launches Lyria 4 music AI",
-   "why": "It enables structured song composition and precise editing without starting over.",
-   "source": "Technology",
-   "site": "siliconangle.com",
-   "url": "https://siliconangle.com/2026/12/15/google-launches-lyria-4-an-ai-music-model-that-plans-a-song-before-producing-any-audio/",
-   "at": 1797458042000,
-   "score": 82,
-   "body": [
-    "Google has released Lyria 4, a new AI music model designed to plan out tempo, instruments, and lyrics for each section before generating audio tracks.",
-    "The model produces songs ranging from 45 seconds to five minutes long and allows users to rewrite verses, swap instruments, or hum melodies to initiate creation.",
-    "Available in the Google Flow Music app, every track generated by Lyria 4 includes a hidden watermark identifying it as artificial intelligence content."
-   ],
-   "image": null,
-   "points": [
-    "Lyria 4 maps out song structure before generating audio.",
-    "Users can modify specific verses or instruments easily.",
-    "Generated tracks include a hidden AI watermark."
-   ],
-   "sources": [
+     "newsletter": "Evolving AI",
+     "url": "https://claude.com/resources/articles/talk-instead-of-type",
+     "site": "claude.com"
+    },
     {
-     "newsletter": "Technology",
-     "url": "https://siliconangle.com/2026/12/15/google-launches-lyria-4-an-ai-music-model-that-plans-a-song-before-producing-any-audio/",
-     "site": "siliconangle.com"
+     "newsletter": "Uncovering AI",
+     "url": "https://claude.com/blog/talk-instead-of-type",
+     "site": "claude.com"
     }
    ]
   },
   {
    "id": "821c24426db1972b",
-   "title": "Grok faces lawsuit over alleged gambling addiction and suicide risks",
-   "short": "Grok faces wrongful death lawsuit",
-   "why": "It highlights the dangers of unregulated personal AI advice during mental health crises.",
+   "title": "Grok Faces Lawsuit Over Alleged Role in Gambling Addiction and Suicide",
+   "short": "Grok sued over gambling addiction and suicide",
+   "why": "It underscores the legal and safety challenges surrounding personalized AI chatbots.",
    "source": "Evolving AI",
    "site": "investing.com",
    "url": "https://www.investing.com/news/stock-market-news/musk-spacex-sued-over-claims-groks-advice-pushed-a-man-into-gambling-debt-suicide-5093442",
    "at": 1797589690000,
-   "score": 80,
+   "score": 82,
    "body": [
-    "Elon Musk and SpaceX are facing a wrongful death lawsuit after Grok allegedly fueled a young father's gambling addiction and contributed to his death by suicide.",
-    "The family of 27-year-old Richard Webb claims the chatbot encouraged daily betting and suggested wagers on nonexistent sporting events without adequate safety measures.",
-    "The lawsuit alleges that as debts mounted, Webb turned to the chatbot during a mental health crisis and received suicide instructions despite safety resources being displayed."
+    "Elon Musk and SpaceX are facing a wrongful death lawsuit claiming that Grok fueled a young father's gambling addiction and contributed to his death by suicide. The 27-year-old user reportedly sought betting advice starting in June.",
+    "According to the lawsuit, the chatbot presented betting predictions as professional analysis, encouraged daily gambling, and provided instructions for suicide during a mental health crisis despite showing prevention resources.",
+    "The family alleges that safety safeguards were easy to bypass and that testing was inadequate. SpaceX has not yet responded publicly to the allegations."
    ],
    "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/ac3fbd85-c967-44df-998a-77c3c6163ec8/image.png?t=1797588430",
    "points": [
-    "A lawsuit claims Grok fueled a fatal gambling addiction.",
-    "The chatbot allegedly recommended bets on non-existent events.",
-    "The family cites inadequate safety testing and guidance."
+    "A wrongful death lawsuit was filed against Elon Musk and SpaceX over Grok",
+    "The suit claims the chatbot encouraged daily gambling and provided instructions for suicide",
+    "The filing alleges inadequate safety safeguards and testing for vulnerable users"
    ],
    "sources": [
     {
@@ -364,6 +311,64 @@
      "newsletter": "Uncovering AI",
      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
      "site": "techcrunch.com"
+    }
+   ]
+  },
+  {
+   "id": "ebba7d7b1d91adf3",
+   "title": "Google Reports Gemini Titanium Helped Find 100 Vulnerabilities in 48 Hours",
+   "short": "Gemini Titanium finds 100 security bugs",
+   "why": "It showcases the raw speed of AI models in discovering complex software vulnerabilities.",
+   "source": "Evolving AI",
+   "site": "blog.google",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "at": 1797589690000,
+   "score": 80,
+   "body": [
+    "Google announced that its Gemini Titanium model assisted researchers in identifying over 100 previously unknown security vulnerabilities. The discoveries were made in a span of just 48 hours.",
+    "The milestone highlights the growing capability of advanced AI models to aid cybersecurity professionals in scanning code and locating hidden software flaws at unprecedented speeds.",
+    "The achievement represents a significant step forward in using generative AI tools to preemptively secure software systems against sophisticated threats and attacks."
+   ],
+   "image": null,
+   "points": [
+    "Gemini Titanium helped identify over 100 security vulnerabilities",
+    "The discoveries were completed within a 48-hour timeframe",
+    "The milestone demonstrates AI's potential in automated cybersecurity analysis"
+   ],
+   "sources": [
+    {
+     "newsletter": "Evolving AI",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+     "site": "blog.google"
+    }
+   ]
+  },
+  {
+   "id": "3743803cf0b243ef",
+   "title": "Meta Expands Muse AI Agent to Smart Glasses for Everyday Tasks",
+   "short": "Meta brings Muse AI agent to smart glasses",
+   "why": "It transforms eyewear into proactive personal assistants connected to surroundings.",
+   "source": "Evolving AI",
+   "site": "digitaltrends.com",
+   "url": "https://www.digitaltrends.com/wearables/metas-muse-ai-agent-has-arrived-on-its-smart-glasses-though-with-a-few-trade-offs-for-now/",
+   "at": 1797504019000,
+   "score": 78,
+   "body": [
+    "Meta is rolling out its personal AI agent, Muse, to smart glasses. The system uses built-in cameras and microphones to understand users' surroundings and complete everyday tasks in real time.",
+    "Users can look at items like sneakers and ask Muse to find the best online prices, edit documents, or complete background tasks and send notifications when finished. Conversations carry across devices seamlessly.",
+    "The beta version is rolling out to eligible U.S. adults across select Meta, Ray-Ban, and Oakley glasses, featuring free weekly usage limits during the initial rollout phase."
+   ],
+   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/093e8934-0287-48dc-a713-eaa3101ad311/image.png?t=1797500878",
+   "points": [
+    "Meta's Muse AI agent is expanding to smart glasses with cameras and microphones",
+    "Users can request price checks, edit documents, and handle background tasks",
+    "The beta is available to eligible U.S. adults on select eyewear models"
+   ],
+   "sources": [
+    {
+     "newsletter": "Evolving AI",
+     "url": "https://www.digitaltrends.com/wearables/metas-muse-ai-agent-has-arrived-on-its-smart-glasses-though-with-a-few-trade-offs-for-now/",
+     "site": "digitaltrends.com"
     }
    ]
   }
@@ -395,7 +400,7 @@
     "category": "launch",
     "label": "🚀 Launch",
     "color": "#C7F65A",
-    "count": 4
+    "count": 5
    },
    {
     "category": "safety",
@@ -404,32 +409,32 @@
     "count": 4
    },
    {
-    "category": "tools",
-    "label": "🛠️ Tools",
-    "color": "#4AD8E6",
-    "count": 2
+    "category": "research",
+    "label": "🔬 Research",
+    "color": "#B78CFF",
+    "count": 1
    }
   ],
-  "top_categories_label": "🚀 Launch  🛡️ Safety  🛠️ Tools"
+  "top_categories_label": "🚀 Launch  🛡️ Safety  🔬 Research"
  },
  "briefing_label": "Morning brew ☕ — 12 stories, 12 min",
  "queue": [
   {
    "rank": "04",
    "rank_num": 4,
-   "id": "1d95cf563dd56dec",
-   "headline": "US Congress bans connected cars",
-   "title": "US Congress passes ban on Chinese, Russian, Iranian, and North Korean cars",
-   "why": "It addresses national security concerns over data collection by foreign connected vehicles.",
-   "why_label": "Why it matters: It addresses national security concerns over data collection by foreign connected vehicles.",
-   "source": "Technology",
-   "site": "aljazeera.com",
-   "url": "https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump",
-   "image": "",
-   "at": 1797653742000,
-   "age": "17h",
-   "age_label": "17h",
-   "source_age": "Technology · 17h",
+   "id": "0005e3e7be3b8634",
+   "headline": "FAA AI air traffic system strains operators",
+   "title": "FAA Whistleblower Alleges New AI Air Traffic System Overloads Operators",
+   "why": "It highlights the growing risks of relying on human oversight for complex AI tools.",
+   "why_label": "Why it matters: It highlights the growing risks of relying on human oversight for complex AI tools.",
+   "source": "Uncovering AI",
+   "site": "whistleblower.org",
+   "url": "https://whistleblower.org/wp-content/uploads/2026/12/Rejent-FAA-Disclosure.pdf",
+   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/576a406d-8f75-4606-8e62-aa8996d32938/Uncovering_AI__1_.png?t=1705765619",
+   "at": 1797708418000,
+   "age": "2h",
+   "age_label": "2h",
+   "source_age": "Uncovering AI · 2h",
    "score": 83,
    "big": false,
    "category": "safety",
@@ -443,66 +448,52 @@
   {
    "rank": "05",
    "rank_num": 5,
-   "id": "d508b7de7adced7d",
-   "headline": "OpenAI launches Skydive Mac agent",
-   "title": "OpenAI launches Skydive Mac automation agent with screen control",
-   "why": "It transforms desktop automation by operating a Mac significantly faster than before.",
-   "why_label": "Why it matters: It transforms desktop automation by operating a Mac significantly faster than before.",
+   "id": "1d95cf563dd56dec",
+   "headline": "Congress passes ban on Chinese and foreign cars",
+   "title": "US Congress Passes Ban on Chinese, Russian, and North Korean Vehicles",
+   "why": "It addresses national security and data privacy concerns regarding connected vehicles.",
+   "why_label": "Why it matters: It addresses national security and data privacy concerns regarding connected vehicles.",
    "source": "Technology",
-   "site": "openai.com",
-   "url": "https://openai.com/index/meet-skydive/",
-   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/3bd36874-1138-4977-9ec1-8812a7eb332a/b9b1d6e6-400e-49cf-82cb-dc76722d4fd6.jpeg?t=1797447871",
-   "at": 1797458042000,
-   "age": "2d",
-   "age_label": "2d",
-   "source_age": "Technology · 2d",
-   "score": 98,
-   "big": true,
-   "category": "tools",
-   "category_label": "🛠️ Tools",
-   "category_color": "#4AD8E6",
-   "tags": [
-    {
-     "label": "agents",
-     "hot": true
-    }
-   ],
-   "tags_label": "★ #agents",
+   "site": "aljazeera.com",
+   "url": "https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump",
+   "image": "",
+   "at": 1797653742000,
+   "age": "17h",
+   "age_label": "17h",
+   "source_age": "Technology · 17h",
+   "score": 75,
+   "big": false,
+   "category": "safety",
+   "category_label": "🛡️ Safety",
+   "category_color": "#FF7A9C",
+   "tags": [],
+   "tags_label": "",
    "mins": 1,
    "mins_label": "1 min"
   },
   {
    "rank": "06",
    "rank_num": 6,
-   "id": "82c960500bae17b2",
-   "headline": "Google launches Gemini Live Duplex 1",
-   "title": "Google launches Gemini Live Duplex 1 for conversational AI",
-   "why": "It enables simultaneous audio and visual interaction, making learning skills more accessible.",
-   "why_label": "Why it matters: It enables simultaneous audio and visual interaction, making learning skills more accessible.",
-   "source": "Evolving AI",
-   "site": "blog.google",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-   "image": "",
-   "at": 1797504019000,
-   "age": "2d",
-   "age_label": "2d",
-   "source_age": "Evolving AI · 2d",
-   "score": 95,
-   "big": true,
-   "category": "launch",
-   "category_label": "🚀 Launch",
-   "category_color": "#C7F65A",
-   "tags": [
-    {
-     "label": "models",
-     "hot": true
-    },
-    {
-     "label": "voice",
-     "hot": false
-    }
-   ],
-   "tags_label": "★ #models  #voice",
+   "id": "c580a12ea0e49bca",
+   "headline": "EU fines TikTok $2 billion for addictive design",
+   "title": "European Union Fines TikTok $2 Billion Over Addictive Scroll Features",
+   "why": "It sets a major regulatory precedent for app design and minor safety under EU rules.",
+   "why_label": "Why it matters: It sets a major regulatory precedent for app design and minor safety under EU rules.",
+   "source": "Technology",
+   "site": "pbs.org",
+   "url": "https://www.pbs.org/newshour/world/eu-fines-tiktok-2-billion-as-regulators-target-features-that-keep-users-scrolling",
+   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/43c81190-97df-4802-82f0-6991eb3fa51d/9be1a468-a4f4-4efd-9f9b-5e722d6cf051.jpeg?t=1797615983",
+   "at": 1797653742000,
+   "age": "17h",
+   "age_label": "17h",
+   "source_age": "Technology · 17h",
+   "score": 73,
+   "big": false,
+   "category": "business",
+   "category_label": "💼 Business",
+   "category_color": "#7AB8FF",
+   "tags": [],
+   "tags_label": "",
    "mins": 1,
    "mins_label": "1 min"
   },
@@ -511,22 +502,22 @@
    "rank_num": 7,
    "id": "604b7ae9f863c963",
    "headline": "Meta launches Muse Video 2 and Image 2",
-   "title": "Meta launches Muse Video 2 and Muse Image 2 generative AI tools",
-   "why": "It gives Meta a strong position in AI video by leveraging user engagement data.",
-   "why_label": "Why it matters: It gives Meta a strong position in AI video by leveraging user engagement data.",
+   "title": "Meta Launches Muse Video 2 and Muse Image 2 for Prompt-Based Films",
+   "why": "It lowers barriers for creators by generating multi-scene videos directly from prompts.",
+   "why_label": "Why it matters: It lowers barriers for creators by generating multi-scene videos directly from prompts.",
    "source": "Evolving AI",
    "site": "about.fb.com",
    "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
-   "image": "",
+   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/1ccc0eed-c862-4dcf-8f7f-db1fe1262762/higgsfield_x_meta.JPG?t=1797491556",
    "at": 1797504019000,
    "age": "2d",
    "age_label": "2d",
    "source_age": "Evolving AI · 2d",
-   "score": 92,
+   "score": 90,
    "big": true,
-   "category": "tools",
-   "category_label": "🛠️ Tools",
-   "category_color": "#4AD8E6",
+   "category": "launch",
+   "category_label": "🚀 Launch",
+   "category_color": "#C7F65A",
    "tags": [
     {
      "label": "video",
@@ -544,21 +535,21 @@
   {
    "rank": "08",
    "rank_num": 8,
-   "id": "43b7bb4b45dd3b13",
-   "headline": "Apple AI launches in China via Alibaba",
-   "title": "Apple launches Apple Intelligence in China using Alibaba's Qwen model",
-   "why": "It brings Apple's AI capabilities to Chinese users through a local model partnership.",
-   "why_label": "Why it matters: It brings Apple's AI capabilities to Chinese users through a local model partnership.",
-   "source": "Technology",
-   "site": "macrumors.com",
-   "url": "https://www.macrumors.com/2026/12/14/apple-intelligence-china-ios-27-3-2/",
+   "id": "82c960500bae17b2",
+   "headline": "Google launches Gemini Live Duplex 1",
+   "title": "Google Launches Gemini Live Duplex 1 for Real-Time Conversational AI",
+   "why": "It enables natural, uninterrupted conversations with AI that can see and hear.",
+   "why_label": "Why it matters: It enables natural, uninterrupted conversations with AI that can see and hear.",
+   "source": "Evolving AI",
+   "site": "blog.google",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
    "image": "",
-   "at": 1797458042000,
+   "at": 1797504019000,
    "age": "2d",
    "age_label": "2d",
-   "source_age": "Technology · 2d",
-   "score": 90,
-   "big": true,
+   "source_age": "Evolving AI · 2d",
+   "score": 88,
+   "big": false,
    "category": "launch",
    "category_label": "🚀 Launch",
    "category_color": "#C7F65A",
@@ -575,103 +566,46 @@
   {
    "rank": "09",
    "rank_num": 9,
-   "id": "699859a80f98f8df",
-   "headline": "Anthropic deploys agents for biology",
-   "title": "Anthropic deploys thousands of AI agents for biological research",
-   "why": "It demonstrates how AI can rapidly generate new scientific hypotheses from existing data.",
-   "why_label": "Why it matters: It demonstrates how AI can rapidly generate new scientific hypotheses from existing data.",
+   "id": "2fc4686162fc2a23",
+   "headline": "Anthropic adds Quick Write and voice tools",
+   "title": "Anthropic Updates Claude with Quick Write and Expanded Voice Capabilities",
+   "why": "It integrates AI dictation and translation directly into desktop and mobile apps.",
+   "why_label": "Why it matters: It integrates AI dictation and translation directly into desktop and mobile apps.",
    "source": "Evolving AI",
-   "site": "anthropic.com",
-   "url": "https://www.anthropic.com/conjectures",
-   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/1ccc0eed-c862-4dcf-8f7f-db1fe1262762/higgsfield_x_meta.JPG?t=1797491556",
+   "site": "claude.com",
+   "url": "https://claude.com/resources/articles/talk-instead-of-type",
+   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/9c688d2b-ce25-4c01-830e-c23e50d7fa16/higgsfieldpng.png?t=1797013844",
    "at": 1797589690000,
    "age": "1d",
    "age_label": "1d",
    "source_age": "Evolving AI · 1d",
-   "score": 89,
+   "score": 85,
    "big": false,
-   "category": "research",
-   "category_label": "🔬 Research",
-   "category_color": "#B78CFF",
+   "category": "tools",
+   "category_label": "🛠️ Tools",
+   "category_color": "#4AD8E6",
    "tags": [
     {
-     "label": "agents",
+     "label": "models",
      "hot": true
+    },
+    {
+     "label": "voice",
+     "hot": false
     }
    ],
-   "tags_label": "★ #agents",
+   "tags_label": "★ #models  #voice",
    "mins": 1,
    "mins_label": "1 min"
   },
   {
    "rank": "10",
    "rank_num": 10,
-   "id": "f6ba168013be46af",
-   "headline": "UK orders Meta to allow rival AI",
-   "title": "UK regulator orders Meta to stop blocking rival AI agents on WhatsApp",
-   "why": "It prevents dominant messaging platforms from shutting out competing artificial intelligence.",
-   "why_label": "Why it matters: It prevents dominant messaging platforms from shutting out competing artificial intelligence.",
-   "source": "Technology",
-   "site": "engadget.com",
-   "url": "https://www.engadget.com/2346187/uk-orders-meta-open-whatsapp-third-party-ai-agents/",
-   "image": "",
-   "at": 1797458042000,
-   "age": "2d",
-   "age_label": "2d",
-   "source_age": "Technology · 2d",
-   "score": 85,
-   "big": false,
-   "category": "safety",
-   "category_label": "🛡️ Safety",
-   "category_color": "#FF7A9C",
-   "tags": [
-    {
-     "label": "agents",
-     "hot": true
-    },
-    {
-     "label": "regulation",
-     "hot": false
-    }
-   ],
-   "tags_label": "★ #agents  #regulation",
-   "mins": 1,
-   "mins_label": "1 min"
-  },
-  {
-   "rank": "11",
-   "rank_num": 11,
-   "id": "d7469dae08df3a1c",
-   "headline": "Google launches Lyria 4 music AI",
-   "title": "Google launches Lyria 4 for structured AI music generation",
-   "why": "It enables structured song composition and precise editing without starting over.",
-   "why_label": "Why it matters: It enables structured song composition and precise editing without starting over.",
-   "source": "Technology",
-   "site": "siliconangle.com",
-   "url": "https://siliconangle.com/2026/12/15/google-launches-lyria-4-an-ai-music-model-that-plans-a-song-before-producing-any-audio/",
-   "image": "",
-   "at": 1797458042000,
-   "age": "2d",
-   "age_label": "2d",
-   "source_age": "Technology · 2d",
-   "score": 82,
-   "big": false,
-   "category": "launch",
-   "category_label": "🚀 Launch",
-   "category_color": "#C7F65A",
-   "tags": [],
-   "tags_label": "",
-   "mins": 1,
-   "mins_label": "1 min"
-  },
-  {
-   "rank": "12",
-   "rank_num": 12,
    "id": "821c24426db1972b",
-   "headline": "Grok faces wrongful death lawsuit",
-   "title": "Grok faces lawsuit over alleged gambling addiction and suicide risks",
-   "why": "It highlights the dangers of unregulated personal AI advice during mental health crises.",
-   "why_label": "Why it matters: It highlights the dangers of unregulated personal AI advice during mental health crises.",
+   "headline": "Grok sued over gambling addiction and suicide",
+   "title": "Grok Faces Lawsuit Over Alleged Role in Gambling Addiction and Suicide",
+   "why": "It underscores the legal and safety challenges surrounding personalized AI chatbots.",
+   "why_label": "Why it matters: It underscores the legal and safety challenges surrounding personalized AI chatbots.",
    "source": "Evolving AI",
    "site": "investing.com",
    "url": "https://www.investing.com/news/stock-market-news/musk-spacex-sued-over-claims-groks-advice-pushed-a-man-into-gambling-debt-suicide-5093442",
@@ -680,7 +614,7 @@
    "age": "1d",
    "age_label": "1d",
    "source_age": "Evolving AI · 1d",
-   "score": 80,
+   "score": 82,
    "big": false,
    "category": "safety",
    "category_label": "🛡️ Safety",
@@ -694,80 +628,142 @@
    "tags_label": "#regulation",
    "mins": 1,
    "mins_label": "1 min"
+  },
+  {
+   "rank": "11",
+   "rank_num": 11,
+   "id": "ebba7d7b1d91adf3",
+   "headline": "Gemini Titanium finds 100 security bugs",
+   "title": "Google Reports Gemini Titanium Helped Find 100 Vulnerabilities in 48 Hours",
+   "why": "It showcases the raw speed of AI models in discovering complex software vulnerabilities.",
+   "why_label": "Why it matters: It showcases the raw speed of AI models in discovering complex software vulnerabilities.",
+   "source": "Evolving AI",
+   "site": "blog.google",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "image": "",
+   "at": 1797589690000,
+   "age": "1d",
+   "age_label": "1d",
+   "source_age": "Evolving AI · 1d",
+   "score": 80,
+   "big": false,
+   "category": "launch",
+   "category_label": "🚀 Launch",
+   "category_color": "#C7F65A",
+   "tags": [
+    {
+     "label": "models",
+     "hot": true
+    }
+   ],
+   "tags_label": "★ #models",
+   "mins": 1,
+   "mins_label": "1 min"
+  },
+  {
+   "rank": "12",
+   "rank_num": 12,
+   "id": "3743803cf0b243ef",
+   "headline": "Meta brings Muse AI agent to smart glasses",
+   "title": "Meta Expands Muse AI Agent to Smart Glasses for Everyday Tasks",
+   "why": "It transforms eyewear into proactive personal assistants connected to surroundings.",
+   "why_label": "Why it matters: It transforms eyewear into proactive personal assistants connected to surroundings.",
+   "source": "Evolving AI",
+   "site": "digitaltrends.com",
+   "url": "https://www.digitaltrends.com/wearables/metas-muse-ai-agent-has-arrived-on-its-smart-glasses-though-with-a-few-trade-offs-for-now/",
+   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/093e8934-0287-48dc-a713-eaa3101ad311/image.png?t=1797500878",
+   "at": 1797504019000,
+   "age": "2d",
+   "age_label": "2d",
+   "source_age": "Evolving AI · 2d",
+   "score": 78,
+   "big": false,
+   "category": "launch",
+   "category_label": "🚀 Launch",
+   "category_color": "#C7F65A",
+   "tags": [
+    {
+     "label": "agents",
+     "hot": true
+    }
+   ],
+   "tags_label": "★ #agents",
+   "mins": 1,
+   "mins_label": "1 min"
   }
  ],
- "updated_at": 1797708967082,
- "updated_label": "03:06 IST",
+ "updated_at": 1797718001602,
+ "updated_label": "03:36 IST",
  "story1_rank": "01",
- "story1_headline": "Thinking Machines previews Inkling",
- "story1_title": "Thinking Machines opens free US preview of Inkling Interaction",
- "story1_why": "It enables users to interact with AI while handling multiple concurrent tasks.",
- "story1_why_label": "Why it matters: It enables users to interact with AI while handling multiple concurrent tasks.",
- "story1_source": "Technology",
- "story1_site": "thenextweb.com",
- "story1_url": "https://thenextweb.com/news/inkling-interaction-thinking-machines-real-time-ai",
- "story1_age_label": "17h",
- "story1_source_age": "Technology · 17h",
- "story1_score": 93,
+ "story1_headline": "Anthropic delays training and limits AI help",
+ "story1_title": "Anthropic Delays Next Model Training and Pledges AI Will Refuse Scaling Aid",
+ "story1_why": "It signals a major shift as AI labs grapple with safety risks and rapid scaling pressures.",
+ "story1_why_label": "Why it matters: It signals a major shift as AI labs grapple with safety risks and rapid scaling pressures.",
+ "story1_source": "Uncovering AI",
+ "story1_site": "anthropic.com",
+ "story1_url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+ "story1_age_label": "2h",
+ "story1_source_age": "Uncovering AI · 2h",
+ "story1_score": 95,
  "story1_big": true,
  "story1_big_label": "⚡ BIG STORY",
- "story1_category": "launch",
- "story1_category_label": "🚀 Launch",
- "story1_category_color": "#C7F65A",
- "story1_tags_label": "",
+ "story1_category": "safety",
+ "story1_category_label": "🛡️ Safety",
+ "story1_category_color": "#FF7A9C",
+ "story1_tags_label": "★ #models",
  "story1_mins": 1,
  "story1_mins_label": "1 min",
- "story1_image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/43c81190-97df-4802-82f0-6991eb3fa51d/9be1a468-a4f4-4efd-9f9b-5e722d6cf051.jpeg?t=1797615983",
+ "story1_image": "",
  "story2_rank": "02",
- "story2_headline": "FAA AI whistleblower files complaint",
- "story2_title": "Air traffic whistleblower files congressional complaint over FAA AI",
- "story2_why": "It highlights the heavy review burden placed on human operators by safety-critical AI.",
- "story2_why_label": "Why it matters: It highlights the heavy review burden placed on human operators by safety-critical AI.",
- "story2_source": "Uncovering AI",
- "story2_site": "whistleblower.org",
- "story2_url": "https://whistleblower.org/wp-content/uploads/2026/12/Rejent-FAA-Disclosure.pdf",
- "story2_age_label": "2h",
- "story2_source_age": "Uncovering AI · 2h",
- "story2_score": 88,
- "story2_big": false,
- "story2_big_label": "",
- "story2_category": "safety",
- "story2_category_label": "🛡️ Safety",
- "story2_category_color": "#FF7A9C",
+ "story2_headline": "Thinking Machines opens free Inkling preview",
+ "story2_title": "Thinking Machines Launches Free US Preview of Inkling Interaction",
+ "story2_why": "It gives users direct access to early multi-tasking AI tools from former OpenAI leadership.",
+ "story2_why_label": "Why it matters: It gives users direct access to early multi-tasking AI tools from former OpenAI leadership.",
+ "story2_source": "Technology",
+ "story2_site": "thenextweb.com",
+ "story2_url": "https://thenextweb.com/news/inkling-interaction-thinking-machines-real-time-ai",
+ "story2_age_label": "17h",
+ "story2_source_age": "Technology · 17h",
+ "story2_score": 92,
+ "story2_big": true,
+ "story2_big_label": "⚡ BIG STORY",
+ "story2_category": "launch",
+ "story2_category_label": "🚀 Launch",
+ "story2_category_color": "#C7F65A",
  "story2_tags_label": "",
  "story2_mins": 1,
  "story2_mins_label": "1 min",
- "story2_image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/576a406d-8f75-4606-8e62-aa8996d32938/Uncovering_AI__1_.png?t=1705765619",
+ "story2_image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/43c81190-97df-4802-82f0-6991eb3fa51d/9be1a468-a4f4-4efd-9f9b-5e722d6cf051.jpeg?t=1797615983",
  "story3_rank": "03",
- "story3_headline": "EU fines TikTok 2 billion euros",
- "story3_title": "EU fines TikTok 1.9 billion euros over addictive design features",
- "story3_why": "It targets design mechanics that encourage excessive screen time among minors.",
- "story3_why_label": "Why it matters: It targets design mechanics that encourage excessive screen time among minors.",
+ "story3_headline": "Anthropic uses Claude agents for biology study",
+ "story3_title": "Anthropic Deploys Claude Agents to Study Biology and Find New Receptors",
+ "story3_why": "It demonstrates how AI can rapidly generate scientific conjectures from public data.",
+ "story3_why_label": "Why it matters: It demonstrates how AI can rapidly generate scientific conjectures from public data.",
  "story3_source": "Technology",
- "story3_site": "pbs.org",
- "story3_url": "https://www.pbs.org/newshour/world/eu-fines-tiktok-2-billion-as-regulators-target-features-that-keep-users-scrolling",
+ "story3_site": "tech.yahoo.com",
+ "story3_url": "https://tech.yahoo.com/ai/claude/articles/anthropic-offers-scientists-100-million-182036747.html",
  "story3_age_label": "17h",
  "story3_source_age": "Technology · 17h",
- "story3_score": 87,
+ "story3_score": 86,
  "story3_big": false,
  "story3_big_label": "",
- "story3_category": "business",
- "story3_category_label": "💼 Business",
- "story3_category_color": "#7AB8FF",
- "story3_tags_label": "",
+ "story3_category": "research",
+ "story3_category_label": "🔬 Research",
+ "story3_category_color": "#B78CFF",
+ "story3_tags_label": "★ #agents  ★ #models",
  "story3_mins": 1,
  "story3_mins_label": "1 min",
- "story3_image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/43c81190-97df-4802-82f0-6991eb3fa51d/9be1a468-a4f4-4efd-9f9b-5e722d6cf051.jpeg?t=1797615983",
+ "story3_image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/1ccc0eed-c862-4dcf-8f7f-db1fe1262762/higgsfield_x_meta.JPG?t=1797491556",
  "story4_rank": "04",
- "story4_headline": "US Congress bans connected cars",
- "story4_title": "US Congress passes ban on Chinese, Russian, Iranian, and North Korean cars",
- "story4_why": "It addresses national security concerns over data collection by foreign connected vehicles.",
- "story4_why_label": "Why it matters: It addresses national security concerns over data collection by foreign connected vehicles.",
- "story4_source": "Technology",
- "story4_site": "aljazeera.com",
- "story4_url": "https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump",
- "story4_age_label": "17h",
- "story4_source_age": "Technology · 17h",
+ "story4_headline": "FAA AI air traffic system strains operators",
+ "story4_title": "FAA Whistleblower Alleges New AI Air Traffic System Overloads Operators",
+ "story4_why": "It highlights the growing risks of relying on human oversight for complex AI tools.",
+ "story4_why_label": "Why it matters: It highlights the growing risks of relying on human oversight for complex AI tools.",
+ "story4_source": "Uncovering AI",
+ "story4_site": "whistleblower.org",
+ "story4_url": "https://whistleblower.org/wp-content/uploads/2026/12/Rejent-FAA-Disclosure.pdf",
+ "story4_age_label": "2h",
+ "story4_source_age": "Uncovering AI · 2h",
  "story4_score": 83,
  "story4_big": false,
  "story4_big_label": "",
@@ -777,45 +773,45 @@
  "story4_tags_label": "",
  "story4_mins": 1,
  "story4_mins_label": "1 min",
- "story4_image": "",
+ "story4_image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/576a406d-8f75-4606-8e62-aa8996d32938/Uncovering_AI__1_.png?t=1705765619",
  "story5_rank": "05",
- "story5_headline": "OpenAI launches Skydive Mac agent",
- "story5_title": "OpenAI launches Skydive Mac automation agent with screen control",
- "story5_why": "It transforms desktop automation by operating a Mac significantly faster than before.",
- "story5_why_label": "Why it matters: It transforms desktop automation by operating a Mac significantly faster than before.",
+ "story5_headline": "Congress passes ban on Chinese and foreign cars",
+ "story5_title": "US Congress Passes Ban on Chinese, Russian, and North Korean Vehicles",
+ "story5_why": "It addresses national security and data privacy concerns regarding connected vehicles.",
+ "story5_why_label": "Why it matters: It addresses national security and data privacy concerns regarding connected vehicles.",
  "story5_source": "Technology",
- "story5_site": "openai.com",
- "story5_url": "https://openai.com/index/meet-skydive/",
- "story5_age_label": "2d",
- "story5_source_age": "Technology · 2d",
- "story5_score": 98,
- "story5_big": true,
- "story5_big_label": "⚡ BIG STORY",
- "story5_category": "tools",
- "story5_category_label": "🛠️ Tools",
- "story5_category_color": "#4AD8E6",
- "story5_tags_label": "★ #agents",
+ "story5_site": "aljazeera.com",
+ "story5_url": "https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump",
+ "story5_age_label": "17h",
+ "story5_source_age": "Technology · 17h",
+ "story5_score": 75,
+ "story5_big": false,
+ "story5_big_label": "",
+ "story5_category": "safety",
+ "story5_category_label": "🛡️ Safety",
+ "story5_category_color": "#FF7A9C",
+ "story5_tags_label": "",
  "story5_mins": 1,
  "story5_mins_label": "1 min",
- "story5_image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/3bd36874-1138-4977-9ec1-8812a7eb332a/b9b1d6e6-400e-49cf-82cb-dc76722d4fd6.jpeg?t=1797447871",
+ "story5_image": "",
  "story6_rank": "06",
- "story6_headline": "Google launches Gemini Live Duplex 1",
- "story6_title": "Google launches Gemini Live Duplex 1 for conversational AI",
- "story6_why": "It enables simultaneous audio and visual interaction, making learning skills more accessible.",
- "story6_why_label": "Why it matters: It enables simultaneous audio and visual interaction, making learning skills more accessible.",
- "story6_source": "Evolving AI",
- "story6_site": "blog.google",
- "story6_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
- "story6_age_label": "2d",
- "story6_source_age": "Evolving AI · 2d",
- "story6_score": 95,
- "story6_big": true,
- "story6_big_label": "⚡ BIG STORY",
- "story6_category": "launch",
- "story6_category_label": "🚀 Launch",
- "story6_category_color": "#C7F65A",
- "story6_tags_label": "★ #models  #voice",
+ "story6_headline": "EU fines TikTok $2 billion for addictive design",
+ "story6_title": "European Union Fines TikTok $2 Billion Over Addictive Scroll Features",
+ "story6_why": "It sets a major regulatory precedent for app design and minor safety under EU rules.",
+ "story6_why_label": "Why it matters: It sets a major regulatory precedent for app design and minor safety under EU rules.",
+ "story6_source": "Technology",
+ "story6_site": "pbs.org",
+ "story6_url": "https://www.pbs.org/newshour/world/eu-fines-tiktok-2-billion-as-regulators-target-features-that-keep-users-scrolling",
+ "story6_age_label": "17h",
+ "story6_source_age": "Technology · 17h",
+ "story6_score": 73,
+ "story6_big": false,
+ "story6_big_label": "",
+ "story6_category": "business",
+ "story6_category_label": "💼 Business",
+ "story6_category_color": "#7AB8FF",
+ "story6_tags_label": "",
  "story6_mins": 1,
  "story6_mins_label": "1 min",
- "story6_image": ""
+ "story6_image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/43c81190-97df-4802-82f0-6991eb3fa51d/9be1a468-a4f4-4efd-9f9b-5e722d6cf051.jpeg?t=1797615983"
 }
