@@ -680,7 +680,7 @@
   }
  ],
  "updated_at": 1797764948822,
- "updated_label": "15:13 IST",
+ "updated_label": "15:55 IST",
  "story1_rank": "01",
  "story1_headline": "Claude Gets Expanded Voice and Writing Tools",
  "story1_title": "Anthropic Updates Claude with Expanded Voice Dictation and Writing Tools",
@@ -800,5 +800,7 @@
  "story6_tags_label": "",
  "story6_mins": 1,
  "story6_mins_label": "1 min",
- "story6_image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/43c81190-97df-4802-82f0-6991eb3fa51d/9be1a468-a4f4-4efd-9f9b-5e722d6cf051.jpeg?t=1797615983"
+ "story6_image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/43c81190-97df-4802-82f0-6991eb3fa51d/9be1a468-a4f4-4efd-9f9b-5e722d6cf051.jpeg?t=1797615983",
+ "lastError": "Unterminated string in JSON at position 194 (line 7 column 21)",
+ "lastErrorAt": 1797848759286
 }
