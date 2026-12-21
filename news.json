@@ -367,7 +367,7 @@
  "status_label": "Back at 6 am",
  "state": "sleepy",
  "byte_state": "sleepy",
- "byte_line": "Antenna off, dreams on ✨",
+ "byte_line": "Byte is asleep… 🌙",
  "count_new": 12,
  "count_label": "12 new stories",
  "count_pill": "🌙 Back at 6 am",
@@ -663,7 +663,7 @@
   }
  ],
  "updated_at": 1797850578070,
- "updated_label": "23:57 IST",
+ "updated_label": "00:27 IST",
  "story1_rank": "01",
  "story1_headline": "OpenAI model solves math mystery",
  "story1_title": "OpenAI unreleased model may have solved 60-year-old math mystery",
