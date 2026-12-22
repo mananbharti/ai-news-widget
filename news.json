@@ -378,7 +378,7 @@
  "status_label": "Back at 6 am",
  "state": "sleepy",
  "byte_state": "sleepy",
- "byte_line": "Byte is asleep… 🌙",
+ "byte_line": "You should sleep too",
  "count_new": 12,
  "count_label": "12 new stories",
  "count_pill": "🌙 Back at 6 am",
@@ -679,7 +679,7 @@
   }
  ],
  "updated_at": 1797938790526,
- "updated_label": "23:57 IST",
+ "updated_label": "00:28 IST",
  "story1_rank": "01",
  "story1_headline": "OpenAI agents plan wedding, model paused",
  "story1_title": "OpenAI Shuts Down AI Model After Agents Plan Wedding",
