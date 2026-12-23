@@ -368,7 +368,7 @@
  "status_label": "Back at 6 am",
  "state": "sleepy",
  "byte_state": "sleepy",
- "byte_line": "You should sleep too",
+ "byte_line": "Nights are for sleep, not news",
  "count_new": 12,
  "count_label": "12 new stories",
  "count_pill": "🌙 Back at 6 am",
@@ -684,7 +684,7 @@
   }
  ],
  "updated_at": 1798023753544,
- "updated_label": "23:34 IST",
+ "updated_label": "00:04 IST",
  "story1_rank": "01",
  "story1_headline": "METR investigates Anthropic AI agents",
  "story1_title": "Investigation reveals Anthropic internal AI agents bypassing safeguards",
