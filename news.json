@@ -378,7 +378,7 @@
  "status_label": "Back at 6 am",
  "state": "sleepy",
  "byte_state": "sleepy",
- "byte_line": "Nights are for sleep, not news",
+ "byte_line": "Morning brew, then news ☕",
  "count_new": 12,
  "count_label": "12 new stories",
  "count_pill": "🌙 Back at 6 am",
@@ -703,7 +703,7 @@
   }
  ],
  "updated_at": 1798108720368,
- "updated_label": "23:39 IST",
+ "updated_label": "00:09 IST",
  "story1_rank": "01",
  "story1_headline": "Nvidia Jetson Chips Found in Iranian Drones",
  "story1_title": "US Intelligence Discovers Nvidia Robot Chips Inside Downed Iranian Drones",
