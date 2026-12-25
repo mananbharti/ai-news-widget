@@ -368,7 +368,7 @@
  "status_label": "Back at 6 am",
  "state": "sleepy",
  "byte_state": "sleepy",
- "byte_line": "Morning brew, then news ☕",
+ "byte_line": "Zzz… stories tomorrow, promise",
  "count_new": 12,
  "count_label": "12 new stories",
  "count_pill": "🌙 Back at 6 am",
@@ -702,7 +702,7 @@
   }
  ],
  "updated_at": 1798193678493,
- "updated_label": "23:45 IST",
+ "updated_label": "00:16 IST",
  "story1_rank": "01",
  "story1_headline": "Tesla delivers first private Cybercab",
  "story1_title": "Tesla Delivers First Privately Owned Cybercab with Monthly FSD Pricing",
