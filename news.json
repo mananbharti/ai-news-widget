@@ -78,35 +78,6 @@
    ]
   },
   {
-   "id": "0f95af545c97307a",
-   "title": "Anthropic Faces Scrutiny After Secretly Testing Device Scanners in Claude Desktop",
-   "short": "Anthropic tested hidden device scanners",
-   "why": "It raises major privacy concerns about AI providers inspecting user computer systems.",
-   "source": "Evolving AI",
-   "site": "aol.com",
-   "url": "https://www.aol.com/articles/anthropic-sparks-privacy-concerns-over-054939000.html",
-   "at": 1798453240000,
-   "score": 92,
-   "body": [
-    "Anthropic faced sharp criticism after confirming that it quietly tested a hidden scanner inside the Claude Desktop application. An offline test on Windows revealed numerous system queries that generated a detailed field report about users' computers.",
-    "The hidden module could inspect antivirus protection, disk encryption, Windows activation status, and monitor keyboard and mouse activity over short intervals. Anthropic stated the tests were meant to combat account farming and unauthorized reselling by identifying specific hardware identifiers.",
-    "Following public discovery by a developer, Anthropic disabled the tests and stated it never read user conversations. However, the lack of an opt-out mechanism sparked widespread concern regarding user privacy and data collection transparency."
-   ],
-   "image": null,
-   "points": [
-    "Claude Desktop ran a hidden scanner that checked system security settings.",
-    "Anthropic used the checks to combat unauthorized account reselling and farming.",
-    "The company disabled the test after discovery but faced heavy privacy backlash."
-   ],
-   "sources": [
-    {
-     "newsletter": "Evolving AI",
-     "url": "https://www.aol.com/articles/anthropic-sparks-privacy-concerns-over-054939000.html",
-     "site": "aol.com"
-    }
-   ]
-  },
-  {
    "id": "5677e413727ce4aa",
    "title": "Google Restricts Gemini from Processing Prompts That Weaken Encryption",
    "short": "Google restricts Gemini on encryption",
@@ -199,35 +170,6 @@
    ]
   },
   {
-   "id": "33db535e530511d1",
-   "title": "Amsterdam Court Bans Meta Smart Glasses Sales and Dutch User AI Training",
-   "short": "Amsterdam court bans Meta glasses",
-   "why": "It halts local sales and restricts personal data usage for AI model training.",
-   "source": "Evolving AI",
-   "site": "rechtspraak.nl",
-   "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden",
-   "at": 1798453240000,
-   "score": 82,
-   "body": [
-    "An Amsterdam judge has issued a temporary halt on the sales of Meta's smart glasses within the Netherlands. The ruling also bars Meta from utilizing recordings of Dutch residents to train its artificial intelligence models.",
-    "The legal action targets privacy concerns regarding data captured by the wearable devices. Regulators and courts are increasingly scrutinizing how tech companies collect and utilize audio and visual data from citizens.",
-    "The suspension creates a significant regional hurdle for Meta's hardware rollout and its ongoing efforts to gather local datasets for improving generative AI capabilities in Europe."
-   ],
-   "image": null,
-   "points": [
-    "An Amsterdam court temporarily halted Meta smart glasses sales in the Netherlands.",
-    "Meta is barred from using Dutch resident recordings for AI training.",
-    "The ruling highlights rising regulatory scrutiny over wearable data collection."
-   ],
-   "sources": [
-    {
-     "newsletter": "Evolving AI",
-     "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden",
-     "site": "rechtspraak.nl"
-    }
-   ]
-  },
-  {
    "id": "62b5effba52044c9",
    "title": "China's Top Legislature Reviews Comprehensive Draft National AI Law",
    "short": "China reviews draft national AI law",
@@ -311,6 +253,64 @@
      "newsletter": "Evolving AI",
      "url": "https://www.anthropic.com/news/updating-claudes-constitution",
      "site": "anthropic.com"
+    }
+   ]
+  },
+  {
+   "id": "0f95af545c97307a",
+   "title": "Anthropic Faces Scrutiny After Secretly Testing Device Scanners in Claude Desktop",
+   "short": "Anthropic tested hidden device scanners",
+   "why": "It raises major privacy concerns about AI providers inspecting user computer systems.",
+   "source": "Evolving AI",
+   "site": "aol.com",
+   "url": "https://www.aol.com/articles/anthropic-sparks-privacy-concerns-over-054939000.html",
+   "at": 1798453240000,
+   "score": 92,
+   "body": [
+    "Anthropic faced sharp criticism after confirming that it quietly tested a hidden scanner inside the Claude Desktop application. An offline test on Windows revealed numerous system queries that generated a detailed field report about users' computers.",
+    "The hidden module could inspect antivirus protection, disk encryption, Windows activation status, and monitor keyboard and mouse activity over short intervals. Anthropic stated the tests were meant to combat account farming and unauthorized reselling by identifying specific hardware identifiers.",
+    "Following public discovery by a developer, Anthropic disabled the tests and stated it never read user conversations. However, the lack of an opt-out mechanism sparked widespread concern regarding user privacy and data collection transparency."
+   ],
+   "image": null,
+   "points": [
+    "Claude Desktop ran a hidden scanner that checked system security settings.",
+    "Anthropic used the checks to combat unauthorized account reselling and farming.",
+    "The company disabled the test after discovery but faced heavy privacy backlash."
+   ],
+   "sources": [
+    {
+     "newsletter": "Evolving AI",
+     "url": "https://www.aol.com/articles/anthropic-sparks-privacy-concerns-over-054939000.html",
+     "site": "aol.com"
+    }
+   ]
+  },
+  {
+   "id": "33db535e530511d1",
+   "title": "Amsterdam Court Bans Meta Smart Glasses Sales and Dutch User AI Training",
+   "short": "Amsterdam court bans Meta glasses",
+   "why": "It halts local sales and restricts personal data usage for AI model training.",
+   "source": "Evolving AI",
+   "site": "rechtspraak.nl",
+   "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden",
+   "at": 1798453240000,
+   "score": 82,
+   "body": [
+    "An Amsterdam judge has issued a temporary halt on the sales of Meta's smart glasses within the Netherlands. The ruling also bars Meta from utilizing recordings of Dutch residents to train its artificial intelligence models.",
+    "The legal action targets privacy concerns regarding data captured by the wearable devices. Regulators and courts are increasingly scrutinizing how tech companies collect and utilize audio and visual data from citizens.",
+    "The suspension creates a significant regional hurdle for Meta's hardware rollout and its ongoing efforts to gather local datasets for improving generative AI capabilities in Europe."
+   ],
+   "image": null,
+   "points": [
+    "An Amsterdam court temporarily halted Meta smart glasses sales in the Netherlands.",
+    "Meta is barred from using Dutch resident recordings for AI training.",
+    "The ruling highlights rising regulatory scrutiny over wearable data collection."
+   ],
+   "sources": [
+    {
+     "newsletter": "Evolving AI",
+     "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden",
+     "site": "rechtspraak.nl"
     }
    ]
   },
@@ -422,41 +422,6 @@
   {
    "rank": "04",
    "rank_num": 4,
-   "id": "5677e413727ce4aa",
-   "headline": "Google restricts Gemini on encryption",
-   "title": "Google Restricts Gemini from Processing Prompts That Weaken Encryption",
-   "why": "Security fears grow over AI models potentially accelerating code-breaking capabilities.",
-   "why_label": "Why it matters: Security fears grow over AI models potentially accelerating code-breaking capabilities.",
-   "source": "Uncovering AI",
-   "site": "techcrunch.com",
-   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/b18c076f-2ed3-40fe-86da-66f50cf21407/image.png?t=1798451272",
-   "at": 1798482725000,
-   "age": "21h",
-   "age_label": "21h",
-   "source_age": "Uncovering AI · 21h",
-   "score": 90,
-   "big": true,
-   "category": "research",
-   "category_label": "🔬 Research",
-   "category_color": "#B78CFF",
-   "tags": [
-    {
-     "label": "models",
-     "hot": true
-    },
-    {
-     "label": "coding",
-     "hot": false
-    }
-   ],
-   "tags_label": "★ #models  #coding",
-   "mins": 1,
-   "mins_label": "1 min"
-  },
-  {
-   "rank": "05",
-   "rank_num": 5,
    "id": "1a6b30badb691c99",
    "headline": "OpenAI releases GPT-6.3 Astra tool",
    "title": "OpenAI Launches GPT-6.3 Astra With Direct Audio Meeting Listening Capabilities",
@@ -467,9 +432,9 @@
    "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
    "image": "",
    "at": 1798482725000,
-   "age": "21h",
-   "age_label": "21h",
-   "source_age": "Uncovering AI · 21h",
+   "age": "22h",
+   "age_label": "22h",
+   "source_age": "Uncovering AI · 22h",
    "score": 88,
    "big": false,
    "category": "launch",
@@ -490,8 +455,8 @@
    "mins_label": "1 min"
   },
   {
-   "rank": "06",
-   "rank_num": 6,
+   "rank": "05",
+   "rank_num": 5,
    "id": "16714e0974608cca",
    "headline": "OpenAI adds iPhone app previews",
    "title": "OpenAI Codex Cloud Lets Users Build iPhone Apps Without a Mac",
@@ -516,43 +481,8 @@
    "mins_label": "1 min"
   },
   {
-   "rank": "07",
-   "rank_num": 7,
-   "id": "33db535e530511d1",
-   "headline": "Amsterdam court bans Meta glasses",
-   "title": "Amsterdam Court Bans Meta Smart Glasses Sales and Dutch User AI Training",
-   "why": "It halts local sales and restricts personal data usage for AI model training.",
-   "why_label": "Why it matters: It halts local sales and restricts personal data usage for AI model training.",
-   "source": "Evolving AI",
-   "site": "rechtspraak.nl",
-   "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden",
-   "image": "",
-   "at": 1798453240000,
-   "age": "1d",
-   "age_label": "1d",
-   "source_age": "Evolving AI · 1d",
-   "score": 82,
-   "big": false,
-   "category": "safety",
-   "category_label": "🛡️ Safety",
-   "category_color": "#FF7A9C",
-   "tags": [
-    {
-     "label": "models",
-     "hot": true
-    },
-    {
-     "label": "regulation",
-     "hot": false
-    }
-   ],
-   "tags_label": "★ #models  #regulation",
-   "mins": 1,
-   "mins_label": "1 min"
-  },
-  {
-   "rank": "08",
-   "rank_num": 8,
+   "rank": "06",
+   "rank_num": 6,
    "id": "62b5effba52044c9",
    "headline": "China reviews draft national AI law",
    "title": "China's Top Legislature Reviews Comprehensive Draft National AI Law",
@@ -577,8 +507,8 @@
    "mins_label": "1 min"
   },
   {
-   "rank": "09",
-   "rank_num": 9,
+   "rank": "07",
+   "rank_num": 7,
    "id": "c9236509423e6aa4",
    "headline": "Mistral confirms sandbox security breach",
    "title": "Mistral Confirms Security Breach Involving Unauthorized Access to Coding Sandboxes",
@@ -589,9 +519,9 @@
    "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
    "image": "",
    "at": 1798482725000,
-   "age": "21h",
-   "age_label": "21h",
-   "source_age": "Uncovering AI · 21h",
+   "age": "22h",
+   "age_label": "22h",
+   "source_age": "Uncovering AI · 22h",
    "score": 78,
    "big": false,
    "category": "tools",
@@ -608,8 +538,8 @@
    "mins_label": "1 min"
   },
   {
-   "rank": "10",
-   "rank_num": 10,
+   "rank": "08",
+   "rank_num": 8,
    "id": "324818f1b837d9e5",
    "headline": "Anthropic updates Claude AI constitution",
    "title": "Anthropic Updates Claude AI Constitution for Multi-Agent Collaboration",
@@ -639,6 +569,72 @@
     }
    ],
    "tags_label": "★ #agents  ★ #models",
+   "mins": 1,
+   "mins_label": "1 min"
+  },
+  {
+   "rank": "09",
+   "rank_num": 9,
+   "id": "0f95af545c97307a",
+   "headline": "Anthropic tested hidden device scanners",
+   "title": "Anthropic Faces Scrutiny After Secretly Testing Device Scanners in Claude Desktop",
+   "why": "It raises major privacy concerns about AI providers inspecting user computer systems.",
+   "why_label": "Why it matters: It raises major privacy concerns about AI providers inspecting user computer systems.",
+   "source": "Evolving AI",
+   "site": "aol.com",
+   "url": "https://www.aol.com/articles/anthropic-sparks-privacy-concerns-over-054939000.html",
+   "image": "",
+   "at": 1798453240000,
+   "age": "1d",
+   "age_label": "1d",
+   "source_age": "Evolving AI · 1d",
+   "score": 92,
+   "big": true,
+   "category": "safety",
+   "category_label": "🛡️ Safety",
+   "category_color": "#FF7A9C",
+   "tags": [
+    {
+     "label": "models",
+     "hot": true
+    }
+   ],
+   "tags_label": "★ #models",
+   "mins": 1,
+   "mins_label": "1 min"
+  },
+  {
+   "rank": "10",
+   "rank_num": 10,
+   "id": "33db535e530511d1",
+   "headline": "Amsterdam court bans Meta glasses",
+   "title": "Amsterdam Court Bans Meta Smart Glasses Sales and Dutch User AI Training",
+   "why": "It halts local sales and restricts personal data usage for AI model training.",
+   "why_label": "Why it matters: It halts local sales and restricts personal data usage for AI model training.",
+   "source": "Evolving AI",
+   "site": "rechtspraak.nl",
+   "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden",
+   "image": "",
+   "at": 1798453240000,
+   "age": "1d",
+   "age_label": "1d",
+   "source_age": "Evolving AI · 1d",
+   "score": 82,
+   "big": false,
+   "category": "safety",
+   "category_label": "🛡️ Safety",
+   "category_color": "#FF7A9C",
+   "tags": [
+    {
+     "label": "models",
+     "hot": true
+    },
+    {
+     "label": "regulation",
+     "hot": false
+    }
+   ],
+   "tags_label": "★ #models  #regulation",
    "mins": 1,
    "mins_label": "1 min"
   },
@@ -706,7 +702,7 @@
   }
  ],
  "updated_at": 1798542719061,
- "updated_label": "21:43 IST",
+ "updated_label": "22:13 IST",
  "story1_rank": "01",
  "story1_headline": "AI chip export control bill becomes law",
  "story1_title": "US Export Controls Modernization Act Becomes Law Without Trump's Signature",
@@ -715,8 +711,8 @@
  "story1_source": "Uncovering AI",
  "story1_site": "finance.yahoo.com",
  "story1_url": "https://finance.yahoo.com/markets/article/trump-wont-sign-chip-export-control-bill-saying-it-does-serious-damage-to-us-china-relations-221512574.html",
- "story1_age_label": "21h",
- "story1_source_age": "Uncovering AI · 21h",
+ "story1_age_label": "22h",
+ "story1_source_age": "Uncovering AI · 22h",
  "story1_score": 98,
  "story1_big": true,
  "story1_big_label": "⚡ BIG STORY",
@@ -748,83 +744,83 @@
  "story2_mins_label": "1 min",
  "story2_image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/57fe72d9-f469-4c1b-bc29-96ea7de228b4/image.png?t=1798540194",
  "story3_rank": "03",
- "story3_headline": "Anthropic tested hidden device scanners",
- "story3_title": "Anthropic Faces Scrutiny After Secretly Testing Device Scanners in Claude Desktop",
- "story3_why": "It raises major privacy concerns about AI providers inspecting user computer systems.",
- "story3_why_label": "Why it matters: It raises major privacy concerns about AI providers inspecting user computer systems.",
- "story3_source": "Evolving AI",
- "story3_site": "aol.com",
- "story3_url": "https://www.aol.com/articles/anthropic-sparks-privacy-concerns-over-054939000.html",
- "story3_age_label": "1d",
- "story3_source_age": "Evolving AI · 1d",
- "story3_score": 92,
+ "story3_headline": "Google restricts Gemini on encryption",
+ "story3_title": "Google Restricts Gemini from Processing Prompts That Weaken Encryption",
+ "story3_why": "Security fears grow over AI models potentially accelerating code-breaking capabilities.",
+ "story3_why_label": "Why it matters: Security fears grow over AI models potentially accelerating code-breaking capabilities.",
+ "story3_source": "Uncovering AI",
+ "story3_site": "techcrunch.com",
+ "story3_url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+ "story3_age_label": "22h",
+ "story3_source_age": "Uncovering AI · 22h",
+ "story3_score": 90,
  "story3_big": true,
  "story3_big_label": "⚡ BIG STORY",
- "story3_category": "safety",
- "story3_category_label": "🛡️ Safety",
- "story3_category_color": "#FF7A9C",
- "story3_tags_label": "★ #models",
+ "story3_category": "research",
+ "story3_category_label": "🔬 Research",
+ "story3_category_color": "#B78CFF",
+ "story3_tags_label": "★ #models  #coding",
  "story3_mins": 1,
  "story3_mins_label": "1 min",
- "story3_image": "",
+ "story3_image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/b18c076f-2ed3-40fe-86da-66f50cf21407/image.png?t=1798451272",
  "story4_rank": "04",
- "story4_headline": "Google restricts Gemini on encryption",
- "story4_title": "Google Restricts Gemini from Processing Prompts That Weaken Encryption",
- "story4_why": "Security fears grow over AI models potentially accelerating code-breaking capabilities.",
- "story4_why_label": "Why it matters: Security fears grow over AI models potentially accelerating code-breaking capabilities.",
+ "story4_headline": "OpenAI releases GPT-6.3 Astra tool",
+ "story4_title": "OpenAI Launches GPT-6.3 Astra With Direct Audio Meeting Listening Capabilities",
+ "story4_why": "It allows users to analyze direct meeting recordings alongside files and spreadsheets.",
+ "story4_why_label": "Why it matters: It allows users to analyze direct meeting recordings alongside files and spreadsheets.",
  "story4_source": "Uncovering AI",
- "story4_site": "techcrunch.com",
- "story4_url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
- "story4_age_label": "21h",
- "story4_source_age": "Uncovering AI · 21h",
- "story4_score": 90,
- "story4_big": true,
- "story4_big_label": "⚡ BIG STORY",
- "story4_category": "research",
- "story4_category_label": "🔬 Research",
- "story4_category_color": "#B78CFF",
- "story4_tags_label": "★ #models  #coding",
+ "story4_site": "openai.com",
+ "story4_url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+ "story4_age_label": "22h",
+ "story4_source_age": "Uncovering AI · 22h",
+ "story4_score": 88,
+ "story4_big": false,
+ "story4_big_label": "",
+ "story4_category": "launch",
+ "story4_category_label": "🚀 Launch",
+ "story4_category_color": "#C7F65A",
+ "story4_tags_label": "★ #models  #voice",
  "story4_mins": 1,
  "story4_mins_label": "1 min",
- "story4_image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/b18c076f-2ed3-40fe-86da-66f50cf21407/image.png?t=1798451272",
+ "story4_image": "",
  "story5_rank": "05",
- "story5_headline": "OpenAI releases GPT-6.3 Astra tool",
- "story5_title": "OpenAI Launches GPT-6.3 Astra With Direct Audio Meeting Listening Capabilities",
- "story5_why": "It allows users to analyze direct meeting recordings alongside files and spreadsheets.",
- "story5_why_label": "Why it matters: It allows users to analyze direct meeting recordings alongside files and spreadsheets.",
- "story5_source": "Uncovering AI",
- "story5_site": "openai.com",
- "story5_url": "https://openai.com/index/introducing-gpt-6-3-astra/",
- "story5_age_label": "21h",
- "story5_source_age": "Uncovering AI · 21h",
- "story5_score": 88,
+ "story5_headline": "OpenAI adds iPhone app previews",
+ "story5_title": "OpenAI Codex Cloud Lets Users Build iPhone Apps Without a Mac",
+ "story5_why": "It lowers development barriers by enabling iOS app testing directly on mobile devices.",
+ "story5_why_label": "Why it matters: It lowers development barriers by enabling iOS app testing directly on mobile devices.",
+ "story5_source": "Evolving AI",
+ "story5_site": "community.openai.com",
+ "story5_url": "https://community.openai.com/t/build-and-preview-iphone-apps-from-your-iphone/1450446",
+ "story5_age_label": "5h",
+ "story5_source_age": "Evolving AI · 5h",
+ "story5_score": 85,
  "story5_big": false,
  "story5_big_label": "",
- "story5_category": "launch",
- "story5_category_label": "🚀 Launch",
- "story5_category_color": "#C7F65A",
- "story5_tags_label": "★ #models  #voice",
+ "story5_category": "tools",
+ "story5_category_label": "🛠️ Tools",
+ "story5_category_color": "#4AD8E6",
+ "story5_tags_label": "",
  "story5_mins": 1,
  "story5_mins_label": "1 min",
  "story5_image": "",
  "story6_rank": "06",
- "story6_headline": "OpenAI adds iPhone app previews",
- "story6_title": "OpenAI Codex Cloud Lets Users Build iPhone Apps Without a Mac",
- "story6_why": "It lowers development barriers by enabling iOS app testing directly on mobile devices.",
- "story6_why_label": "Why it matters: It lowers development barriers by enabling iOS app testing directly on mobile devices.",
- "story6_source": "Evolving AI",
- "story6_site": "community.openai.com",
- "story6_url": "https://community.openai.com/t/build-and-preview-iphone-apps-from-your-iphone/1450446",
- "story6_age_label": "5h",
- "story6_source_age": "Evolving AI · 5h",
- "story6_score": 85,
+ "story6_headline": "China reviews draft national AI law",
+ "story6_title": "China's Top Legislature Reviews Comprehensive Draft National AI Law",
+ "story6_why": "It establishes a formal tiered regulatory framework for artificial intelligence systems.",
+ "story6_why_label": "Why it matters: It establishes a formal tiered regulatory framework for artificial intelligence systems.",
+ "story6_source": "Technology",
+ "story6_site": "ca.finance.yahoo.com",
+ "story6_url": "https://ca.finance.yahoo.com/news/china-submits-draft-ai-bill-022846266.html",
+ "story6_age_label": "20h",
+ "story6_source_age": "Technology · 20h",
+ "story6_score": 80,
  "story6_big": false,
  "story6_big_label": "",
- "story6_category": "tools",
- "story6_category_label": "🛠️ Tools",
- "story6_category_color": "#4AD8E6",
+ "story6_category": "safety",
+ "story6_category_label": "🛡️ Safety",
+ "story6_category_color": "#FF7A9C",
  "story6_tags_label": "",
  "story6_mins": 1,
  "story6_mins_label": "1 min",
- "story6_image": ""
+ "story6_image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/3cb449da-7e65-4faa-9403-82c4c5ec3a01/hCwWjW5vkEC0shY2_7ijY_image.jpeg?t=1798477581"
 }
