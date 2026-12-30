@@ -102,35 +102,6 @@
    ]
   },
   {
-   "id": "62b5effba52044c9",
-   "title": "China's Top Legislature Reviews First Draft of National AI Law",
-   "short": "China Legislature Reviews National AI Law Draft",
-   "why": "It establishes comprehensive legislative oversight for artificial intelligence.",
-   "source": "Technology",
-   "site": "ca.finance.yahoo.com",
-   "url": "https://ca.finance.yahoo.com/news/china-submits-draft-ai-bill-022846266.html",
-   "at": 1798487452000,
-   "score": 84,
-   "body": [
-    "China's top legislative body has formally begun its first review of a comprehensive national artificial intelligence law. The draft legislation was submitted to the country's legislature for initial evaluation.",
-    "The proposed national framework aims to establish formal legal boundaries and regulatory standards for artificial intelligence development and deployment within the country.",
-    "Further details on specific compliance requirements and enforcement mechanisms are expected to emerge as the legislative process continues through subsequent reviews."
-   ],
-   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/3cb449da-7e65-4faa-9403-82c4c5ec3a01/hCwWjW5vkEC0shY2_7ijY_image.jpeg?t=1798477581",
-   "points": [
-    "China's top legislature reviewed a comprehensive national AI law draft.",
-    "The legislation marks the country's first national AI law review.",
-    "The draft establishes formal regulatory oversight for AI development."
-   ],
-   "sources": [
-    {
-     "newsletter": "Technology",
-     "url": "https://ca.finance.yahoo.com/news/china-submits-draft-ai-bill-022846266.html",
-     "site": "ca.finance.yahoo.com"
-    }
-   ]
-  },
-  {
    "id": "324818f1b837d9e5",
    "title": "Anthropic Updates Claude's Behavior Constitution with Multi-Agent Rules",
    "short": "Anthropic Updates Claude Behavior Constitution",
@@ -156,6 +127,35 @@
      "newsletter": "Evolving AI",
      "url": "https://www.anthropic.com/news/updating-claudes-constitution",
      "site": "anthropic.com"
+    }
+   ]
+  },
+  {
+   "id": "62b5effba52044c9",
+   "title": "China's Top Legislature Reviews First Draft of National AI Law",
+   "short": "China Legislature Reviews National AI Law Draft",
+   "why": "It establishes comprehensive legislative oversight for artificial intelligence.",
+   "source": "Technology",
+   "site": "ca.finance.yahoo.com",
+   "url": "https://ca.finance.yahoo.com/news/china-submits-draft-ai-bill-022846266.html",
+   "at": 1798487452000,
+   "score": 84,
+   "body": [
+    "China's top legislative body has formally begun its first review of a comprehensive national artificial intelligence law. The draft legislation was submitted to the country's legislature for initial evaluation.",
+    "The proposed national framework aims to establish formal legal boundaries and regulatory standards for artificial intelligence development and deployment within the country.",
+    "Further details on specific compliance requirements and enforcement mechanisms are expected to emerge as the legislative process continues through subsequent reviews."
+   ],
+   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/3cb449da-7e65-4faa-9403-82c4c5ec3a01/hCwWjW5vkEC0shY2_7ijY_image.jpeg?t=1798477581",
+   "points": [
+    "China's top legislature reviewed a comprehensive national AI law draft.",
+    "The legislation marks the country's first national AI law review.",
+    "The draft establishes formal regulatory oversight for AI development."
+   ],
+   "sources": [
+    {
+     "newsletter": "Technology",
+     "url": "https://ca.finance.yahoo.com/news/china-submits-draft-ai-bill-022846266.html",
+     "site": "ca.finance.yahoo.com"
     }
    ]
   },
@@ -393,6 +393,41 @@
   {
    "rank": "04",
    "rank_num": 4,
+   "id": "324818f1b837d9e5",
+   "headline": "Anthropic Updates Claude Behavior Constitution",
+   "title": "Anthropic Updates Claude's Behavior Constitution with Multi-Agent Rules",
+   "why": "It adds safety guidelines for AI agents interacting and collaborating.",
+   "why_label": "Why it matters: It adds safety guidelines for AI agents interacting and collaborating.",
+   "source": "Evolving AI",
+   "site": "anthropic.com",
+   "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/d5ff7528-1217-4fde-8272-e02cb4c4742d/1000109783.png?t=1793376540",
+   "at": 1798541310000,
+   "age": "15h",
+   "age_label": "15h",
+   "source_age": "Evolving AI · 15h",
+   "score": 75,
+   "big": false,
+   "category": "safety",
+   "category_label": "🛡️ Safety",
+   "category_color": "#FF7A9C",
+   "tags": [
+    {
+     "label": "agents",
+     "hot": true
+    },
+    {
+     "label": "models",
+     "hot": true
+    }
+   ],
+   "tags_label": "★ #agents  ★ #models",
+   "mins": 1,
+   "mins_label": "1 min"
+  },
+  {
+   "rank": "05",
+   "rank_num": 5,
    "id": "62b5effba52044c9",
    "headline": "China Legislature Reviews National AI Law Draft",
    "title": "China's Top Legislature Reviews First Draft of National AI Law",
@@ -413,41 +448,6 @@
    "category_color": "#FF7A9C",
    "tags": [],
    "tags_label": "",
-   "mins": 1,
-   "mins_label": "1 min"
-  },
-  {
-   "rank": "05",
-   "rank_num": 5,
-   "id": "324818f1b837d9e5",
-   "headline": "Anthropic Updates Claude Behavior Constitution",
-   "title": "Anthropic Updates Claude's Behavior Constitution with Multi-Agent Rules",
-   "why": "It adds safety guidelines for AI agents interacting and collaborating.",
-   "why_label": "Why it matters: It adds safety guidelines for AI agents interacting and collaborating.",
-   "source": "Evolving AI",
-   "site": "anthropic.com",
-   "url": "https://www.anthropic.com/news/updating-claudes-constitution",
-   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/d5ff7528-1217-4fde-8272-e02cb4c4742d/1000109783.png?t=1793376540",
-   "at": 1798541310000,
-   "age": "14h",
-   "age_label": "14h",
-   "source_age": "Evolving AI · 14h",
-   "score": 75,
-   "big": false,
-   "category": "safety",
-   "category_label": "🛡️ Safety",
-   "category_color": "#FF7A9C",
-   "tags": [
-    {
-     "label": "agents",
-     "hot": true
-    },
-    {
-     "label": "models",
-     "hot": true
-    }
-   ],
-   "tags_label": "★ #agents  ★ #models",
    "mins": 1,
    "mins_label": "1 min"
   },
@@ -638,7 +638,7 @@
   }
  ],
  "updated_at": 1798584321407,
- "updated_label": "07:15 IST",
+ "updated_label": "07:46 IST",
  "story1_rank": "01",
  "story1_headline": "Singapore Charges Megaspeed Over Nvidia Chips",
  "story1_title": "Singapore Charges Cloud Firm Megaspeed in Nvidia Chip Smuggling Scandal",
@@ -647,8 +647,8 @@
  "story1_source": "Evolving AI",
  "story1_site": "police.gov.sg",
  "story1_url": "https://www.police.gov.sg/media-hub/news/2026/12/20261228_megaspeed_international_pte_ltd_charged_for_conspiring_to_illegally_transfer_servers_containing_nvidia_chips_which_were_benefits_of_criminal_conduct",
- "story1_age_label": "14h",
- "story1_source_age": "Evolving AI · 14h",
+ "story1_age_label": "15h",
+ "story1_source_age": "Evolving AI · 15h",
  "story1_score": 95,
  "story1_big": true,
  "story1_big_label": "⚡ BIG STORY",
@@ -667,8 +667,8 @@
  "story2_source": "Evolving AI",
  "story2_site": "youtube.com",
  "story2_url": "https://www.youtube.com/watch?v=OA4coY6IbQ4",
- "story2_age_label": "14h",
- "story2_source_age": "Evolving AI · 14h",
+ "story2_age_label": "15h",
+ "story2_source_age": "Evolving AI · 15h",
  "story2_score": 90,
  "story2_big": true,
  "story2_big_label": "⚡ BIG STORY",
@@ -687,8 +687,8 @@
  "story3_source": "Evolving AI",
  "story3_site": "community.openai.com",
  "story3_url": "https://community.openai.com/t/build-and-preview-iphone-apps-from-your-iphone/1450446",
- "story3_age_label": "14h",
- "story3_source_age": "Evolving AI · 14h",
+ "story3_age_label": "15h",
+ "story3_source_age": "Evolving AI · 15h",
  "story3_score": 86,
  "story3_big": false,
  "story3_big_label": "",
@@ -700,45 +700,45 @@
  "story3_mins_label": "1 min",
  "story3_image": "",
  "story4_rank": "04",
- "story4_headline": "China Legislature Reviews National AI Law Draft",
- "story4_title": "China's Top Legislature Reviews First Draft of National AI Law",
- "story4_why": "It establishes comprehensive legislative oversight for artificial intelligence.",
- "story4_why_label": "Why it matters: It establishes comprehensive legislative oversight for artificial intelligence.",
- "story4_source": "Technology",
- "story4_site": "ca.finance.yahoo.com",
- "story4_url": "https://ca.finance.yahoo.com/news/china-submits-draft-ai-bill-022846266.html",
- "story4_age_label": "1d",
- "story4_source_age": "Technology · 1d",
- "story4_score": 84,
+ "story4_headline": "Anthropic Updates Claude Behavior Constitution",
+ "story4_title": "Anthropic Updates Claude's Behavior Constitution with Multi-Agent Rules",
+ "story4_why": "It adds safety guidelines for AI agents interacting and collaborating.",
+ "story4_why_label": "Why it matters: It adds safety guidelines for AI agents interacting and collaborating.",
+ "story4_source": "Evolving AI",
+ "story4_site": "anthropic.com",
+ "story4_url": "https://www.anthropic.com/news/updating-claudes-constitution",
+ "story4_age_label": "15h",
+ "story4_source_age": "Evolving AI · 15h",
+ "story4_score": 75,
  "story4_big": false,
  "story4_big_label": "",
  "story4_category": "safety",
  "story4_category_label": "🛡️ Safety",
  "story4_category_color": "#FF7A9C",
- "story4_tags_label": "",
+ "story4_tags_label": "★ #agents  ★ #models",
  "story4_mins": 1,
  "story4_mins_label": "1 min",
- "story4_image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/3cb449da-7e65-4faa-9403-82c4c5ec3a01/hCwWjW5vkEC0shY2_7ijY_image.jpeg?t=1798477581",
+ "story4_image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/d5ff7528-1217-4fde-8272-e02cb4c4742d/1000109783.png?t=1793376540",
  "story5_rank": "05",
- "story5_headline": "Anthropic Updates Claude Behavior Constitution",
- "story5_title": "Anthropic Updates Claude's Behavior Constitution with Multi-Agent Rules",
- "story5_why": "It adds safety guidelines for AI agents interacting and collaborating.",
- "story5_why_label": "Why it matters: It adds safety guidelines for AI agents interacting and collaborating.",
- "story5_source": "Evolving AI",
- "story5_site": "anthropic.com",
- "story5_url": "https://www.anthropic.com/news/updating-claudes-constitution",
- "story5_age_label": "14h",
- "story5_source_age": "Evolving AI · 14h",
- "story5_score": 75,
+ "story5_headline": "China Legislature Reviews National AI Law Draft",
+ "story5_title": "China's Top Legislature Reviews First Draft of National AI Law",
+ "story5_why": "It establishes comprehensive legislative oversight for artificial intelligence.",
+ "story5_why_label": "Why it matters: It establishes comprehensive legislative oversight for artificial intelligence.",
+ "story5_source": "Technology",
+ "story5_site": "ca.finance.yahoo.com",
+ "story5_url": "https://ca.finance.yahoo.com/news/china-submits-draft-ai-bill-022846266.html",
+ "story5_age_label": "1d",
+ "story5_source_age": "Technology · 1d",
+ "story5_score": 84,
  "story5_big": false,
  "story5_big_label": "",
  "story5_category": "safety",
  "story5_category_label": "🛡️ Safety",
  "story5_category_color": "#FF7A9C",
- "story5_tags_label": "★ #agents  ★ #models",
+ "story5_tags_label": "",
  "story5_mins": 1,
  "story5_mins_label": "1 min",
- "story5_image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/d5ff7528-1217-4fde-8272-e02cb4c4742d/1000109783.png?t=1793376540",
+ "story5_image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/3cb449da-7e65-4faa-9403-82c4c5ec3a01/hCwWjW5vkEC0shY2_7ijY_image.jpeg?t=1798477581",
  "story6_rank": "06",
  "story6_headline": "US AI Chip Export Law Passes Without President",
  "story6_title": "US Export Control Bill on AI Chips Becomes Law Without Presidential Signature",
