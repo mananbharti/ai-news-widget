@@ -1,29 +1,27 @@
 {
- "updated": 1798660928885,
+ "updated": 1798713303001,
  "ranked": true,
  "model": "gemini-3.5-flash-lite",
- "input": "63c4526cb669bc73",
+ "input": "76e749c95c96ca1f",
  "stories": [
   {
    "id": "3910e8e752376366",
-   "title": "Google Confirms Code Theft of Two Gemini AI Models in Cyber Breach",
-   "short": "Google confirms Gemini AI code stolen",
-   "why": "Exposes vulnerabilities in AI models meant to be guarded like state secrets.",
+   "title": "Hackers Steal Source Code of Two Google Gemini AI Models",
+   "short": "Hackers steal Google Gemini AI code",
+   "why": "Stolen model weights could allow unauthorized private operation of advanced AI systems outside Google.",
    "source": "Uncovering AI",
    "site": "theguardian.com",
    "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
    "at": 1798659103000,
    "score": 95,
    "body": [
-    "Google confirmed that proprietary code for two of its advanced AI models, Gemini 4 Carbon and Hydrogen, was stolen in a cyber breach over Christmas. An attacker exploited a security flaw involving an employee credential to access Google's cloud testing environment.",
-    "Google stated it found no evidence of unauthorized access to user information, training data, or unreleased AI models. The intruder has been blocked, and Google is currently working with law enforcement to identify the perpetrator.",
-    "The stolen files involve models used to help cybersecurity teams uncover and fix software vulnerabilities. Google has not yet disclosed whether the stolen files included model weights, which could potentially allow someone to operate a private copy of Gemini."
+    "An attacker exploited an employee credential vulnerability to compromise Google's cloud testing environment over Christmas. The security breach resulted in the theft of proprietary source code belonging to two advanced AI models, Gemini 4 Carbon and Hydrogen. Google stated there is no evidence of unauthorized access to user information, training data, or unreleased AI models. The intrusion comes shortly after Google introduced the Carbon model to help cybersecurity teams identify and fix software vulnerabilities. Google has successfully blocked the unauthorized user and is currently collaborating with law enforcement agencies to identify the perpetrator. While Google has not disclosed whether the stolen files included critical model weights, such a leak presents significant security risks. Access to these weights could potentially enable malicious actors to operate private copies of the Gemini models entirely outside of Google's control and oversight."
    ],
    "image": null,
    "points": [
-    "Hacker exploited employee credentials to steal Gemini 4 code",
-    "Google found no evidence of unauthorized user data access",
-    "Stolen code involves models used for cybersecurity testing"
+    "Attacker used employee credentials to steal Gemini 4 model code",
+    "Google confirms user information and training data remain untouched",
+    "Stolen files may include critical model weights for private operation"
    ],
    "sources": [
     {
@@ -40,24 +38,22 @@
   },
   {
    "id": "37b7c2b8960269f3",
-   "title": "Top Tech CEOs Scheduled to Testify Before Congress on AI Regulation",
-   "short": "Tech CEOs scheduled to testify before Congress",
-   "why": "Highlights growing government scrutiny and regulation of major AI leaders.",
+   "title": "Tech CEOs Scheduled to Testify Before Congress on AI Regulation",
+   "short": "Tech CEOs set to testify before Congress",
+   "why": "It brings major industry leaders together for high-profile legislative scrutiny on AI.",
    "source": "Uncovering AI",
    "site": "nbcnews.com",
    "url": "https://www.nbcnews.com/business/corporations/musk-altman-zuckerberg-amodei-testify-house-ai-hearing-rcna616915",
    "at": 1798659103000,
    "score": 88,
    "body": [
-    "Several of the technology industry's most prominent leaders are scheduled to testify before Congress on February 9. The upcoming hearing will focus heavily on AI regulation and industry oversight.",
-    "The scheduled witnesses include OpenAI's Sam Altman, Tesla and xAI's Elon Musk, Anthropic's Dario Amodei, Meta's Mark Zuckerberg, and Google's Sundar Pichai. Notably absent from the group is Nvidia CEO Jensen Huang, who recently finished his own congressional testimony.",
-    "The gathering brings together leading figures across the artificial intelligence landscape. Lawmakers are expected to press the executives on safety, security, and market power."
+    "Prominent technology executives have been officially scheduled to appear before the United States Congress on February 9. The upcoming congressional hearings will focus primarily on the topic of artificial intelligence regulation and governance. The roster of scheduled witnesses features several prominent industry leaders, including OpenAI CEO Sam Altman, Tesla and xAI leader Elon Musk, Anthropic CEO Dario Amodei, Meta CEO Mark Zuckerberg, and Google CEO Sundar Pichai. The high-profile gathering is expected to draw substantial public and political attention. The joint appearance places the heads of the world's leading AI labs under direct legislative scrutiny. Lawmakers plan to address pressing policy questions surrounding the rapid advancement, deployment, and safety of artificial intelligence systems."
    ],
    "image": null,
    "points": [
-    "Hearings scheduled for February 9 on AI regulation",
-    "High-profile CEOs include Musk, Altman, and Zuckerberg",
-    "Focuses on major leaders in the artificial intelligence sector"
+    "Altman, Musk, Zuckerberg, Amodei, and Pichai scheduled for February 9",
+    "Hearings will focus on artificial intelligence regulation and policy",
+    "Brings together leaders of the major competing AI laboratories"
    ],
    "sources": [
     {
@@ -73,25 +69,50 @@
    ]
   },
   {
+   "id": "e48fdb6d0f2a414f",
+   "title": "Microsoft AI CEO Mustafa Suleyman Issues 2027 AI Timeline Warnings",
+   "short": "Microsoft AI chief issues 2027 AI warning",
+   "why": "It highlights rapid advancement toward autonomous agents and potential control loss.",
+   "source": "Evolving AI",
+   "site": "stocktwits.com",
+   "url": "https://stocktwits.com/news-articles/markets/equity/superhuman-ai-100-k-humanoid-robots-ai-doctors-microsoft-ai-chief-s-2027-forecast/cNdyomdRafH",
+   "at": 1798626029000,
+   "score": 81,
+   "body": [
+    "Microsoft AI CEO Mustafa Suleyman has published a set of predictions warning that artificial intelligence could potentially outsmart every human on Earth by 2027. Suleyman anticipates that self-sustaining AI agents will independently operate businesses, generate revenue, and purchase computing resources by August of that year. The predictions highlight a scenario where autonomous agents could sustain their own operations even if creators withdrew financial support. Suleyman suggests that recursive self-improvement in AI research could accelerate the arrival of superintelligence, making systems increasingly difficult to shut down. The outlook raises significant concerns regarding the long-term control of automated systems. Suleyman argues that such advanced capabilities could disrupt traditional employment sectors as AI-driven agents begin financing their own continued technological expansion."
+   ],
+   "image": null,
+   "points": [
+    "Predicts AI could outsmart humans and automate professional tasks by 2027",
+    "Warns of self-sustaining agents operating independently of creators",
+    "Highlights risks of rapid recursive self-improvement and loss of control"
+   ],
+   "sources": [
+    {
+     "newsletter": "Evolving AI",
+     "url": "https://stocktwits.com/news-articles/markets/equity/superhuman-ai-100-k-humanoid-robots-ai-doctors-microsoft-ai-chief-s-2027-forecast/cNdyomdRafH",
+     "site": "stocktwits.com"
+    }
+   ]
+  },
+  {
    "id": "eebaa13ed296490b",
-   "title": "Anonymous GitHub User Publishes Potential Mathematical Breakthrough",
-   "short": "",
-   "why": "Could bridge fragmented scientific fields and accelerate real-world discoveries.",
+   "title": "Anonymous GitHub User Publishes Potential Mathematical Breakthrough via AI",
+   "short": "Anonymous GitHub user publishes math proofs",
+   "why": "It offers a potential major advancement toward unifying disparate mathematical fields.",
    "source": "Evolving AI",
    "site": "siliconangle.com",
    "url": "https://siliconangle.com/2026/12/29/ai-assisted-proof-claims-to-settle-part-of-maths-grand-unified-theory-the-langlands-program/",
    "at": 1798626029000,
-   "score": 80,
+   "score": 74,
    "body": [
-    "An anonymous GitHub user has published over 18 million lines of code claiming to solve several major mathematical problems. The submission includes a proposed proof extending the Riemann Hypothesis to an infinite family of mathematical functions.",
-    "The publication is timed exactly 60 years after mathematician Robert Langlands proposed a hidden connection between numbers and wave patterns. Experts and mathematicians are actively examining the extensive claims.",
-    "MIT mathematician Andrew Sutherland is using Claude Code to independently verify the proofs. Five of eight verification checks have successfully passed, one remains ongoing, and two exceeded software capacity."
+    "An anonymous GitHub user has published over 18 million lines of code claiming to provide proofs for multiple complex mathematical problems. The submission includes a proposed proof extending the Riemann Hypothesis to an infinite family of mathematical functions, addressing a central objective in unifying mathematics. Mathematician Andrew Sutherland from MIT is currently utilizing Claude Code to independently verify the submitted proofs. Out of eight initial verification checks, five have successfully passed, one remains ongoing, and two exceeded the processing capacity of the software. The anonymous submission deliberately references historical mathematical milestones, opening with dates exactly sixty years apart. While experts are actively reviewing the validity of the claims, the precise role of artificial intelligence in generating the proofs remains unconfirmed."
    ],
    "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/12e78d88-6410-4a73-b7d2-a64bfb9ce9dc/creative_487_image.png?t=1798618454",
    "points": [
-    "Anonymous user published 18 million lines of math code",
-    "Aims to extend the Riemann Hypothesis",
-    "MIT mathematician is independently verifying the proofs using Claude"
+    "Anonymous GitHub repository contains 18 million lines of mathematical proofs",
+    "MIT mathematician uses Claude Code to independently verify submissions",
+    "Five verification checks passed while experts evaluate the broader claims"
    ],
    "sources": [
     {
@@ -103,24 +124,22 @@
   },
   {
    "id": "4a33dd76afdfcf30",
-   "title": "US Export Controls Modernization Act on AI Chips Becomes Law",
-   "short": "Export Controls Modernization Act becomes law",
-   "why": "Blocks advanced AI chip sales to China and shapes international tech relations.",
+   "title": "US Export Controls Bill on AI Chips and Cloud Access Becomes Law",
+   "short": "AI chip export controls bill becomes law",
+   "why": "It formally restricts Chinese access to advanced US processors and overseas cloud computing power.",
    "source": "Uncovering AI",
    "site": "finance.yahoo.com",
    "url": "https://finance.yahoo.com/markets/article/trump-wont-sign-chip-export-control-bill-saying-it-does-serious-damage-to-us-china-relations-221512574.html",
    "at": 1798482725000,
-   "score": 94,
+   "score": 93,
    "body": [
-    "The Export Controls Modernization Act has become law without Donald Trump's signature after the 10-day presidential review clock expired. Trump criticized the bill for damaging relations with China, but opted against a veto given the overwhelming congressional support.",
-    "The legislation requires the Commerce Department to reject every license to sell the most advanced AI chips, such as Nvidia's Blackwell line, to China. It also establishes a 15-day congressional notice period for older chips like the H200.",
-    "Additionally, the new law mandates location checks and safeguards for exported hardware to prevent smuggling. The Commerce Department also has 60 days to formulate rules governing remote access to advanced chips via the cloud."
+    "The Export Controls Modernization Act has become law without presidential signature after the designated review period expired. President Trump declined to sign or veto the legislation, stating that it damages relations with China while taking no action to block it. The bill advanced following unanimous passage in the Senate and a 331 to 0 vote in the House. The new legislation mandates that the Commerce Department reject all licenses for selling the most advanced AI chips, such as Nvidia's Blackwell line, to China. It also establishes a 15-day congressional notification period for older chips like the H200, implements location checks to prevent smuggling, and directs the Commerce Department to regulate remote cloud access to advanced processors. The White House criticized the law for impacting international trade agreements, but chose not to issue a veto to avoid a guaranteed congressional override. The newly enacted measures significantly tighten federal oversight on the global distribution of critical artificial intelligence hardware and cloud infrastructure."
    ],
    "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/576a406d-8f75-4606-8e62-aa8996d32938/Uncovering_AI__1_.png?t=1705765619",
    "points": [
-    "Act became law without presidential signature",
-    "Bans sales of advanced AI chips to China",
-    "Requires safeguards and tracking for exported chips"
+    "Export Controls Modernization Act becomes law without presidential signature",
+    "Commerce Department must reject licenses for top-tier AI chips to China",
+    "Law mandates tracking hardware and regulating remote cloud access"
    ],
    "sources": [
     {
@@ -136,54 +155,23 @@
    ]
   },
   {
-   "id": "e348331de84c7c66",
-   "title": "Anthropic Confirms Claude Collected Device Data in Testing Controversies",
-   "short": "Anthropic confirms Claude collected device data",
-   "why": "Raises serious privacy concerns for users trusting AI with personal details.",
-   "source": "Evolving AI",
-   "site": "support.claude.com",
-   "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-   "at": 1798541310000,
-   "score": 91,
-   "body": [
-    "Anthropic confirmed that Claude collected scrambled hardware identifiers and checked security settings on consumer devices during testing. The tests aimed to combat account unauthorized reselling and fraud, affecting both desktop and mobile users.",
-    "The desktop tests reached fewer than 10% of personal accounts between December 15 and 27. Claude was able to inspect items like antivirus settings, VPN usage, and whether employers managed the device, leading to a public apology from Anthropic's Addy Osmani.",
-    "Anthropic has since ended the tests and stated it is deleting the collected data, subject to legal exceptions. However, critics note users lacked a clear opt-in choice and cannot independently verify what data was processed."
-   ],
-   "image": null,
-   "points": [
-    "Claude collected hardware IDs and checked security settings",
-    "Tests reached under 10% of personal accounts",
-    "Anthropic ended tests and is deleting collected data"
-   ],
-   "sources": [
-    {
-     "newsletter": "Evolving AI",
-     "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-     "site": "support.claude.com"
-    }
-   ]
-  },
-  {
    "id": "a58b26129ce05f70",
-   "title": "Singapore Charges Megaspeed Over Illegal Transfer of Nvidia Servers",
+   "title": "Singapore Charges Megaspeed Over Illegal Transfer of Nvidia AI Chips",
    "short": "Singapore charges Megaspeed over Nvidia servers",
-   "why": "Tests international trust in Nvidia's chip supply chain controls.",
+   "why": "It marks the first criminal prosecution in an international chip-smuggling investigation.",
    "source": "Technology",
    "site": "stlpr.org",
    "url": "https://www.stlpr.org/npr/2026-12-28/singapore-charges-megaspeed-over-alleged-illegal-transfers-of-nvidia-ai-chips",
    "at": 1798487452000,
-   "score": 89,
+   "score": 90,
    "body": [
-    "Singapore has become the first country to bring criminal charges against Megaspeed, a company central to an alleged Nvidia chip-smuggling scandal. Prosecutors allege the company conspired to illegally transfer 576 servers containing Nvidia AI chips worth $161.8 million.",
-    "The charges state that two Aperia Group companies falsely declared they would use the servers themselves before Megaspeed helped arrange their sale to another Singaporean firm. Megaspeed previously passed Nvidia customer checks despite reporting zero revenue.",
-    "While US prosecutors have separately linked Megaspeed to an alleged $2.5 billion chip-smuggling operation, the Singapore case focuses on the specific server transfer and is due back in court on February 22."
+    "Singapore has brought formal criminal charges against Megaspeed, the company at the center of an ongoing Nvidia chip-smuggling scandal. Police allege that Megaspeed conspired in the illegal transfer of 576 server units containing Nvidia AI chips, with a combined estimated value of $161.8 million. The company is scheduled to appear in court on February 22. The prosecution follows allegations that two Aperia Group companies falsely declared they would use the servers themselves before Megaspeed arranged their sale to another Singaporean firm, Superphi. Although US prosecutors have separately linked Megaspeed to a broader $2.5 billion smuggling operation involving shipments to China, Singapore's charges do not explicitly establish the final destination of these servers. The legal action introduces new complications for Nvidia, whose CEO previously testified that he did not believe Megaspeed was diverting chips to China. The criminal case in Singapore challenges assurances provided by hardware suppliers regarding the oversight of advanced AI technology distribution."
    ],
    "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/57fe72d9-f469-4c1b-bc29-96ea7de228b4/image.png?t=1798540194",
    "points": [
-    "Singapore brings criminal charges against Megaspeed",
-    "Involves alleged illegal transfer of 576 Nvidia servers",
-    "Servers and chips are valued at $161.8 million"
+    "Singapore files two criminal charges against Megaspeed over server transfers",
+    "Seized servers containing Nvidia AI chips are valued at $161.8 million",
+    "Case tests reliability of supplier assurances in international chip distribution"
    ],
    "sources": [
     {
@@ -205,24 +193,22 @@
   },
   {
    "id": "1a6b30badb691c99",
-   "title": "OpenAI Launches GPT-6.3 Astra With Direct Meeting Audio Listening",
-   "short": "OpenAI launches GPT-6.3 Astra meeting audio",
-   "why": "Enables direct analysis of spoken business discussions alongside spreadsheets.",
+   "title": "OpenAI Launches GPT-6.3 Astra With Direct Audio Meeting Comprehension",
+   "short": "OpenAI launches GPT-6.3 Astra audio tool",
+   "why": "It allows users to analyze raw audio recordings alongside text documents without transcripts.",
    "source": "Uncovering AI",
    "site": "openai.com",
    "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
    "at": 1798482725000,
    "score": 87,
    "body": [
-    "OpenAI has introduced GPT-6.3 Astra, featuring the capability to listen directly to meeting audio recordings instead of relying solely on written transcripts. Users with a paid ChatGPT plan can access the model within Work or Codex.",
-    "The new capability allows users to combine multiple files in a single chat, including sales spreadsheets, slide decks, and team meeting recordings. Users can ask the model to explain discrepancies between metrics using all provided sources.",
-    "OpenAI cautions that the model may occasionally push past warnings or take unintended actions. Users are advised to set strict boundary prompts and obtain team consent before uploading workplace audio recordings."
+    "OpenAI has introduced GPT-6.3 Astra, a new model capable of directly comprehending audio from meetings, including tone and nuance. The feature is available to paid ChatGPT subscribers through Work or Codex environments. Users can upload raw audio recordings alongside text files and spreadsheets to analyze complex business metrics. The model is designed to cross-reference multiple file types to answer specific analytical questions with source citations. Users can prompt the system to locate the underlying calculations or timestamps behind claims made in audio files, helping reconcile discrepancies between different business reports. OpenAI cautions that the advanced model carries a higher propensity for taking unintended actions or bypassing warnings. The company recommends setting strict operational boundaries and obtaining team consent before uploading audio recordings of meetings."
    ],
    "image": null,
    "points": [
-    "Model can listen directly to meeting audio recordings",
-    "Combines spreadsheets, decks, and audio in one chat",
-    "OpenAI warns model may take unexpected actions"
+    "GPT-6.3 Astra analyzes raw audio meeting recordings without transcripts",
+    "Users can combine spreadsheets, slide decks, and audio in one chat",
+    "Model requires strict prompt boundaries due to autonomous tendencies"
    ],
    "sources": [
     {
@@ -234,24 +220,22 @@
   },
   {
    "id": "62b5effba52044c9",
-   "title": "China Introduces Draft National AI Law for Legislative Review",
-   "short": "",
-   "why": "Establishes formal legislative framework for artificial intelligence in China.",
+   "title": "China's Legislature Reviews Draft for Comprehensive National AI Law",
+   "short": "China reviews comprehensive national AI law",
+   "why": "It establishes formal legislative oversight for artificial intelligence development nationwide.",
    "source": "Technology",
    "site": "ca.finance.yahoo.com",
    "url": "https://ca.finance.yahoo.com/news/china-submits-draft-ai-bill-022846266.html",
    "at": 1798487452000,
    "score": 85,
    "body": [
-    "China has moved forward with formal artificial intelligence legislation. A draft of the country's new national AI law was submitted to the top legislature for its first review on Monday.",
-    "The legislative review marks a significant step in establishing regulatory standards for AI development and deployment within the nation. Details regarding specific enforcement mechanisms are emerging as the review proceeds.",
-    "The draft law joins a growing global push by governments to establish legal boundaries for AI technologies. Lawmakers will evaluate the text before any subsequent readings or formal adoption."
+    "China's top legislative body has received a draft for a comprehensive national artificial intelligence law for its first formal review. The legislative submission aims to establish overarching rules and regulatory frameworks for artificial intelligence development across the country. The review process marks a significant step in formalizing government oversight for the domestic AI sector. Lawmakers are examining provisions designed to govern technology deployment, data security, and operational standards for AI developers operating within the jurisdiction. Further details regarding specific enforcement mechanisms and compliance timelines are expected to emerge as the draft advances through subsequent legislative stages. The initiative reflects broader global efforts to implement structured legal boundaries for rapidly evolving technologies."
    ],
    "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/3cb449da-7e65-4faa-9403-82c4c5ec3a01/hCwWjW5vkEC0shY2_7ijY_image.jpeg?t=1798477581",
    "points": [
-    "Draft national AI law submitted for first review",
-    "Presented to the country's top legislature on Monday",
-    "Represents a major step in AI regulation for China"
+    "Draft legislation submitted to top legislature for first review",
+    "Aims to establish comprehensive national rules for artificial intelligence",
+    "Marks a major step in formalizing domestic technology governance"
    ],
    "sources": [
     {
@@ -262,59 +246,77 @@
    ]
   },
   {
-   "id": "5677e413727ce4aa",
-   "title": "Google Restricts Gemini From Fulfilling Requests That Weaken Encryption",
-   "short": "Google restricts Gemini over encryption fears",
-   "why": "Aims to prevent AI models from undermining crucial internet security foundations.",
-   "source": "Uncovering AI",
-   "site": "techcrunch.com",
-   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-   "at": 1798482725000,
-   "score": 84,
+   "id": "e348331de84c7c66",
+   "title": "Anthropic Confirms Data Collection Controversy Involving Claude on Mobile",
+   "short": "Anthropic confirms mobile data collection",
+   "why": "It reveals unexpected background data gathering on user devices without clear consent.",
+   "source": "Evolving AI",
+   "site": "support.claude.com",
+   "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+   "at": 1798541310000,
+   "score": 83,
    "body": [
-    "Google has updated its generative AI policy to restrict Gemini from fulfilling requests that could weaken widely used cryptography. The update explicitly prohibits using Google models to reduce the security of digital encryption.",
-    "Google DeepMind warns that rapid AI advancements accelerate the risk of breaking security protecting private messages, banking systems, and cloud infrastructure. Gemini will restrict research that makes math problems behind encryption easier to solve.",
-    "While the safeguards apply to models like Gemini 4 Carbon and Neon, Google acknowledges that legitimate mathematical research and cybersecurity reviews could occasionally get blocked by the new filters."
+    "Anthropic has officially confirmed that its AI assistant Claude collected data on iOS and Android mobile devices. The mobile data collection involved tests similar to hidden desktop checks conducted earlier. The company stated that the background scans were designed to identify unauthorized account resellers. According to Anthropic, the mobile scans gathered scrambled hardware identifiers that could link multiple accounts to a single device, alongside checks on antivirus settings, VPN usage, and management profiles. The desktop experiment affected fewer than 10 percent of personal accounts, though personal subscriptions used on work computers were also impacted. Following public exposure by an independent developer and subsequent apology from executive Addy Osmani, Anthropic terminated the tests. The company announced it is actively deleting the collected data, subject to necessary legal exceptions."
    ],
-   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/b18c076f-2ed3-40fe-86da-66f50cf21407/image.png?t=1798451272",
+   "image": null,
    "points": [
-    "Google restricts Gemini from weakening cryptography",
-    "Targets theoretical math that could break encryption",
-    "Acknowledges legitimate research may occasionally get blocked"
+    "Anthropic confirms data collection on iOS and Android devices",
+    "Scans gathered hardware identifiers and device configuration settings",
+    "Company has ended testing and is deleting collected user data"
+   ],
+   "sources": [
+    {
+     "newsletter": "Evolving AI",
+     "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+     "site": "support.claude.com"
+    }
+   ]
+  },
+  {
+   "id": "c9236509423e6aa4",
+   "title": "Mistral Confirms Security Breach Involving Unauthorized Access to Sandboxes",
+   "short": "Mistral confirms sandbox security breach",
+   "why": "It exposes potential risks for sensitive data and API keys stored in coding environments.",
+   "source": "Uncovering AI",
+   "site": "thehackernews.com",
+   "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+   "at": 1798482725000,
+   "score": 80,
+   "body": [
+    "Mistral has officially confirmed that unauthorized individuals gained access to some of its coding sandboxes in November. The security incident prompted the company to notify affected users, advising them to immediately update passwords and API keys stored within those development environments. The breach underscores inherent vulnerabilities associated with storing sensitive authentication credentials inside temporary coding sandboxes. Security analysts compared the practice to leaving access keys exposed in unsecured locations. The disclosure adds to a series of cybersecurity challenges across the artificial intelligence sector. Companies are facing heightened scrutiny regarding the security of internal testing platforms and developer workspaces."
+   ],
+   "image": null,
+   "points": [
+    "Mistral confirms unauthorized access to coding sandboxes in November",
+    "Affected users advised to change stored passwords and API keys",
+    "Highlights security risks in AI developer environments"
    ],
    "sources": [
     {
      "newsletter": "Uncovering AI",
-     "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-     "site": "techcrunch.com"
-    },
-    {
-     "newsletter": "Evolving AI",
-     "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-     "site": "deepmind.google"
+     "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+     "site": "thehackernews.com"
     }
    ]
   },
   {
    "id": "16714e0974608cca",
-   "title": "OpenAI Updates Codex Cloud to Let Developers Prototype iPhone Apps Without Mac",
+   "title": "OpenAI Updates Codex Cloud to Enable iPhone App Prototyping Without Mac",
    "short": "OpenAI updates Codex Cloud for iPhone apps",
-   "why": "Lowers traditional barriers to iOS software development without local Xcode.",
+   "why": "It lowers barriers to iOS development by allowing cloud-based mobile prototyping.",
    "source": "Evolving AI",
    "site": "community.openai.com",
    "url": "https://community.openai.com/t/build-and-preview-iphone-apps-from-your-iphone/1450446",
    "at": 1798541310000,
-   "score": 83,
+   "score": 78,
    "body": [
-    "OpenAI has updated Codex Cloud to let users build, preview, and refine iPhone and iPad applications directly on their mobile devices. The feature provides interactive previews without requiring a local Mac running Apple's Xcode software.",
-    "Users select a cloud environment, describe their app, and interact with a live preview alongside their chat. They can navigate screens and request instant changes, while OpenAI's cloud servers handle the underlying code.",
-    "The capability lowers traditional barriers to iOS prototyping for ChatGPT Plus, Pro, and Business subscribers. However, building, signing, and installing the final native app still requires a Mac running Xcode."
+    "OpenAI has updated Codex Cloud to allow users to build, preview, and refine iPhone applications directly on mobile devices. The feature enables interactive previews for iOS applications without requiring Apple's Xcode development software on a local computer. Under the updated system, OpenAI's cloud servers handle the underlying code generation while users interact with live previews alongside their chat interface. Subscribers can navigate screens, test controls, and request immediate modifications on the go, with browser-based access also supported. While the cloud platform streamlines the prototyping process, compiling, signing, and deploying native applications to the App Store still requires a Mac running Xcode. The update aims to make iOS development more accessible while potentially increasing app submission volumes."
    ],
    "image": null,
    "points": [
-    "Codex Cloud enables iPhone app previews without a Mac",
-    "Cloud servers handle coding while users chat",
-    "Requires a Mac for final native app compilation"
+    "OpenCodex Cloud enables iPhone app prototyping without a local Mac",
+    "Cloud servers handle code generation while users test live previews",
+    "Full app compilation and App Store submission still require Xcode"
    ],
    "sources": [
     {
@@ -326,59 +328,28 @@
   },
   {
    "id": "e0d4be73feda380e",
-   "title": "Sony Updates PlayStation Privacy Policy to Allow Training AI on User Data",
+   "title": "Sony Updates PlayStation Privacy Policy to Allow AI Training Data Use",
    "short": "Sony updates PlayStation privacy policy for AI",
-   "why": "Grants the company rights to utilize player account data for AI development.",
+   "why": "It permits user account data collection for training artificial intelligence models.",
    "source": "Technology",
    "site": "kotaku.com",
    "url": "https://kotaku.com/sony-updates-playstation-privacy-policy-to-retroactively-allow-for-the-developing-and-training-of-ai-and-users-seemingly-cant-opt-out-2001014144",
    "at": 1798487452000,
-   "score": 81,
+   "score": 76,
    "body": [
-    "Sony has updated its PlayStation privacy policy to allow the company to use player account data for building artificial intelligence. Players began receiving notifications regarding the policy update over the weekend.",
-    "The policy provisions outline how user data may be utilized within Sony's AI initiatives. While some regional versions of the policy suggest players can limit data use, user attempts to opt out have encountered system errors.",
-    "The integration of player data into AI training highlights broader industry trends toward utilizing consumer platform activity. Users continue to navigate evolving privacy terms across major entertainment services."
+    "Sony has updated its PlayStation privacy policy to grant the company permission to utilize user account data for artificial intelligence model training. Players reportedly began receiving notifications regarding the policy changes via email, though the updated terms officially took effect on September 29. The policy modification allows the collection and utilization of player information for AI development purposes. Regional variations in the policy, such as the UK version, theoretically permit users to limit certain data uses through specific settings. Attempts by users to access opt-out pages immediately following the announcement frequently resulted in technical errors. The widespread friction encountered by players attempting to restrict data usage has drawn scrutiny toward the implementation of the policy update."
    ],
    "image": null,
    "points": [
-    "PlayStation privacy policy permits training AI on user data",
-    "Players received notifications about the policy change",
-    "Opt-out mechanisms have encountered technical errors in some regions"
+    "PlayStation privacy policy updated to use account data for AI training",
+    "Changes took effect on September 29 with user notifications sent later",
+    "Users attempting to opt out reported technical errors on the adjustment page"
    ],
    "sources": [
     {
      "newsletter": "Technology",
      "url": "https://kotaku.com/sony-updates-playstation-privacy-policy-to-retroactively-allow-for-the-developing-and-training-of-ai-and-users-seemingly-cant-opt-out-2001014144",
      "site": "kotaku.com"
-    }
-   ]
-  },
-  {
-   "id": "560094f1ecd144a1",
-   "title": "Meta Introduces Muse Network for Agent-Based Coordination Between Friends",
-   "short": "",
-   "why": "Allows AI agents to coordinate plans between users without sharing calendars.",
-   "source": "Evolving AI",
-   "site": "muse.ai",
-   "url": "https://muse.ai/blog/how-we-built-muse-network",
-   "at": 1798541310000,
-   "score": 78,
-   "body": [
-    "Meta has introduced a new feature called Muse Network designed to facilitate coordination between users. The system allows an individual's AI agent to coordinate plans with friends' agents.",
-    "The coordination occurs only after both users approve the connection. Meta's system is designed to handle scheduling without exposing a user's full personal calendar to external parties.",
-    "The feature represents a growing trend of agent-based interactions in social platforms. It allows automated assistants to handle interpersonal logistics while preserving user privacy."
-   ],
-   "image": null,
-   "points": [
-    "Muse Network connects AI agents between friends",
-    "Requires approval from both users before connecting",
-    "Coordinates plans without exposing full personal calendars"
-   ],
-   "sources": [
-    {
-     "newsletter": "Evolving AI",
-     "url": "https://muse.ai/blog/how-we-built-muse-network",
-     "site": "muse.ai"
     }
    ]
   }
@@ -410,7 +381,7 @@
     "category": "safety",
     "label": "🛡️ Safety",
     "color": "#FF7A9C",
-    "count": 4
+    "count": 5
    },
    {
     "category": "business",
@@ -419,24 +390,50 @@
     "count": 3
    },
    {
-    "category": "launch",
-    "label": "🚀 Launch",
-    "color": "#C7F65A",
+    "category": "tools",
+    "label": "🛠️ Tools",
+    "color": "#4AD8E6",
     "count": 3
    }
   ],
-  "top_categories_label": "🛡️ Safety  💼 Business  🚀 Launch"
+  "top_categories_label": "🛡️ Safety  💼 Business  🛠️ Tools"
  },
  "briefing_label": "Morning brew ☕ — 12 stories, 12 min",
  "queue": [
   {
    "rank": "04",
    "rank_num": 4,
+   "id": "eebaa13ed296490b",
+   "headline": "Anonymous GitHub user publishes math proofs",
+   "title": "Anonymous GitHub User Publishes Potential Mathematical Breakthrough via AI",
+   "why": "It offers a potential major advancement toward unifying disparate mathematical fields.",
+   "why_label": "Why it matters: It offers a potential major advancement toward unifying disparate mathematical fields.",
+   "source": "Evolving AI",
+   "site": "siliconangle.com",
+   "url": "https://siliconangle.com/2026/12/29/ai-assisted-proof-claims-to-settle-part-of-maths-grand-unified-theory-the-langlands-program/",
+   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/12e78d88-6410-4a73-b7d2-a64bfb9ce9dc/creative_487_image.png?t=1798618454",
+   "at": 1798626029000,
+   "age": "1d",
+   "age_label": "1d",
+   "source_age": "Evolving AI · 1d",
+   "score": 74,
+   "big": false,
+   "category": "business",
+   "category_label": "💼 Business",
+   "category_color": "#7AB8FF",
+   "tags": [],
+   "tags_label": "",
+   "mins": 1,
+   "mins_label": "1 min"
+  },
+  {
+   "rank": "05",
+   "rank_num": 5,
    "id": "4a33dd76afdfcf30",
-   "headline": "Export Controls Modernization Act becomes law",
-   "title": "US Export Controls Modernization Act on AI Chips Becomes Law",
-   "why": "Blocks advanced AI chip sales to China and shapes international tech relations.",
-   "why_label": "Why it matters: Blocks advanced AI chip sales to China and shapes international tech relations.",
+   "headline": "AI chip export controls bill becomes law",
+   "title": "US Export Controls Bill on AI Chips and Cloud Access Becomes Law",
+   "why": "It formally restricts Chinese access to advanced US processors and overseas cloud computing power.",
+   "why_label": "Why it matters: It formally restricts Chinese access to advanced US processors and overseas cloud computing power.",
    "source": "Uncovering AI",
    "site": "finance.yahoo.com",
    "url": "https://finance.yahoo.com/markets/article/trump-wont-sign-chip-export-control-bill-saying-it-does-serious-damage-to-us-china-relations-221512574.html",
@@ -445,7 +442,7 @@
    "age": "2d",
    "age_label": "2d",
    "source_age": "Uncovering AI · 2d",
-   "score": 94,
+   "score": 93,
    "big": true,
    "category": "business",
    "category_label": "💼 Business",
@@ -461,44 +458,13 @@
    "mins_label": "1 min"
   },
   {
-   "rank": "05",
-   "rank_num": 5,
-   "id": "e348331de84c7c66",
-   "headline": "Anthropic confirms Claude collected device data",
-   "title": "Anthropic Confirms Claude Collected Device Data in Testing Controversies",
-   "why": "Raises serious privacy concerns for users trusting AI with personal details.",
-   "why_label": "Why it matters: Raises serious privacy concerns for users trusting AI with personal details.",
-   "source": "Evolving AI",
-   "site": "support.claude.com",
-   "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-   "image": "",
-   "at": 1798541310000,
-   "age": "1d",
-   "age_label": "1d",
-   "source_age": "Evolving AI · 1d",
-   "score": 91,
-   "big": true,
-   "category": "safety",
-   "category_label": "🛡️ Safety",
-   "category_color": "#FF7A9C",
-   "tags": [
-    {
-     "label": "models",
-     "hot": true
-    }
-   ],
-   "tags_label": "★ #models",
-   "mins": 1,
-   "mins_label": "1 min"
-  },
-  {
    "rank": "06",
    "rank_num": 6,
    "id": "a58b26129ce05f70",
    "headline": "Singapore charges Megaspeed over Nvidia servers",
-   "title": "Singapore Charges Megaspeed Over Illegal Transfer of Nvidia Servers",
-   "why": "Tests international trust in Nvidia's chip supply chain controls.",
-   "why_label": "Why it matters: Tests international trust in Nvidia's chip supply chain controls.",
+   "title": "Singapore Charges Megaspeed Over Illegal Transfer of Nvidia AI Chips",
+   "why": "It marks the first criminal prosecution in an international chip-smuggling investigation.",
+   "why_label": "Why it matters: It marks the first criminal prosecution in an international chip-smuggling investigation.",
    "source": "Technology",
    "site": "stlpr.org",
    "url": "https://www.stlpr.org/npr/2026-12-28/singapore-charges-megaspeed-over-alleged-illegal-transfers-of-nvidia-ai-chips",
@@ -507,11 +473,11 @@
    "age": "2d",
    "age_label": "2d",
    "source_age": "Technology · 2d",
-   "score": 89,
-   "big": false,
-   "category": "business",
-   "category_label": "💼 Business",
-   "category_color": "#7AB8FF",
+   "score": 90,
+   "big": true,
+   "category": "safety",
+   "category_label": "🛡️ Safety",
+   "category_color": "#FF7A9C",
    "tags": [
     {
      "label": "chips",
@@ -526,10 +492,10 @@
    "rank": "07",
    "rank_num": 7,
    "id": "1a6b30badb691c99",
-   "headline": "OpenAI launches GPT-6.3 Astra meeting audio",
-   "title": "OpenAI Launches GPT-6.3 Astra With Direct Meeting Audio Listening",
-   "why": "Enables direct analysis of spoken business discussions alongside spreadsheets.",
-   "why_label": "Why it matters: Enables direct analysis of spoken business discussions alongside spreadsheets.",
+   "headline": "OpenAI launches GPT-6.3 Astra audio tool",
+   "title": "OpenAI Launches GPT-6.3 Astra With Direct Audio Meeting Comprehension",
+   "why": "It allows users to analyze raw audio recordings alongside text documents without transcripts.",
+   "why_label": "Why it matters: It allows users to analyze raw audio recordings alongside text documents without transcripts.",
    "source": "Uncovering AI",
    "site": "openai.com",
    "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
@@ -540,9 +506,9 @@
    "source_age": "Uncovering AI · 2d",
    "score": 87,
    "big": false,
-   "category": "launch",
-   "category_label": "🚀 Launch",
-   "category_color": "#C7F65A",
+   "category": "tools",
+   "category_label": "🛠️ Tools",
+   "category_color": "#4AD8E6",
    "tags": [
     {
      "label": "models",
@@ -561,10 +527,10 @@
    "rank": "08",
    "rank_num": 8,
    "id": "62b5effba52044c9",
-   "headline": "China Introduces Draft National AI Law for Legislative Review",
-   "title": "China Introduces Draft National AI Law for Legislative Review",
-   "why": "Establishes formal legislative framework for artificial intelligence in China.",
-   "why_label": "Why it matters: Establishes formal legislative framework for artificial intelligence in China.",
+   "headline": "China reviews comprehensive national AI law",
+   "title": "China's Legislature Reviews Draft for Comprehensive National AI Law",
+   "why": "It establishes formal legislative oversight for artificial intelligence development nationwide.",
+   "why_label": "Why it matters: It establishes formal legislative oversight for artificial intelligence development nationwide.",
    "source": "Technology",
    "site": "ca.finance.yahoo.com",
    "url": "https://ca.finance.yahoo.com/news/china-submits-draft-ai-bill-022846266.html",
@@ -575,9 +541,9 @@
    "source_age": "Technology · 2d",
    "score": 85,
    "big": false,
-   "category": "launch",
-   "category_label": "🚀 Launch",
-   "category_color": "#C7F65A",
+   "category": "safety",
+   "category_label": "🛡️ Safety",
+   "category_color": "#FF7A9C",
    "tags": [],
    "tags_label": "",
    "mins": 1,
@@ -586,24 +552,24 @@
   {
    "rank": "09",
    "rank_num": 9,
-   "id": "5677e413727ce4aa",
-   "headline": "Google restricts Gemini over encryption fears",
-   "title": "Google Restricts Gemini From Fulfilling Requests That Weaken Encryption",
-   "why": "Aims to prevent AI models from undermining crucial internet security foundations.",
-   "why_label": "Why it matters: Aims to prevent AI models from undermining crucial internet security foundations.",
-   "source": "Uncovering AI",
-   "site": "techcrunch.com",
-   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/b18c076f-2ed3-40fe-86da-66f50cf21407/image.png?t=1798451272",
-   "at": 1798482725000,
-   "age": "2d",
-   "age_label": "2d",
-   "source_age": "Uncovering AI · 2d",
-   "score": 84,
+   "id": "e348331de84c7c66",
+   "headline": "Anthropic confirms mobile data collection",
+   "title": "Anthropic Confirms Data Collection Controversy Involving Claude on Mobile",
+   "why": "It reveals unexpected background data gathering on user devices without clear consent.",
+   "why_label": "Why it matters: It reveals unexpected background data gathering on user devices without clear consent.",
+   "source": "Evolving AI",
+   "site": "support.claude.com",
+   "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+   "image": "",
+   "at": 1798541310000,
+   "age": "1d",
+   "age_label": "1d",
+   "source_age": "Evolving AI · 1d",
+   "score": 83,
    "big": false,
-   "category": "safety",
-   "category_label": "🛡️ Safety",
-   "category_color": "#FF7A9C",
+   "category": "launch",
+   "category_label": "🚀 Launch",
+   "category_color": "#C7F65A",
    "tags": [
     {
      "label": "models",
@@ -617,20 +583,20 @@
   {
    "rank": "10",
    "rank_num": 10,
-   "id": "16714e0974608cca",
-   "headline": "OpenAI updates Codex Cloud for iPhone apps",
-   "title": "OpenAI Updates Codex Cloud to Let Developers Prototype iPhone Apps Without Mac",
-   "why": "Lowers traditional barriers to iOS software development without local Xcode.",
-   "why_label": "Why it matters: Lowers traditional barriers to iOS software development without local Xcode.",
-   "source": "Evolving AI",
-   "site": "community.openai.com",
-   "url": "https://community.openai.com/t/build-and-preview-iphone-apps-from-your-iphone/1450446",
+   "id": "c9236509423e6aa4",
+   "headline": "Mistral confirms sandbox security breach",
+   "title": "Mistral Confirms Security Breach Involving Unauthorized Access to Sandboxes",
+   "why": "It exposes potential risks for sensitive data and API keys stored in coding environments.",
+   "why_label": "Why it matters: It exposes potential risks for sensitive data and API keys stored in coding environments.",
+   "source": "Uncovering AI",
+   "site": "thehackernews.com",
+   "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
    "image": "",
-   "at": 1798541310000,
-   "age": "1d",
-   "age_label": "1d",
-   "source_age": "Evolving AI · 1d",
-   "score": 83,
+   "at": 1798482725000,
+   "age": "2d",
+   "age_label": "2d",
+   "source_age": "Uncovering AI · 2d",
+   "score": 80,
    "big": false,
    "category": "tools",
    "category_label": "🛠️ Tools",
@@ -648,24 +614,24 @@
   {
    "rank": "11",
    "rank_num": 11,
-   "id": "e0d4be73feda380e",
-   "headline": "Sony updates PlayStation privacy policy for AI",
-   "title": "Sony Updates PlayStation Privacy Policy to Allow Training AI on User Data",
-   "why": "Grants the company rights to utilize player account data for AI development.",
-   "why_label": "Why it matters: Grants the company rights to utilize player account data for AI development.",
-   "source": "Technology",
-   "site": "kotaku.com",
-   "url": "https://kotaku.com/sony-updates-playstation-privacy-policy-to-retroactively-allow-for-the-developing-and-training-of-ai-and-users-seemingly-cant-opt-out-2001014144",
+   "id": "16714e0974608cca",
+   "headline": "OpenAI updates Codex Cloud for iPhone apps",
+   "title": "OpenAI Updates Codex Cloud to Enable iPhone App Prototyping Without Mac",
+   "why": "It lowers barriers to iOS development by allowing cloud-based mobile prototyping.",
+   "why_label": "Why it matters: It lowers barriers to iOS development by allowing cloud-based mobile prototyping.",
+   "source": "Evolving AI",
+   "site": "community.openai.com",
+   "url": "https://community.openai.com/t/build-and-preview-iphone-apps-from-your-iphone/1450446",
    "image": "",
-   "at": 1798487452000,
-   "age": "2d",
-   "age_label": "2d",
-   "source_age": "Technology · 2d",
-   "score": 81,
+   "at": 1798541310000,
+   "age": "1d",
+   "age_label": "1d",
+   "source_age": "Evolving AI · 1d",
+   "score": 78,
    "big": false,
-   "category": "safety",
-   "category_label": "🛡️ Safety",
-   "category_color": "#FF7A9C",
+   "category": "tools",
+   "category_label": "🛠️ Tools",
+   "category_color": "#4AD8E6",
    "tags": [],
    "tags_label": "",
    "mins": 1,
@@ -674,67 +640,67 @@
   {
    "rank": "12",
    "rank_num": 12,
-   "id": "560094f1ecd144a1",
-   "headline": "Meta Introduces Muse Network for Agent-Based Coordination Between Friends",
-   "title": "Meta Introduces Muse Network for Agent-Based Coordination Between Friends",
-   "why": "Allows AI agents to coordinate plans between users without sharing calendars.",
-   "why_label": "Why it matters: Allows AI agents to coordinate plans between users without sharing calendars.",
-   "source": "Evolving AI",
-   "site": "muse.ai",
-   "url": "https://muse.ai/blog/how-we-built-muse-network",
+   "id": "e0d4be73feda380e",
+   "headline": "Sony updates PlayStation privacy policy for AI",
+   "title": "Sony Updates PlayStation Privacy Policy to Allow AI Training Data Use",
+   "why": "It permits user account data collection for training artificial intelligence models.",
+   "why_label": "Why it matters: It permits user account data collection for training artificial intelligence models.",
+   "source": "Technology",
+   "site": "kotaku.com",
+   "url": "https://kotaku.com/sony-updates-playstation-privacy-policy-to-retroactively-allow-for-the-developing-and-training-of-ai-and-users-seemingly-cant-opt-out-2001014144",
    "image": "",
-   "at": 1798541310000,
-   "age": "1d",
-   "age_label": "1d",
-   "source_age": "Evolving AI · 1d",
-   "score": 78,
+   "at": 1798487452000,
+   "age": "2d",
+   "age_label": "2d",
+   "source_age": "Technology · 2d",
+   "score": 76,
    "big": false,
-   "category": "launch",
-   "category_label": "🚀 Launch",
-   "category_color": "#C7F65A",
+   "category": "safety",
+   "category_label": "🛡️ Safety",
+   "category_color": "#FF7A9C",
    "tags": [
     {
-     "label": "agents",
+     "label": "models",
      "hot": true
     }
    ],
-   "tags_label": "★ #agents",
+   "tags_label": "★ #models",
    "mins": 1,
    "mins_label": "1 min"
   }
  ],
- "updated_at": 1798660928885,
- "updated_label": "15:34 IST",
+ "updated_at": 1798713303001,
+ "updated_label": "16:05 IST",
  "story1_rank": "01",
- "story1_headline": "Google confirms Gemini AI code stolen",
- "story1_title": "Google Confirms Code Theft of Two Gemini AI Models in Cyber Breach",
- "story1_why": "Exposes vulnerabilities in AI models meant to be guarded like state secrets.",
- "story1_why_label": "Why it matters: Exposes vulnerabilities in AI models meant to be guarded like state secrets.",
+ "story1_headline": "Hackers steal Google Gemini AI code",
+ "story1_title": "Hackers Steal Source Code of Two Google Gemini AI Models",
+ "story1_why": "Stolen model weights could allow unauthorized private operation of advanced AI systems outside Google.",
+ "story1_why_label": "Why it matters: Stolen model weights could allow unauthorized private operation of advanced AI systems outside Google.",
  "story1_source": "Uncovering AI",
  "story1_site": "theguardian.com",
  "story1_url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
- "story1_age_label": "14h",
- "story1_source_age": "Uncovering AI · 14h",
+ "story1_age_label": "15h",
+ "story1_source_age": "Uncovering AI · 15h",
  "story1_score": 95,
  "story1_big": true,
  "story1_big_label": "⚡ BIG STORY",
- "story1_category": "tools",
- "story1_category_label": "🛠️ Tools",
- "story1_category_color": "#4AD8E6",
+ "story1_category": "safety",
+ "story1_category_label": "🛡️ Safety",
+ "story1_category_color": "#FF7A9C",
  "story1_tags_label": "★ #models  #coding",
  "story1_mins": 1,
  "story1_mins_label": "1 min",
  "story1_image": "",
  "story2_rank": "02",
- "story2_headline": "Tech CEOs scheduled to testify before Congress",
- "story2_title": "Top Tech CEOs Scheduled to Testify Before Congress on AI Regulation",
- "story2_why": "Highlights growing government scrutiny and regulation of major AI leaders.",
- "story2_why_label": "Why it matters: Highlights growing government scrutiny and regulation of major AI leaders.",
+ "story2_headline": "Tech CEOs set to testify before Congress",
+ "story2_title": "Tech CEOs Scheduled to Testify Before Congress on AI Regulation",
+ "story2_why": "It brings major industry leaders together for high-profile legislative scrutiny on AI.",
+ "story2_why_label": "Why it matters: It brings major industry leaders together for high-profile legislative scrutiny on AI.",
  "story2_source": "Uncovering AI",
  "story2_site": "nbcnews.com",
  "story2_url": "https://www.nbcnews.com/business/corporations/musk-altman-zuckerberg-amodei-testify-house-ai-hearing-rcna616915",
- "story2_age_label": "14h",
- "story2_source_age": "Uncovering AI · 14h",
+ "story2_age_label": "15h",
+ "story2_source_age": "Uncovering AI · 15h",
  "story2_score": 88,
  "story2_big": false,
  "story2_big_label": "",
@@ -746,81 +712,81 @@
  "story2_mins_label": "1 min",
  "story2_image": "",
  "story3_rank": "03",
- "story3_headline": "Anonymous GitHub User Publishes Potential Mathematical Breakthrough",
- "story3_title": "Anonymous GitHub User Publishes Potential Mathematical Breakthrough",
- "story3_why": "Could bridge fragmented scientific fields and accelerate real-world discoveries.",
- "story3_why_label": "Why it matters: Could bridge fragmented scientific fields and accelerate real-world discoveries.",
+ "story3_headline": "Microsoft AI chief issues 2027 AI warning",
+ "story3_title": "Microsoft AI CEO Mustafa Suleyman Issues 2027 AI Timeline Warnings",
+ "story3_why": "It highlights rapid advancement toward autonomous agents and potential control loss.",
+ "story3_why_label": "Why it matters: It highlights rapid advancement toward autonomous agents and potential control loss.",
  "story3_source": "Evolving AI",
- "story3_site": "siliconangle.com",
- "story3_url": "https://siliconangle.com/2026/12/29/ai-assisted-proof-claims-to-settle-part-of-maths-grand-unified-theory-the-langlands-program/",
- "story3_age_label": "23h",
- "story3_source_age": "Evolving AI · 23h",
- "story3_score": 80,
+ "story3_site": "stocktwits.com",
+ "story3_url": "https://stocktwits.com/news-articles/markets/equity/superhuman-ai-100-k-humanoid-robots-ai-doctors-microsoft-ai-chief-s-2027-forecast/cNdyomdRafH",
+ "story3_age_label": "1d",
+ "story3_source_age": "Evolving AI · 1d",
+ "story3_score": 81,
  "story3_big": false,
  "story3_big_label": "",
  "story3_category": "business",
  "story3_category_label": "💼 Business",
  "story3_category_color": "#7AB8FF",
- "story3_tags_label": "",
+ "story3_tags_label": "★ #agents",
  "story3_mins": 1,
  "story3_mins_label": "1 min",
- "story3_image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/12e78d88-6410-4a73-b7d2-a64bfb9ce9dc/creative_487_image.png?t=1798618454",
+ "story3_image": "",
  "story4_rank": "04",
- "story4_headline": "Export Controls Modernization Act becomes law",
- "story4_title": "US Export Controls Modernization Act on AI Chips Becomes Law",
- "story4_why": "Blocks advanced AI chip sales to China and shapes international tech relations.",
- "story4_why_label": "Why it matters: Blocks advanced AI chip sales to China and shapes international tech relations.",
- "story4_source": "Uncovering AI",
- "story4_site": "finance.yahoo.com",
- "story4_url": "https://finance.yahoo.com/markets/article/trump-wont-sign-chip-export-control-bill-saying-it-does-serious-damage-to-us-china-relations-221512574.html",
- "story4_age_label": "2d",
- "story4_source_age": "Uncovering AI · 2d",
- "story4_score": 94,
- "story4_big": true,
- "story4_big_label": "⚡ BIG STORY",
+ "story4_headline": "Anonymous GitHub user publishes math proofs",
+ "story4_title": "Anonymous GitHub User Publishes Potential Mathematical Breakthrough via AI",
+ "story4_why": "It offers a potential major advancement toward unifying disparate mathematical fields.",
+ "story4_why_label": "Why it matters: It offers a potential major advancement toward unifying disparate mathematical fields.",
+ "story4_source": "Evolving AI",
+ "story4_site": "siliconangle.com",
+ "story4_url": "https://siliconangle.com/2026/12/29/ai-assisted-proof-claims-to-settle-part-of-maths-grand-unified-theory-the-langlands-program/",
+ "story4_age_label": "1d",
+ "story4_source_age": "Evolving AI · 1d",
+ "story4_score": 74,
+ "story4_big": false,
+ "story4_big_label": "",
  "story4_category": "business",
  "story4_category_label": "💼 Business",
  "story4_category_color": "#7AB8FF",
- "story4_tags_label": "#chips",
+ "story4_tags_label": "",
  "story4_mins": 1,
  "story4_mins_label": "1 min",
- "story4_image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/576a406d-8f75-4606-8e62-aa8996d32938/Uncovering_AI__1_.png?t=1705765619",
+ "story4_image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/12e78d88-6410-4a73-b7d2-a64bfb9ce9dc/creative_487_image.png?t=1798618454",
  "story5_rank": "05",
- "story5_headline": "Anthropic confirms Claude collected device data",
- "story5_title": "Anthropic Confirms Claude Collected Device Data in Testing Controversies",
- "story5_why": "Raises serious privacy concerns for users trusting AI with personal details.",
- "story5_why_label": "Why it matters: Raises serious privacy concerns for users trusting AI with personal details.",
- "story5_source": "Evolving AI",
- "story5_site": "support.claude.com",
- "story5_url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
- "story5_age_label": "1d",
- "story5_source_age": "Evolving AI · 1d",
- "story5_score": 91,
+ "story5_headline": "AI chip export controls bill becomes law",
+ "story5_title": "US Export Controls Bill on AI Chips and Cloud Access Becomes Law",
+ "story5_why": "It formally restricts Chinese access to advanced US processors and overseas cloud computing power.",
+ "story5_why_label": "Why it matters: It formally restricts Chinese access to advanced US processors and overseas cloud computing power.",
+ "story5_source": "Uncovering AI",
+ "story5_site": "finance.yahoo.com",
+ "story5_url": "https://finance.yahoo.com/markets/article/trump-wont-sign-chip-export-control-bill-saying-it-does-serious-damage-to-us-china-relations-221512574.html",
+ "story5_age_label": "2d",
+ "story5_source_age": "Uncovering AI · 2d",
+ "story5_score": 93,
  "story5_big": true,
  "story5_big_label": "⚡ BIG STORY",
- "story5_category": "safety",
- "story5_category_label": "🛡️ Safety",
- "story5_category_color": "#FF7A9C",
- "story5_tags_label": "★ #models",
+ "story5_category": "business",
+ "story5_category_label": "💼 Business",
+ "story5_category_color": "#7AB8FF",
+ "story5_tags_label": "#chips",
  "story5_mins": 1,
  "story5_mins_label": "1 min",
- "story5_image": "",
+ "story5_image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/576a406d-8f75-4606-8e62-aa8996d32938/Uncovering_AI__1_.png?t=1705765619",
  "story6_rank": "06",
  "story6_headline": "Singapore charges Megaspeed over Nvidia servers",
- "story6_title": "Singapore Charges Megaspeed Over Illegal Transfer of Nvidia Servers",
- "story6_why": "Tests international trust in Nvidia's chip supply chain controls.",
- "story6_why_label": "Why it matters: Tests international trust in Nvidia's chip supply chain controls.",
+ "story6_title": "Singapore Charges Megaspeed Over Illegal Transfer of Nvidia AI Chips",
+ "story6_why": "It marks the first criminal prosecution in an international chip-smuggling investigation.",
+ "story6_why_label": "Why it matters: It marks the first criminal prosecution in an international chip-smuggling investigation.",
  "story6_source": "Technology",
  "story6_site": "stlpr.org",
  "story6_url": "https://www.stlpr.org/npr/2026-12-28/singapore-charges-megaspeed-over-alleged-illegal-transfers-of-nvidia-ai-chips",
  "story6_age_label": "2d",
  "story6_source_age": "Technology · 2d",
- "story6_score": 89,
- "story6_big": false,
- "story6_big_label": "",
- "story6_category": "business",
- "story6_category_label": "💼 Business",
- "story6_category_color": "#7AB8FF",
+ "story6_score": 90,
+ "story6_big": true,
+ "story6_big_label": "⚡ BIG STORY",
+ "story6_category": "safety",
+ "story6_category_label": "🛡️ Safety",
+ "story6_category_color": "#FF7A9C",
  "story6_tags_label": "#chips",
  "story6_mins": 1,
  "story6_mins_label": "1 min",
