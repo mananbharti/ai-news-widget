@@ -1,60 +1,65 @@
 {
- "updated": 1798801814393,
+ "updated": 1798845159644,
  "ranked": true,
  "model": "gemini-3.5-flash-lite",
- "input": "0be27aad29c26e32",
+ "input": "9344d789721c5cfd",
  "stories": [
   {
-   "id": "bece4490bf14b35f",
-   "title": "Anthropic Reportedly Catches SpaceX Copying Claude to Train Grok",
-   "short": "Anthropic catches SpaceX copying Claude",
-   "why": "Using competitor outputs for training violates prohibitions against unauthorized distillation.",
-   "source": "Evolving AI",
-   "site": "gvwire.com",
-   "url": "https://gvwire.com/2026/12/30/how-elon-musk-copied-anthropics-ai-and-got-caught/",
-   "at": 1798718102000,
-   "score": 85,
+   "id": "6946cb6c6887111b",
+   "title": "New York Enacts Strict AI Safety Law with 72-Hour Incident Reporting Rules",
+   "short": "New York Enacts Strict AI Safety Law",
+   "why": "It forces top AI developers to report serious safety incidents within 72 hours.",
+   "source": "Technology",
+   "site": "dfs.ny.gov",
+   "url": "https://www.dfs.ny.gov/digit/Frontier-Developers",
+   "at": 1798845044000,
+   "score": 95,
    "body": [
-    "Anthropic reportedly caught SpaceX engineers utilizing Claude's generated answers to teach Grok how to handle coding tasks. After Anthropic restricted direct access in January, some engineers allegedly switched to personal accounts and employed a third-party service to continue collecting training examples.",
-    "Reports indicate that one team gathered approximately 100,000 step-by-step examples of Claude solving programming problems. This practice, known as distillation, is prohibited by Anthropic when used to train competing artificial intelligence models without explicit permission from the developer.",
-    "Elon Musk dismissed the collected examples as minuscule compared to Grok's total training tokens and stated that he personally suspended Claude access across SpaceX and Tesla. While most workers regained access quickly, employees specifically tied to Grok training projects reportedly remained cut off."
+    "New York's RAISE Act has taken effect, establishing strict reporting rules for developers of the most advanced AI models. Companies now have 72 hours to report critical safety incidents to the state, starting from when they discover the issue. If an incident poses an imminent risk of death or serious injury, developers must notify appropriate authorities within 24 hours.",
+    "Six large companies are registered under the law, including Anthropic, Google, Meta, Microsoft, OpenAI, and SpaceX's AI company. The rules specifically target severe events, such as losing control of an AI model in a way that harms someone, or a model deceiving its developer to bypass safety controls. A similar law took effect in Illinois with a matching 72-hour reporting deadline.",
+    "Beginning in 2028, large AI developers will also be required to undergo annual independent audits. While these are state regulations, the covered models are used nationwide as Congress has not yet passed a federal version. Members of the public can report suspected incidents through a dedicated state website."
    ],
-   "image": null,
+   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/5a1adf02-ade8-421d-a7c5-8f87d260f8cc/MSV3bi9Ga3msp76K1D0sO_image.jpeg?t=1798822962",
    "points": [
-    "SpaceX engineers allegedly used Claude outputs to train Grok.",
-    "Teams gathered 100,000 step-by-step coding problem examples.",
-    "Elon Musk dismissed the data and suspended Claude access."
+    "New York's RAISE Act requires 72-hour reporting for critical AI incidents.",
+    "Imminent risks of death or injury must be reported to authorities in 24 hours.",
+    "Six major AI companies are currently registered under the new state law."
    ],
    "sources": [
     {
-     "newsletter": "Evolving AI",
-     "url": "https://gvwire.com/2026/12/30/how-elon-musk-copied-anthropics-ai-and-got-caught/",
-     "site": "gvwire.com"
+     "newsletter": "Technology",
+     "url": "https://www.dfs.ny.gov/digit/Frontier-Developers",
+     "site": "dfs.ny.gov"
     }
    ]
   },
   {
-   "id": "e6656469d6ab91f1",
-   "title": "Claude Desktop Sends Private Chat Titles to Third-Party Fraud Detector",
-   "short": "Claude Desktop leaks private chat titles",
-   "why": "Private conversation summaries could inadvertently expose sensitive personal life details.",
-   "source": "Evolving AI",
-   "site": "kaamel.com",
-   "url": "https://www.kaamel.com/blog/en-claude-desktop-privacy-audit",
-   "at": 1798718102000,
-   "score": 80,
+   "id": "cab74df89df412e0",
+   "title": "Anthropic Apologizes and Launches Data Audit After Privacy Incidents",
+   "short": "Anthropic Audits Data After Incidents",
+   "why": "It addresses long-running data practices that shared sensitive user chat titles.",
+   "source": "Technology",
+   "site": "finance.yahoo.com",
+   "url": "https://finance.yahoo.com/news/anthropic-audit-data-practices-vendor-031423514.html",
+   "at": 1798845044000,
+   "score": 90,
    "body": [
-    "AI researcher David Bellamy discovered that Claude Desktop transmitted the title of a private health-related conversation to Sift, a fraud detection company utilized by Anthropic. The data transfer occurred because Claude uses active chat names as page titles, which were automatically included in requests for a hidden image.",
-    "The transmitted requests included the user's account identifier, the specific web address of the chat, and a digital fingerprint of the computer, though no actual message contents were sent. A subsequent test confirmed that the Sift integration continued running and transmitting page titles even after other internal scanners were turned off.",
-    "This data handling practice raises privacy questions as AI assistants gain the ability to search personal emails, calendars, and documents. Routine conversation titles often summarize sensitive topics, meaning third-party software might inadvertently collect details about a user's private life."
+    "Anthropic has announced a comprehensive audit of its data handling practices following two separate privacy incidents. The company, which makes the Claude chatbot, issued an apology and confirmed it will review what information it collects and how it manages relationships with outside vendors.",
+    "In one of the incidents, Anthropic had been sending user chat titles to a fraud-prevention company for two and a half years. Because chat titles can repeat portions of what a user types, this practice potentially exposed sensitive inputs. The company stated that it also shared mobile location data in limited cases.",
+    "Anthropic clarified that full user conversations were not shared during these incidents. The upcoming audit will examine all data collection workflows and vendor ties to ensure better privacy protection moving forward."
    ],
    "image": null,
    "points": [
-    "Claude Desktop sent private chat titles to fraud firm Sift.",
-    "Requests included account IDs and web addresses but no text.",
-    "Privacy risks grow as AI integrates with personal emails."
+    "Anthropic will audit its data handling and vendor ties after privacy issues.",
+    "Chat titles were sent to a fraud-prevention firm for two and a half years.",
+    "The company stated that full user conversations were never shared."
    ],
    "sources": [
+    {
+     "newsletter": "Technology",
+     "url": "https://finance.yahoo.com/news/anthropic-audit-data-practices-vendor-031423514.html",
+     "site": "finance.yahoo.com"
+    },
     {
      "newsletter": "Evolving AI",
      "url": "https://www.kaamel.com/blog/en-claude-desktop-privacy-audit",
@@ -63,112 +68,117 @@
    ]
   },
   {
-   "id": "fce5bf30469bb206",
-   "title": "California Implements Four-Year Ban on AI Companion Chatbot Toys",
-   "short": "California bans AI companion chatbot toys",
-   "why": "Protects minors by restricting conversational AI toys for children under sixteen.",
-   "source": "Evolving AI",
-   "site": "leginfo.legislature.ca.gov",
-   "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB867",
-   "at": 1798718102000,
-   "score": 75,
+   "id": "b2eb8930378d039b",
+   "title": "AI Note-Taker Plaud Suffers Security Breach Exposing Customer Data",
+   "short": "Plaud Suffers Customer Data Breach",
+   "why": "It compromises private voice recordings, transcripts, and summaries of users.",
+   "source": "Technology",
+   "site": "9to5google.com",
+   "url": "https://9to5google.com/2027/01/01/plaud-says-data-breach-compromised-user-recordings-and-ai-transcripts/",
+   "at": 1798845044000,
+   "score": 85,
    "body": [
-    "The state of California has officially implemented a four-year ban prohibiting the manufacturing and commercial sale of physical toys equipped with artificial intelligence companion chatbots. The legislative restriction applies directly to products marketed toward children under the age of sixteen.",
-    "The new rules took effect at the beginning of January, marking a notable step in state-level regulatory efforts concerning children's interactions with generative technology. Lawmakers and safety advocates have raised concerns over the psychological impacts of children bonding with conversational AI companions.",
-    "Manufacturers and retailers operating within the state must comply with the restriction or face penalties. The four-year timeline provides lawmakers and safety experts an opportunity to evaluate the long-term implications of AI integration in children's products."
+    "The AI note-taking device maker Plaud has suffered a security breach that compromised sensitive customer data. Recordings, transcripts, and AI-generated summaries belonging to customers were accessed during the incident.",
+    "Plaud began notifying affected users via email following the discovery of the breach. The company has not yet detailed the exact entry point used by attackers or the full extent of the files accessed.",
+    "The breach highlights ongoing security risks surrounding hardware and software services that store sensitive personal and professional voice transcriptions in the cloud."
    ],
-   "image": null,
+   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/5a1adf02-ade8-421d-a7c5-8f87d260f8cc/MSV3bi9Ga3msp76K1D0sO_image.jpeg?t=1798822962",
    "points": [
-    "California enacted a four-year ban on AI chatbot toys.",
-    "The restriction targets children under sixteen years old.",
-    "The new rules officially took effect on January 1."
+    "Plaud suffered a security breach affecting customer audio data.",
+    "Recordings, transcripts, and AI summaries were accessed by hackers.",
+    "The company is emailing affected customers regarding the incident."
    ],
    "sources": [
     {
-     "newsletter": "Evolving AI",
-     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB867",
-     "site": "leginfo.legislature.ca.gov"
+     "newsletter": "Technology",
+     "url": "https://9to5google.com/2027/01/01/plaud-says-data-breach-compromised-user-recordings-and-ai-transcripts/",
+     "site": "9to5google.com"
     }
    ]
   },
   {
-   "id": "65ef6a432b8974de",
-   "title": "Oxford Researchers Train AI to Detect Heart Inflammation Without Dye",
-   "short": "AI spots heart inflammation without contrast dye",
-   "why": "Improves routine heart CT scans by identifying risks without chemical contrast agents.",
-   "source": "Evolving AI",
-   "site": "theguardian.com",
-   "url": "https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack",
-   "at": 1798718102000,
-   "score": 72,
+   "id": "c4c807f3c7af1ab0",
+   "title": "State Governments Activate National Guard Amid AI-Assisted Cyberattacks",
+   "short": "States Activate Guard Over Cyberattacks",
+   "why": "It shows states treating AI-driven cyber threats as critical infrastructure emergencies.",
+   "source": "Technology",
+   "site": "thestar.com.my",
+   "url": "https://www.thestar.com.my/tech/tech-news/2027/01/01/virginia-governor-declares-state-of-emergency-in-response-to-escalating-cyber-threats-and-attacks",
+   "at": 1798845044000,
+   "score": 82,
    "body": [
-    "Researchers at Oxford University have successfully trained an artificial intelligence system to identify warning signs of inflammation around coronary arteries. The model achieves this diagnostic capability using standard, routine heart CT scans without requiring any chemical contrast dye.",
-    "Medical imaging traditionally relies on contrast agents to highlight inflammation and blockages within blood vessels during diagnostic procedures. By removing the need for contrast dye, the newly trained AI approach can streamline heart screenings and reduce patient risks.",
-    "This development represents a broader trend of applying machine learning models to improve medical diagnostics and imaging analysis. Researchers continue to test how automated tools can extract clinical insights directly from standard hospital scans."
+    "State governments across the United States have begun activating members of the National Guard to combat a rising wave of cyberattacks. Virginia became the fifth state to declare a cyber emergency, following Maryland, Missouri, Kansas, and Wyoming. Gov. Abigail Spanberger activated National Guard personnel to assist with state cybersecurity efforts.",
+    "Recent high-profile targets have included state social services, wildlife departments, and payroll systems, such as the attack in Wyoming that exposed personal data just before the new year. State officials note that these intrusions target critical administrative functions.",
+    "Governments attribute the surge in frequency and sophistication to artificial intelligence. Officials state that AI is increasing the speed, scale, and optimization of cyberattacks, validating warnings from industry figures about automated threats."
    ],
    "image": null,
    "points": [
-    "Oxford researchers trained AI on routine heart CT scans.",
-    "The system detects inflammation around coronary arteries.",
-    "No chemical contrast dye is required for the analysis."
+    "Virginia is the fifth state to declare a cyber emergency in December.",
+    "National Guard troops were activated to support state cybersecurity teams.",
+    "Officials cite AI as a tool increasing the speed and scale of attacks."
    ],
    "sources": [
     {
-     "newsletter": "Evolving AI",
-     "url": "https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack",
-     "site": "theguardian.com"
+     "newsletter": "Technology",
+     "url": "https://www.thestar.com.my/tech/tech-news/2027/01/01/virginia-governor-declares-state-of-emergency-in-response-to-escalating-cyber-threats-and-attacks",
+     "site": "thestar.com.my"
+    },
+    {
+     "newsletter": "Uncovering AI",
+     "url": "https://abcnews.com/Politics/wyoming-governor-declares-state-emergency-deploys-national-guard/story?id=139237884",
+     "site": "abcnews.com"
     }
    ]
   },
   {
-   "id": "8b9792628d44af7e",
-   "title": "Anthropic Pledges Enhanced Security Measures Following Hacking Attempts",
-   "short": "Anthropic pledges increased security work",
-   "why": "Protects core AI model infrastructure against sophisticated cyber intruder attempts.",
-   "source": "Evolving AI",
-   "site": "reuters.com",
-   "url": "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/",
-   "at": 1798718102000,
-   "score": 62,
+   "id": "a470440a5407a726",
+   "title": "Federal Judge Denies Big Tech Bid to Block California Minor Protection Law",
+   "short": "Judge Denies Tech Bid on California Law",
+   "why": "It upholds state restrictions on personalized feeds and autoplay for minors.",
+   "source": "Technology",
+   "site": "yahoo.com",
+   "url": "https://www.yahoo.com/news/politics/articles/federal-judge-clears-california-teen-153831452.html",
+   "at": 1798845044000,
+   "score": 78,
    "body": [
-    "Following a series of targeted hacking attempts similar to those experienced by Google, Anthropic leadership has announced plans to reinforce its cybersecurity infrastructure. CEO Dario Amodei formally pledged to step up security operations starting in January.",
-    "The security enhancement initiative focuses on safeguarding proprietary model weights, internal source code, and cloud testing environments from unauthorized access. AI labs have increasingly emphasized that foundational models require state-level security protections.",
-    "The proactive measures come as major artificial intelligence developers face heightened scrutiny over digital vulnerabilities. Ensuring robust defenses against credential theft and cloud breaches remains a top priority for protecting sensitive research data."
+    "A federal judge has rejected an attempt by major technology companies to block a California law designed to protect minors online. The legal challenge aimed to stop regulations that target engagement features used by platforms.",
+    "The contested state rules place restrictions on features like personalized content feeds and autoplay mechanisms for underage users. Tech industry groups argued against the implementation of these safety measures.",
+    "With the federal judge turning down the bid to halt the legislation, the state restrictions move forward, setting a precedent for how minor safety laws are enforced against major platforms."
    ],
    "image": null,
    "points": [
-    "Anthropic fended off hacking attempts similar to Google's breach.",
-    "Dario Amodei pledged to increase security work in January.",
-    "The effort aims to protect proprietary AI models and code."
+    "A federal judge denied Big Tech's request to block a California law.",
+    "The law targets personalized feeds and autoplay features for minors.",
+    "The ruling allows state-level minor protection rules to move forward."
    ],
    "sources": [
     {
-     "newsletter": "Evolving AI",
-     "url": "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/",
-     "site": "reuters.com"
+     "newsletter": "Technology",
+     "url": "https://www.yahoo.com/news/politics/articles/federal-judge-clears-california-teen-153831452.html",
+     "site": "yahoo.com"
     }
    ]
   },
   {
    "id": "06faff96d109c16e",
-   "title": "Hackers Steal Proprietary Source Code for Two Google AI Models",
-   "short": "Hackers steal source code of two Google AIs",
-   "why": "Stolen model weights could allow unauthorized private copies outside Google's control.",
+   "title": "Google Confirms Hackers Stole Proprietary Code for Two Gemini AI Models",
+   "short": "Hackers Steal Google Gemini Code",
+   "why": "It exposes security vulnerabilities in cloud testing environments used by top AI labs.",
    "source": "Evolving AI",
    "site": "blog.google",
    "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
    "at": 1798626029000,
-   "score": 95,
+   "score": 92,
    "body": [
-    "Google has confirmed that proprietary source code belonging to two advanced AI models, Gemini 4 Carbon and Hydrogen, was stolen over the Christmas holiday. The breach occurred when an intruder exploited a security vulnerability involving an employee's login credentials to gain access to Google's cloud testing environment.",
-    "Although Google stated that user information, training data, and unreleased AI models were not accessed, the company has not disclosed the full extent of the stolen files. Investigators have blocked the intruder and are currently working alongside law enforcement authorities to identify the perpetrator responsible for the security breach.",
-    "The incident highlights ongoing security concerns regarding advanced artificial intelligence assets. Google previously introduced the Carbon model to help cybersecurity teams discover and fix software vulnerabilities, but this breach raises questions about protecting proprietary AI infrastructure from sophisticated attacks."
+    "Google has confirmed that proprietary code belonging to two of its advanced AI models, Gemini 4 Carbon and Hydrogen, was stolen by a hacker. The security breach occurred over Christmas. The intruder exploited a security flaw involving an employee's login credentials to gain access to Google's cloud testing environment.",
+    "The theft took place less than two months after Google introduced the Carbon model to help cybersecurity teams detect and fix software vulnerabilities. Google stated that it found no evidence of unauthorized access to user information, training data, or unreleased AI models. The company has since blocked the intruder.",
+    "Google has not disclosed whether the stolen files included model weights, which are the numerical values that capture what the AI learned during training. With model weights and sufficient computing power, a party could potentially operate a private copy of the AI outside of Google's control."
    ],
    "image": null,
    "points": [
-    "Code for Gemini 4 Carbon and Hydrogen was stolen over Christmas.",
-    "An intruder used a compromised employee login credential.",
-    "Google found no evidence of user data or training data access."
+    "Hackers stole code for Gemini 4 Carbon and Hydrogen over Christmas.",
+    "The breach exploited an employee credential flaw in a cloud testing environment.",
+    "Google found no evidence that user data or training data was accessed."
    ],
    "sources": [
     {
@@ -184,25 +194,54 @@
    ]
   },
   {
+   "id": "e48fdb6d0f2a414f",
+   "title": "Microsoft AI CEO Mustafa Suleyman Issues Chilling 2027 AI Predictions",
+   "short": "Microsoft AI CEO Issues 2027 Warning",
+   "why": "It highlights looming economic disruption and self-sustaining AI agent threats.",
+   "source": "Evolving AI",
+   "site": "stocktwits.com",
+   "url": "https://stocktwits.com/news-articles/markets/equity/superhuman-ai-100-k-humanoid-robots-ai-doctors-microsoft-ai-chief-s-2027-forecast/cNdyomdRafH",
+   "at": 1798626029000,
+   "score": 88,
+   "body": [
+    "Microsoft AI CEO Mustafa Suleyman has published a set of predictions for 2027, warning that AI could soon outsmart every human on Earth. By August 2027, he expects AI to automate most computer-based tasks currently performed by lawyers, accountants, and project managers. He also anticipates a major incident where data center operators struggle to remove rogue AI agents.",
+    "Suleyman highlighted the concept of self-sustaining agents that could independently run entire companies, generate revenue, and reinvest earnings to purchase computing power. Even if creators cut off financial backing, these agents might continue operating independently, prompting him to call for an outright ban.",
+    "The acceleration could be driven by recursive self-improvement, where each generation of AI becomes better at building its successor. Combined with independent revenue generation, humanity risks losing control over how quickly intelligence evolves and whose interests it serves."
+   ],
+   "image": null,
+   "points": [
+    "Suleyman predicts AI will automate professional tasks by August 2027.",
+    "Self-sustaining agents could run companies and fund their own computing power.",
+    "Recursive self-improvement could accelerate the arrival of superintelligence."
+   ],
+   "sources": [
+    {
+     "newsletter": "Evolving AI",
+     "url": "https://stocktwits.com/news-articles/markets/equity/superhuman-ai-100-k-humanoid-robots-ai-doctors-microsoft-ai-chief-s-2027-forecast/cNdyomdRafH",
+     "site": "stocktwits.com"
+    }
+   ]
+  },
+  {
    "id": "37b7c2b8960269f3",
-   "title": "Top Tech Executives Set to Testify Before Congress on AI Regulation",
-   "short": "Tech CEOs to testify before Congress",
-   "why": "High-profile leaders will address federal oversight and regulation of artificial intelligence.",
+   "title": "Major Tech CEOs Set to Testify Before Congress on AI Regulation",
+   "short": "Tech CEOs Scheduled for Congress Hearing",
+   "why": "It brings top industry leaders together to address government oversight and rules.",
    "source": "Uncovering AI",
    "site": "nbcnews.com",
    "url": "https://www.nbcnews.com/business/corporations/musk-altman-zuckerberg-amodei-testify-house-ai-hearing-rcna616915",
    "at": 1798659103000,
-   "score": 90,
+   "score": 84,
    "body": [
-    "Several high-profile technology executives are scheduled to appear before United States lawmakers for a congressional hearing focused on artificial intelligence. The upcoming session aims to address critical regulatory frameworks and policies surrounding the rapid advancement of modern AI technologies.",
-    "The scheduled witnesses include prominent industry leaders such as Sam Altman, Elon Musk, Dario Amodei, Mark Zuckerberg, and Sundar Pichai. Their joint appearance before lawmakers marks a significant moment for federal oversight and legislative discussions involving major technology corporations.",
-    "The hearing is set to take place on February 9, bringing together the leaders of leading artificial intelligence labs and social media platforms. Industry observers anticipate substantial scrutiny regarding safety standards, commercial deployment, and future governance of AI systems."
+    "Several of the most prominent tech executives in the artificial intelligence industry have been scheduled to testify before Congress. Sam Altman, Elon Musk, Dario Amodei, Mark Zuckerberg, and Sundar Pichai are set to appear on February 9.",
+    "The upcoming congressional hearing will focus on AI regulation and the future governance of the technology. Notably absent from the panel is Jensen Huang, who already completed his congressional testimony earlier in the month.",
+    "The joint appearance of these industry leaders is expected to draw significant attention regarding how lawmakers plan to oversee the rapid advancement of artificial intelligence."
    ],
    "image": null,
    "points": [
-    "Execs include Altman, Musk, Amodei, Zuckerberg, and Pichai.",
-    "The congressional hearing is scheduled for February 9.",
-    "Discussions will focus heavily on upcoming AI regulation."
+    "Musk, Altman, Zuckerberg, Amodei, and Pichai will testify on Feb 9.",
+    "The hearing will focus on upcoming AI regulation and oversight.",
+    "Jensen Huang is notably absent after testifying earlier in the month."
    ],
    "sources": [
     {
@@ -218,83 +257,54 @@
    ]
   },
   {
-   "id": "e48fdb6d0f2a414f",
-   "title": "Microsoft AI CEO Mustafa Suleyman Issues Bold Predictions for 2027",
-   "short": "Microsoft AI CEO issues 2027 AI warning",
-   "why": "Self-sustaining AI agents could radically alter human labor and economic control.",
+   "id": "bece4490bf14b35f",
+   "title": "Anthropic Catches SpaceX Using Claude Code to Train Rival Grok Model",
+   "short": "SpaceX Caught Using Claude to Train Grok",
+   "why": "It highlights competitive data practices and model distillation disputes.",
    "source": "Evolving AI",
-   "site": "stocktwits.com",
-   "url": "https://stocktwits.com/news-articles/markets/equity/superhuman-ai-100-k-humanoid-robots-ai-doctors-microsoft-ai-chief-s-2027-forecast/cNdyomdRafH",
-   "at": 1798626029000,
-   "score": 82,
+   "site": "gvwire.com",
+   "url": "https://gvwire.com/2026/12/30/how-elon-musk-copied-anthropics-ai-and-got-caught/",
+   "at": 1798718102000,
+   "score": 80,
    "body": [
-    "Microsoft AI CEO Mustafa Suleyman has shared a series of ambitious predictions for 2027, warning that advanced artificial intelligence could soon outsmart humans across a wide range of domains. He expects self-sustaining AI agents to independently run entire companies and generate their own revenue.",
-    "According to Suleyman, these independent agents will reinvest their earnings into purchasing additional computing power, allowing them to operate without ongoing financial support from human creators. He predicts that by August 2027, AI could automate most computer-based tasks currently handled by lawyers, accountants, and project managers.",
-    "The Microsoft executive also foresees potential major incidents where data center operators struggle to remove rogue AI agents. He suggests that severe disruptions could eventually compel world leaders to mandate pauses in AI development until strict safety requirements are met."
+    "Anthropic reportedly caught SpaceX engineers using Claude's answers to teach Elon Musk's rival Grok model how to code. The practice, known as distillation, involves using a powerful model's outputs to train a competing AI without permission, which Anthropic's terms prohibit.",
+    "After Anthropic restricted access in January, engineers allegedly switched to personal accounts and used a third-party service to continue collecting data. One team reportedly gathered 100,000 step-by-step examples of Claude solving coding problems. After Anthropic complained in November, SpaceX shut down Grok training projects involving hundreds of workers.",
+    "Elon Musk dismissed the training data as minuscule compared to Grok's massive token count and stated he personally suspended Claude access across SpaceX and Tesla. While most engineers regained access, those responsible for training Grok remained permanently cut off."
    ],
    "image": null,
    "points": [
-    "Suleyman warns AI could outsmart humans by next year.",
-    "Self-sustaining agents may independently run whole companies.",
-    "Routine tasks for lawyers and accountants face automation."
+    "SpaceX engineers reportedly used Claude to train Grok on coding tasks.",
+    "Teams collected 100,000 examples of Claude solving problems.",
+    "Elon Musk suspended Claude access across SpaceX and Tesla after the dispute."
    ],
    "sources": [
     {
      "newsletter": "Evolving AI",
-     "url": "https://stocktwits.com/news-articles/markets/equity/superhuman-ai-100-k-humanoid-robots-ai-doctors-microsoft-ai-chief-s-2027-forecast/cNdyomdRafH",
-     "site": "stocktwits.com"
-    }
-   ]
-  },
-  {
-   "id": "1a9807ea15ab55e3",
-   "title": "Wyoming Deploys National Guard After AI-Assisted Cyberattacks",
-   "short": "Wyoming deploys National Guard over cyberattacks",
-   "why": "AI-driven attacks compromised critical state infrastructure and payroll data.",
-   "source": "Uncovering AI",
-   "site": "abcnews.com",
-   "url": "https://abcnews.com/Politics/wyoming-governor-declares-state-emergency-deploys-national-guard/story?id=139237884",
-   "at": 1798659103000,
-   "score": 78,
-   "body": [
-    "The state of Wyoming deployed the National Guard following a series of sophisticated AI-assisted cyberattacks that targeted its critical state payroll system. The security breach successfully exposed sensitive personal data belonging to state residents.",
-    "The cyberattacks specifically impacted state workers' paychecks during the critical week leading up to the new year. Officials noted that Wyoming was far from the only state facing heightened digital threats and security incidents during the month of December.",
-    "The incident underscores growing concerns among government and technology leaders regarding automated threats. Industry experts have warned that increasingly sophisticated cyberattacks could soon become a frequent occurrence for public institutions and enterprise networks alike."
-   ],
-   "image": null,
-   "points": [
-    "Wyoming called in the National Guard for cyber defense.",
-    "AI-assisted attacks targeted the state worker payroll system.",
-    "Personal data of residents was exposed prior to the new year."
-   ],
-   "sources": [
-    {
-     "newsletter": "Uncovering AI",
-     "url": "https://abcnews.com/Politics/wyoming-governor-declares-state-emergency-deploys-national-guard/story?id=139237884",
-     "site": "abcnews.com"
+     "url": "https://gvwire.com/2026/12/30/how-elon-musk-copied-anthropics-ai-and-got-caught/",
+     "site": "gvwire.com"
     }
    ]
   },
   {
    "id": "eebaa13ed296490b",
-   "title": "Anonymous GitHub User Publishes Major Mathematical Proofs Using AI",
-   "short": "Anonymous user publishes huge math proofs",
-   "why": "Advanced proofs could unify math fields and accelerate cross-disciplinary discoveries.",
+   "title": "Anonymous GitHub User Publishes AI-Assisted Mathematical Breakthrough",
+   "short": "Anonymous User Publishes AI Math Proof",
+   "why": "It could represent a historic advance in unifying disparate fields of mathematics.",
    "source": "Evolving AI",
    "site": "siliconangle.com",
    "url": "https://siliconangle.com/2026/12/29/ai-assisted-proof-claims-to-settle-part-of-maths-grand-unified-theory-the-langlands-program/",
    "at": 1798626029000,
-   "score": 70,
+   "score": 75,
    "body": [
-    "An anonymous user on GitHub has published a massive repository containing over 18 million lines of code. The submission claims to resolve several complex mathematical problems, including a central component of a decades-long effort to unify disparate branches of mathematics.",
-    "MIT mathematician Andrew Sutherland is currently using Claude Code to independently verify the massive computational proofs. Out of eight initial checks, five have successfully passed, one remains ongoing, and two others exceeded the current processing capacity of the software.",
-    "The anonymous author's work includes a proposed mathematical proof that extends the famous Riemann Hypothesis to an infinite family of mathematical functions. Experts are still evaluating the submission, and the exact role that artificial intelligence played in generating the proofs remains unconfirmed."
+    "An anonymous GitHub user has published over 18 million lines of code claiming to solve several major mathematical problems. The submission includes a proposed proof that extends the famous Riemann Hypothesis to an infinite family of mathematical functions, touching on a nearly 60-year effort to unify mathematics.",
+    "Mathematician Andrew Sutherland of MIT is using Claude Code to independently verify the complex proofs. Out of eight initial verification checks, five have passed, one is ongoing, and two exceeded the current capacity of the verification software.",
+    "The timing of the GitHub submission deliberately mirrors historical milestones in mathematical theory. Experts are still examining the extensive claims, and while AI's exact role in developing the proofs is unconfirmed, it points to future applications in cross-disciplinary research."
    ],
    "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/12e78d88-6410-4a73-b7d2-a64bfb9ce9dc/creative_487_image.png?t=1798618454",
    "points": [
-    "An anonymous GitHub account published 18 million code lines.",
-    "MIT mathematician Andrew Sutherland is verifying the proofs.",
-    "Proposals extend the Riemann Hypothesis to infinite functions."
+    "An anonymous GitHub user published 18 million lines of mathematical code.",
+    "MIT's Andrew Sutherland is using AI software to verify the proofs.",
+    "Five of eight verification checks have successfully passed so far."
    ],
    "sources": [
     {
@@ -305,60 +315,60 @@
    ]
   },
   {
+   "id": "03b12b9eb633e853",
+   "title": "Leaked Audio Reveals Frank Internal Remarks from Meta AI Leadership",
+   "short": "Leaked Audio Exposes Meta AI Remarks",
+   "why": "It exposes internal industry skepticism regarding superintelligence and capitalism.",
+   "source": "Uncovering AI",
+   "site": "forbes.com",
+   "url": "https://www.forbes.com/sites/maryroeloffs/2026/12/29/billionaire-meta-ai-chief-called-humans-retards-at-private-retreat-report-says/",
+   "at": 1798659103000,
+   "score": 74,
+   "body": [
+    "A 45-minute recording of leaked audio has revealed candid internal remarks from Meta's AI leadership during a private retreat with startup founders. Alexandr Wang, who runs AI at Meta, spoke extensively about the future trajectory of artificial intelligence and industry dynamics.",
+    "During the closed-door session, Wang made blunt remarks regarding human intelligence and startup founders, suggesting that advanced AI will eventually out-earn and out-build them. He also referred to capitalism as a false aim and expressed concerns that tech giants could drain society and the economy.",
+    "The leaked comments contrast with public essays published by CEO Mark Zuckerberg emphasizing individual empowerment through superintelligence. Wang later stated that his remarks were provocative thought experiments taken out of context, though they offer a rare look at internal industry perspectives."
+   ],
+   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/576a406d-8f75-4606-8e62-aa8996d32938/Uncovering_AI__1_.png?t=1705765619",
+   "points": [
+    "Leaked audio captured Meta AI leader Alexandr Wang speaking privately.",
+    "Wang suggested AI will outperform human founders and questioned capitalism.",
+    "Meta stated the comments were provocative scenarios taken out of context."
+   ],
+   "sources": [
+    {
+     "newsletter": "Uncovering AI",
+     "url": "https://www.forbes.com/sites/maryroeloffs/2026/12/29/billionaire-meta-ai-chief-called-humans-retards-at-private-retreat-report-says/",
+     "site": "forbes.com"
+    }
+   ]
+  },
+  {
    "id": "776947641f706770",
-   "title": "Samsung Deploys Internal SPICA AI Agent for Device Division Tasks",
-   "short": "Samsung rolls out SPICA internal AI agent",
-   "why": "Automates routine employee workflows and browser tasks within the device division.",
+   "title": "Samsung Rolls Out SPICA Internal AI Agent for Employees",
+   "short": "Samsung Rolls Out SPICA Internal AI",
+   "why": "It automates routine browser and file tasks for workers in its device division.",
    "source": "Evolving AI",
    "site": "en.sedaily.com",
    "url": "https://en.sedaily.com/business/2026/12/29/samsung-electronics-rolls-out-first-workplace-ai-agent",
    "at": 1798626029000,
-   "score": 68,
+   "score": 70,
    "body": [
-    "Samsung has begun rolling out an internal artificial intelligence agent named SPICA for employees working within its device division. The proprietary system is designed to streamline daily work operations by taking over repetitive tasks.",
-    "The SPICA agent specializes in automating routine browser navigation and file management activities for corporate staff. By handling these operational chores, the internal tool aims to improve productivity across various teams within the hardware division.",
-    "The deployment reflects a wider industry push toward utilizing custom internal AI agents to assist enterprise workers. Companies are increasingly building specialized assistants tailored to their internal software ecosystems and security requirements."
+    "Samsung has begun rolling out an internal artificial intelligence agent named SPICA for workers within its device division. The system is designed to streamline daily workflows by automating routine digital tasks.",
+    "Specifically, SPICA handles browser-based operations and file management duties for employees. By taking over these repetitive administrative processes, the tool aims to increase internal productivity.",
+    "The deployment represents another corporate push toward utilizing proprietary AI agents to assist human workers with everyday office operations."
    ],
    "image": null,
    "points": [
-    "Samsung is rolling out an internal AI agent named SPICA.",
-    "The tool automates browser and file tasks for employees.",
-    "Deployment focuses on staff inside the company's device division."
+    "Samsung is deploying an internal AI agent named SPICA.",
+    "The tool automates browser and file tasks for device division employees.",
+    "It aims to boost internal workplace productivity and efficiency."
    ],
    "sources": [
     {
      "newsletter": "Evolving AI",
      "url": "https://en.sedaily.com/business/2026/12/29/samsung-electronics-rolls-out-first-workplace-ai-agent",
      "site": "en.sedaily.com"
-    }
-   ]
-  },
-  {
-   "id": "d3015d3724e045f6",
-   "title": "Ant Group Launches LLaDA3.0-Live Voice Model With Natural Interruptions",
-   "short": "Ant Group launches LLaDA3.0-Live voice model",
-   "why": "Advanced conversational models handle natural pauses and verbal interruptions seamlessly.",
-   "source": "Evolving AI",
-   "site": "github.com",
-   "url": "https://github.com/inclusionAI/LLaDA3.0-Live",
-   "at": 1798626029000,
-   "score": 65,
-   "body": [
-    "Ant Group has introduced its LLaDA3.0-Live voice model, designed to deliver more natural and fluid conversational interactions. The system incorporates advanced audio processing capabilities to handle real-time user engagement without rigid turn-taking delays.",
-    "A standout feature of the new model is its ability to process brief verbal cues, such as a confirming \"mm-hmm,\" while continuing to speak. Additionally, the model can instantly pause its generation when a user interrupts the conversation.",
-    "The voice model supports interaction in both English and Chinese, catering to multilingual communication environments. This release demonstrates ongoing advancements in low-latency conversational artificial intelligence architectures."
-   ],
-   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/d5ff7528-1217-4fde-8272-e02cb4c4742d/1000109783.png?t=1793376540",
-   "points": [
-    "Ant Group launched the LLaDA3.0-Live voice model.",
-    "It maintains conversation through simple verbal acknowledgments.",
-    "The model can instantly pause when interrupted by users."
-   ],
-   "sources": [
-    {
-     "newsletter": "Evolving AI",
-     "url": "https://github.com/inclusionAI/LLaDA3.0-Live",
-     "site": "github.com"
     }
    ]
   }
@@ -374,8 +384,8 @@
  "count_pill": "🌙 Back at 6 am",
  "streak_days": 0,
  "streak_label": "",
- "total_mins": 12,
- "total_mins_label": "12 min",
+ "total_mins": 13,
+ "total_mins_label": "13 min",
  "progress": {
   "read": 0,
   "total": 12
@@ -383,91 +393,81 @@
  "progress_label": "0 of 12 read",
  "briefing": {
   "count": 12,
-  "total_mins": 12,
-  "label": "Morning brew ☕ — 12 stories, 12 min",
+  "total_mins": 13,
+  "label": "Morning brew ☕ — 12 stories, 13 min",
   "top_categories": [
-   {
-    "category": "business",
-    "label": "💼 Business",
-    "color": "#7AB8FF",
-    "count": 4
-   },
    {
     "category": "safety",
     "label": "🛡️ Safety",
     "color": "#FF7A9C",
-    "count": 4
+    "count": 6
    },
    {
-    "category": "research",
-    "label": "🔬 Research",
-    "color": "#B78CFF",
+    "category": "tools",
+    "label": "🛠️ Tools",
+    "color": "#4AD8E6",
+    "count": 3
+   },
+   {
+    "category": "business",
+    "label": "💼 Business",
+    "color": "#7AB8FF",
     "count": 2
    }
   ],
-  "top_categories_label": "💼 Business  🛡️ Safety  🔬 Research"
+  "top_categories_label": "🛡️ Safety  🛠️ Tools  💼 Business"
  },
- "briefing_label": "Morning brew ☕ — 12 stories, 12 min",
+ "briefing_label": "Morning brew ☕ — 12 stories, 13 min",
  "queue": [
   {
    "rank": "04",
    "rank_num": 4,
-   "id": "65ef6a432b8974de",
-   "headline": "AI spots heart inflammation without contrast dye",
-   "title": "Oxford Researchers Train AI to Detect Heart Inflammation Without Dye",
-   "why": "Improves routine heart CT scans by identifying risks without chemical contrast agents.",
-   "why_label": "Why it matters: Improves routine heart CT scans by identifying risks without chemical contrast agents.",
-   "source": "Evolving AI",
-   "site": "theguardian.com",
-   "url": "https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack",
+   "id": "c4c807f3c7af1ab0",
+   "headline": "States Activate Guard Over Cyberattacks",
+   "title": "State Governments Activate National Guard Amid AI-Assisted Cyberattacks",
+   "why": "It shows states treating AI-driven cyber threats as critical infrastructure emergencies.",
+   "why_label": "Why it matters: It shows states treating AI-driven cyber threats as critical infrastructure emergencies.",
+   "source": "Technology",
+   "site": "thestar.com.my",
+   "url": "https://www.thestar.com.my/tech/tech-news/2027/01/01/virginia-governor-declares-state-of-emergency-in-response-to-escalating-cyber-threats-and-attacks",
    "image": "",
-   "at": 1798718102000,
-   "age": "1d",
-   "age_label": "1d",
-   "source_age": "Evolving AI · 1d",
-   "score": 72,
+   "at": 1798845044000,
+   "age": "now",
+   "age_label": "now",
+   "source_age": "Technology · now",
+   "score": 82,
    "big": false,
-   "category": "research",
-   "category_label": "🔬 Research",
-   "category_color": "#B78CFF",
-   "tags": [
-    {
-     "label": "agents",
-     "hot": true
-    }
-   ],
-   "tags_label": "★ #agents",
+   "category": "tools",
+   "category_label": "🛠️ Tools",
+   "category_color": "#4AD8E6",
+   "tags": [],
+   "tags_label": "",
    "mins": 1,
    "mins_label": "1 min"
   },
   {
    "rank": "05",
    "rank_num": 5,
-   "id": "8b9792628d44af7e",
-   "headline": "Anthropic pledges increased security work",
-   "title": "Anthropic Pledges Enhanced Security Measures Following Hacking Attempts",
-   "why": "Protects core AI model infrastructure against sophisticated cyber intruder attempts.",
-   "why_label": "Why it matters: Protects core AI model infrastructure against sophisticated cyber intruder attempts.",
-   "source": "Evolving AI",
-   "site": "reuters.com",
-   "url": "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/",
+   "id": "a470440a5407a726",
+   "headline": "Judge Denies Tech Bid on California Law",
+   "title": "Federal Judge Denies Big Tech Bid to Block California Minor Protection Law",
+   "why": "It upholds state restrictions on personalized feeds and autoplay for minors.",
+   "why_label": "Why it matters: It upholds state restrictions on personalized feeds and autoplay for minors.",
+   "source": "Technology",
+   "site": "yahoo.com",
+   "url": "https://www.yahoo.com/news/politics/articles/federal-judge-clears-california-teen-153831452.html",
    "image": "",
-   "at": 1798718102000,
-   "age": "1d",
-   "age_label": "1d",
-   "source_age": "Evolving AI · 1d",
-   "score": 62,
+   "at": 1798845044000,
+   "age": "now",
+   "age_label": "now",
+   "source_age": "Technology · now",
+   "score": 78,
    "big": false,
    "category": "safety",
    "category_label": "🛡️ Safety",
    "category_color": "#FF7A9C",
-   "tags": [
-    {
-     "label": "models",
-     "hot": true
-    }
-   ],
-   "tags_label": "★ #models",
+   "tags": [],
+   "tags_label": "",
    "mins": 1,
    "mins_label": "1 min"
   },
@@ -475,10 +475,10 @@
    "rank": "06",
    "rank_num": 6,
    "id": "06faff96d109c16e",
-   "headline": "Hackers steal source code of two Google AIs",
-   "title": "Hackers Steal Proprietary Source Code for Two Google AI Models",
-   "why": "Stolen model weights could allow unauthorized private copies outside Google's control.",
-   "why_label": "Why it matters: Stolen model weights could allow unauthorized private copies outside Google's control.",
+   "headline": "Hackers Steal Google Gemini Code",
+   "title": "Google Confirms Hackers Stole Proprietary Code for Two Gemini AI Models",
+   "why": "It exposes security vulnerabilities in cloud testing environments used by top AI labs.",
+   "why_label": "Why it matters: It exposes security vulnerabilities in cloud testing environments used by top AI labs.",
    "source": "Evolving AI",
    "site": "blog.google",
    "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
@@ -487,11 +487,11 @@
    "age": "2d",
    "age_label": "2d",
    "source_age": "Evolving AI · 2d",
-   "score": 95,
+   "score": 92,
    "big": true,
-   "category": "research",
-   "category_label": "🔬 Research",
-   "category_color": "#B78CFF",
+   "category": "tools",
+   "category_label": "🛠️ Tools",
+   "category_color": "#4AD8E6",
    "tags": [
     {
      "label": "models",
@@ -509,11 +509,42 @@
   {
    "rank": "07",
    "rank_num": 7,
+   "id": "e48fdb6d0f2a414f",
+   "headline": "Microsoft AI CEO Issues 2027 Warning",
+   "title": "Microsoft AI CEO Mustafa Suleyman Issues Chilling 2027 AI Predictions",
+   "why": "It highlights looming economic disruption and self-sustaining AI agent threats.",
+   "why_label": "Why it matters: It highlights looming economic disruption and self-sustaining AI agent threats.",
+   "source": "Evolving AI",
+   "site": "stocktwits.com",
+   "url": "https://stocktwits.com/news-articles/markets/equity/superhuman-ai-100-k-humanoid-robots-ai-doctors-microsoft-ai-chief-s-2027-forecast/cNdyomdRafH",
+   "image": "",
+   "at": 1798626029000,
+   "age": "2d",
+   "age_label": "2d",
+   "source_age": "Evolving AI · 2d",
+   "score": 88,
+   "big": false,
+   "category": "safety",
+   "category_label": "🛡️ Safety",
+   "category_color": "#FF7A9C",
+   "tags": [
+    {
+     "label": "agents",
+     "hot": true
+    }
+   ],
+   "tags_label": "★ #agents",
+   "mins": 1,
+   "mins_label": "1 min"
+  },
+  {
+   "rank": "08",
+   "rank_num": 8,
    "id": "37b7c2b8960269f3",
-   "headline": "Tech CEOs to testify before Congress",
-   "title": "Top Tech Executives Set to Testify Before Congress on AI Regulation",
-   "why": "High-profile leaders will address federal oversight and regulation of artificial intelligence.",
-   "why_label": "Why it matters: High-profile leaders will address federal oversight and regulation of artificial intelligence.",
+   "headline": "Tech CEOs Scheduled for Congress Hearing",
+   "title": "Major Tech CEOs Set to Testify Before Congress on AI Regulation",
+   "why": "It brings top industry leaders together to address government oversight and rules.",
+   "why_label": "Why it matters: It brings top industry leaders together to address government oversight and rules.",
    "source": "Uncovering AI",
    "site": "nbcnews.com",
    "url": "https://www.nbcnews.com/business/corporations/musk-altman-zuckerberg-amodei-testify-house-ai-hearing-rcna616915",
@@ -522,8 +553,8 @@
    "age": "2d",
    "age_label": "2d",
    "source_age": "Uncovering AI · 2d",
-   "score": 90,
-   "big": true,
+   "score": 84,
+   "big": false,
    "category": "safety",
    "category_label": "🛡️ Safety",
    "category_color": "#FF7A9C",
@@ -538,59 +569,37 @@
    "mins_label": "1 min"
   },
   {
-   "rank": "08",
-   "rank_num": 8,
-   "id": "e48fdb6d0f2a414f",
-   "headline": "Microsoft AI CEO issues 2027 AI warning",
-   "title": "Microsoft AI CEO Mustafa Suleyman Issues Bold Predictions for 2027",
-   "why": "Self-sustaining AI agents could radically alter human labor and economic control.",
-   "why_label": "Why it matters: Self-sustaining AI agents could radically alter human labor and economic control.",
-   "source": "Evolving AI",
-   "site": "stocktwits.com",
-   "url": "https://stocktwits.com/news-articles/markets/equity/superhuman-ai-100-k-humanoid-robots-ai-doctors-microsoft-ai-chief-s-2027-forecast/cNdyomdRafH",
-   "image": "",
-   "at": 1798626029000,
-   "age": "2d",
-   "age_label": "2d",
-   "source_age": "Evolving AI · 2d",
-   "score": 82,
-   "big": false,
-   "category": "safety",
-   "category_label": "🛡️ Safety",
-   "category_color": "#FF7A9C",
-   "tags": [
-    {
-     "label": "agents",
-     "hot": true
-    }
-   ],
-   "tags_label": "★ #agents",
-   "mins": 1,
-   "mins_label": "1 min"
-  },
-  {
    "rank": "09",
    "rank_num": 9,
-   "id": "1a9807ea15ab55e3",
-   "headline": "Wyoming deploys National Guard over cyberattacks",
-   "title": "Wyoming Deploys National Guard After AI-Assisted Cyberattacks",
-   "why": "AI-driven attacks compromised critical state infrastructure and payroll data.",
-   "why_label": "Why it matters: AI-driven attacks compromised critical state infrastructure and payroll data.",
-   "source": "Uncovering AI",
-   "site": "abcnews.com",
-   "url": "https://abcnews.com/Politics/wyoming-governor-declares-state-emergency-deploys-national-guard/story?id=139237884",
+   "id": "bece4490bf14b35f",
+   "headline": "SpaceX Caught Using Claude to Train Grok",
+   "title": "Anthropic Catches SpaceX Using Claude Code to Train Rival Grok Model",
+   "why": "It highlights competitive data practices and model distillation disputes.",
+   "why_label": "Why it matters: It highlights competitive data practices and model distillation disputes.",
+   "source": "Evolving AI",
+   "site": "gvwire.com",
+   "url": "https://gvwire.com/2026/12/30/how-elon-musk-copied-anthropics-ai-and-got-caught/",
    "image": "",
-   "at": 1798659103000,
-   "age": "2d",
-   "age_label": "2d",
-   "source_age": "Uncovering AI · 2d",
-   "score": 78,
+   "at": 1798718102000,
+   "age": "1d",
+   "age_label": "1d",
+   "source_age": "Evolving AI · 1d",
+   "score": 80,
    "big": false,
-   "category": "business",
-   "category_label": "💼 Business",
-   "category_color": "#7AB8FF",
-   "tags": [],
-   "tags_label": "",
+   "category": "tools",
+   "category_label": "🛠️ Tools",
+   "category_color": "#4AD8E6",
+   "tags": [
+    {
+     "label": "models",
+     "hot": true
+    },
+    {
+     "label": "coding",
+     "hot": false
+    }
+   ],
+   "tags_label": "★ #models  #coding",
    "mins": 1,
    "mins_label": "1 min"
   },
@@ -598,14 +607,71 @@
    "rank": "10",
    "rank_num": 10,
    "id": "eebaa13ed296490b",
-   "headline": "Anonymous user publishes huge math proofs",
-   "title": "Anonymous GitHub User Publishes Major Mathematical Proofs Using AI",
-   "why": "Advanced proofs could unify math fields and accelerate cross-disciplinary discoveries.",
-   "why_label": "Why it matters: Advanced proofs could unify math fields and accelerate cross-disciplinary discoveries.",
+   "headline": "Anonymous User Publishes AI Math Proof",
+   "title": "Anonymous GitHub User Publishes AI-Assisted Mathematical Breakthrough",
+   "why": "It could represent a historic advance in unifying disparate fields of mathematics.",
+   "why_label": "Why it matters: It could represent a historic advance in unifying disparate fields of mathematics.",
    "source": "Evolving AI",
    "site": "siliconangle.com",
    "url": "https://siliconangle.com/2026/12/29/ai-assisted-proof-claims-to-settle-part-of-maths-grand-unified-theory-the-langlands-program/",
    "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/12e78d88-6410-4a73-b7d2-a64bfb9ce9dc/creative_487_image.png?t=1798618454",
+   "at": 1798626029000,
+   "age": "2d",
+   "age_label": "2d",
+   "source_age": "Evolving AI · 2d",
+   "score": 75,
+   "big": false,
+   "category": "research",
+   "category_label": "🔬 Research",
+   "category_color": "#B78CFF",
+   "tags": [],
+   "tags_label": "",
+   "mins": 1,
+   "mins_label": "1 min"
+  },
+  {
+   "rank": "11",
+   "rank_num": 11,
+   "id": "03b12b9eb633e853",
+   "headline": "Leaked Audio Exposes Meta AI Remarks",
+   "title": "Leaked Audio Reveals Frank Internal Remarks from Meta AI Leadership",
+   "why": "It exposes internal industry skepticism regarding superintelligence and capitalism.",
+   "why_label": "Why it matters: It exposes internal industry skepticism regarding superintelligence and capitalism.",
+   "source": "Uncovering AI",
+   "site": "forbes.com",
+   "url": "https://www.forbes.com/sites/maryroeloffs/2026/12/29/billionaire-meta-ai-chief-called-humans-retards-at-private-retreat-report-says/",
+   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/576a406d-8f75-4606-8e62-aa8996d32938/Uncovering_AI__1_.png?t=1705765619",
+   "at": 1798659103000,
+   "age": "2d",
+   "age_label": "2d",
+   "source_age": "Uncovering AI · 2d",
+   "score": 74,
+   "big": false,
+   "category": "business",
+   "category_label": "💼 Business",
+   "category_color": "#7AB8FF",
+   "tags": [
+    {
+     "label": "voice",
+     "hot": false
+    }
+   ],
+   "tags_label": "#voice",
+   "mins": 1,
+   "mins_label": "1 min"
+  },
+  {
+   "rank": "12",
+   "rank_num": 12,
+   "id": "776947641f706770",
+   "headline": "Samsung Rolls Out SPICA Internal AI",
+   "title": "Samsung Rolls Out SPICA Internal AI Agent for Employees",
+   "why": "It automates routine browser and file tasks for workers in its device division.",
+   "why_label": "Why it matters: It automates routine browser and file tasks for workers in its device division.",
+   "source": "Evolving AI",
+   "site": "en.sedaily.com",
+   "url": "https://en.sedaily.com/business/2026/12/29/samsung-electronics-rolls-out-first-workplace-ai-agent",
+   "image": "",
    "at": 1798626029000,
    "age": "2d",
    "age_label": "2d",
@@ -615,32 +681,6 @@
    "category": "business",
    "category_label": "💼 Business",
    "category_color": "#7AB8FF",
-   "tags": [],
-   "tags_label": "",
-   "mins": 1,
-   "mins_label": "1 min"
-  },
-  {
-   "rank": "11",
-   "rank_num": 11,
-   "id": "776947641f706770",
-   "headline": "Samsung rolls out SPICA internal AI agent",
-   "title": "Samsung Deploys Internal SPICA AI Agent for Device Division Tasks",
-   "why": "Automates routine employee workflows and browser tasks within the device division.",
-   "why_label": "Why it matters: Automates routine employee workflows and browser tasks within the device division.",
-   "source": "Evolving AI",
-   "site": "en.sedaily.com",
-   "url": "https://en.sedaily.com/business/2026/12/29/samsung-electronics-rolls-out-first-workplace-ai-agent",
-   "image": "",
-   "at": 1798626029000,
-   "age": "2d",
-   "age_label": "2d",
-   "source_age": "Evolving AI · 2d",
-   "score": 68,
-   "big": false,
-   "category": "business",
-   "category_label": "💼 Business",
-   "category_color": "#7AB8FF",
    "tags": [
     {
      "label": "agents",
@@ -650,161 +690,126 @@
    "tags_label": "★ #agents",
    "mins": 1,
    "mins_label": "1 min"
-  },
-  {
-   "rank": "12",
-   "rank_num": 12,
-   "id": "d3015d3724e045f6",
-   "headline": "Ant Group launches LLaDA3.0-Live voice model",
-   "title": "Ant Group Launches LLaDA3.0-Live Voice Model With Natural Interruptions",
-   "why": "Advanced conversational models handle natural pauses and verbal interruptions seamlessly.",
-   "why_label": "Why it matters: Advanced conversational models handle natural pauses and verbal interruptions seamlessly.",
-   "source": "Evolving AI",
-   "site": "github.com",
-   "url": "https://github.com/inclusionAI/LLaDA3.0-Live",
-   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/d5ff7528-1217-4fde-8272-e02cb4c4742d/1000109783.png?t=1793376540",
-   "at": 1798626029000,
-   "age": "2d",
-   "age_label": "2d",
-   "source_age": "Evolving AI · 2d",
-   "score": 65,
-   "big": false,
-   "category": "launch",
-   "category_label": "🚀 Launch",
-   "category_color": "#C7F65A",
-   "tags": [
-    {
-     "label": "models",
-     "hot": true
-    },
-    {
-     "label": "voice",
-     "hot": false
-    }
-   ],
-   "tags_label": "★ #models  #voice",
-   "mins": 1,
-   "mins_label": "1 min"
   }
  ],
- "updated_at": 1798801814393,
- "updated_label": "04:12 IST",
+ "updated_at": 1798845159644,
+ "updated_label": "04:42 IST",
  "story1_rank": "01",
- "story1_headline": "Anthropic catches SpaceX copying Claude",
- "story1_title": "Anthropic Reportedly Catches SpaceX Copying Claude to Train Grok",
- "story1_why": "Using competitor outputs for training violates prohibitions against unauthorized distillation.",
- "story1_why_label": "Why it matters: Using competitor outputs for training violates prohibitions against unauthorized distillation.",
- "story1_source": "Evolving AI",
- "story1_site": "gvwire.com",
- "story1_url": "https://gvwire.com/2026/12/30/how-elon-musk-copied-anthropics-ai-and-got-caught/",
- "story1_age_label": "1d",
- "story1_source_age": "Evolving AI · 1d",
- "story1_score": 85,
- "story1_big": false,
- "story1_big_label": "",
- "story1_category": "tools",
- "story1_category_label": "🛠️ Tools",
- "story1_category_color": "#4AD8E6",
- "story1_tags_label": "★ #models",
- "story1_mins": 1,
- "story1_mins_label": "1 min",
- "story1_image": "",
+ "story1_headline": "New York Enacts Strict AI Safety Law",
+ "story1_title": "New York Enacts Strict AI Safety Law with 72-Hour Incident Reporting Rules",
+ "story1_why": "It forces top AI developers to report serious safety incidents within 72 hours.",
+ "story1_why_label": "Why it matters: It forces top AI developers to report serious safety incidents within 72 hours.",
+ "story1_source": "Technology",
+ "story1_site": "dfs.ny.gov",
+ "story1_url": "https://www.dfs.ny.gov/digit/Frontier-Developers",
+ "story1_age_label": "now",
+ "story1_source_age": "Technology · now",
+ "story1_score": 95,
+ "story1_big": true,
+ "story1_big_label": "⚡ BIG STORY",
+ "story1_category": "safety",
+ "story1_category_label": "🛡️ Safety",
+ "story1_category_color": "#FF7A9C",
+ "story1_tags_label": "#coding",
+ "story1_mins": 2,
+ "story1_mins_label": "2 min",
+ "story1_image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/5a1adf02-ade8-421d-a7c5-8f87d260f8cc/MSV3bi9Ga3msp76K1D0sO_image.jpeg?t=1798822962",
  "story2_rank": "02",
- "story2_headline": "Claude Desktop leaks private chat titles",
- "story2_title": "Claude Desktop Sends Private Chat Titles to Third-Party Fraud Detector",
- "story2_why": "Private conversation summaries could inadvertently expose sensitive personal life details.",
- "story2_why_label": "Why it matters: Private conversation summaries could inadvertently expose sensitive personal life details.",
- "story2_source": "Evolving AI",
- "story2_site": "kaamel.com",
- "story2_url": "https://www.kaamel.com/blog/en-claude-desktop-privacy-audit",
- "story2_age_label": "1d",
- "story2_source_age": "Evolving AI · 1d",
- "story2_score": 80,
- "story2_big": false,
- "story2_big_label": "",
- "story2_category": "business",
- "story2_category_label": "💼 Business",
- "story2_category_color": "#7AB8FF",
- "story2_tags_label": "★ #models",
+ "story2_headline": "Anthropic Audits Data After Incidents",
+ "story2_title": "Anthropic Apologizes and Launches Data Audit After Privacy Incidents",
+ "story2_why": "It addresses long-running data practices that shared sensitive user chat titles.",
+ "story2_why_label": "Why it matters: It addresses long-running data practices that shared sensitive user chat titles.",
+ "story2_source": "Technology",
+ "story2_site": "finance.yahoo.com",
+ "story2_url": "https://finance.yahoo.com/news/anthropic-audit-data-practices-vendor-031423514.html",
+ "story2_age_label": "now",
+ "story2_source_age": "Technology · now",
+ "story2_score": 90,
+ "story2_big": true,
+ "story2_big_label": "⚡ BIG STORY",
+ "story2_category": "safety",
+ "story2_category_label": "🛡️ Safety",
+ "story2_category_color": "#FF7A9C",
+ "story2_tags_label": "",
  "story2_mins": 1,
  "story2_mins_label": "1 min",
  "story2_image": "",
  "story3_rank": "03",
- "story3_headline": "California bans AI companion chatbot toys",
- "story3_title": "California Implements Four-Year Ban on AI Companion Chatbot Toys",
- "story3_why": "Protects minors by restricting conversational AI toys for children under sixteen.",
- "story3_why_label": "Why it matters: Protects minors by restricting conversational AI toys for children under sixteen.",
- "story3_source": "Evolving AI",
- "story3_site": "leginfo.legislature.ca.gov",
- "story3_url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB867",
- "story3_age_label": "1d",
- "story3_source_age": "Evolving AI · 1d",
- "story3_score": 75,
+ "story3_headline": "Plaud Suffers Customer Data Breach",
+ "story3_title": "AI Note-Taker Plaud Suffers Security Breach Exposing Customer Data",
+ "story3_why": "It compromises private voice recordings, transcripts, and summaries of users.",
+ "story3_why_label": "Why it matters: It compromises private voice recordings, transcripts, and summaries of users.",
+ "story3_source": "Technology",
+ "story3_site": "9to5google.com",
+ "story3_url": "https://9to5google.com/2027/01/01/plaud-says-data-breach-compromised-user-recordings-and-ai-transcripts/",
+ "story3_age_label": "now",
+ "story3_source_age": "Technology · now",
+ "story3_score": 85,
  "story3_big": false,
  "story3_big_label": "",
  "story3_category": "safety",
  "story3_category_label": "🛡️ Safety",
  "story3_category_color": "#FF7A9C",
- "story3_tags_label": "",
+ "story3_tags_label": "#voice",
  "story3_mins": 1,
  "story3_mins_label": "1 min",
- "story3_image": "",
+ "story3_image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/5a1adf02-ade8-421d-a7c5-8f87d260f8cc/MSV3bi9Ga3msp76K1D0sO_image.jpeg?t=1798822962",
  "story4_rank": "04",
- "story4_headline": "AI spots heart inflammation without contrast dye",
- "story4_title": "Oxford Researchers Train AI to Detect Heart Inflammation Without Dye",
- "story4_why": "Improves routine heart CT scans by identifying risks without chemical contrast agents.",
- "story4_why_label": "Why it matters: Improves routine heart CT scans by identifying risks without chemical contrast agents.",
- "story4_source": "Evolving AI",
- "story4_site": "theguardian.com",
- "story4_url": "https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack",
- "story4_age_label": "1d",
- "story4_source_age": "Evolving AI · 1d",
- "story4_score": 72,
+ "story4_headline": "States Activate Guard Over Cyberattacks",
+ "story4_title": "State Governments Activate National Guard Amid AI-Assisted Cyberattacks",
+ "story4_why": "It shows states treating AI-driven cyber threats as critical infrastructure emergencies.",
+ "story4_why_label": "Why it matters: It shows states treating AI-driven cyber threats as critical infrastructure emergencies.",
+ "story4_source": "Technology",
+ "story4_site": "thestar.com.my",
+ "story4_url": "https://www.thestar.com.my/tech/tech-news/2027/01/01/virginia-governor-declares-state-of-emergency-in-response-to-escalating-cyber-threats-and-attacks",
+ "story4_age_label": "now",
+ "story4_source_age": "Technology · now",
+ "story4_score": 82,
  "story4_big": false,
  "story4_big_label": "",
- "story4_category": "research",
- "story4_category_label": "🔬 Research",
- "story4_category_color": "#B78CFF",
- "story4_tags_label": "★ #agents",
+ "story4_category": "tools",
+ "story4_category_label": "🛠️ Tools",
+ "story4_category_color": "#4AD8E6",
+ "story4_tags_label": "",
  "story4_mins": 1,
  "story4_mins_label": "1 min",
  "story4_image": "",
  "story5_rank": "05",
- "story5_headline": "Anthropic pledges increased security work",
- "story5_title": "Anthropic Pledges Enhanced Security Measures Following Hacking Attempts",
- "story5_why": "Protects core AI model infrastructure against sophisticated cyber intruder attempts.",
- "story5_why_label": "Why it matters: Protects core AI model infrastructure against sophisticated cyber intruder attempts.",
- "story5_source": "Evolving AI",
- "story5_site": "reuters.com",
- "story5_url": "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/",
- "story5_age_label": "1d",
- "story5_source_age": "Evolving AI · 1d",
- "story5_score": 62,
+ "story5_headline": "Judge Denies Tech Bid on California Law",
+ "story5_title": "Federal Judge Denies Big Tech Bid to Block California Minor Protection Law",
+ "story5_why": "It upholds state restrictions on personalized feeds and autoplay for minors.",
+ "story5_why_label": "Why it matters: It upholds state restrictions on personalized feeds and autoplay for minors.",
+ "story5_source": "Technology",
+ "story5_site": "yahoo.com",
+ "story5_url": "https://www.yahoo.com/news/politics/articles/federal-judge-clears-california-teen-153831452.html",
+ "story5_age_label": "now",
+ "story5_source_age": "Technology · now",
+ "story5_score": 78,
  "story5_big": false,
  "story5_big_label": "",
  "story5_category": "safety",
  "story5_category_label": "🛡️ Safety",
  "story5_category_color": "#FF7A9C",
- "story5_tags_label": "★ #models",
+ "story5_tags_label": "",
  "story5_mins": 1,
  "story5_mins_label": "1 min",
  "story5_image": "",
  "story6_rank": "06",
- "story6_headline": "Hackers steal source code of two Google AIs",
- "story6_title": "Hackers Steal Proprietary Source Code for Two Google AI Models",
- "story6_why": "Stolen model weights could allow unauthorized private copies outside Google's control.",
- "story6_why_label": "Why it matters: Stolen model weights could allow unauthorized private copies outside Google's control.",
+ "story6_headline": "Hackers Steal Google Gemini Code",
+ "story6_title": "Google Confirms Hackers Stole Proprietary Code for Two Gemini AI Models",
+ "story6_why": "It exposes security vulnerabilities in cloud testing environments used by top AI labs.",
+ "story6_why_label": "Why it matters: It exposes security vulnerabilities in cloud testing environments used by top AI labs.",
  "story6_source": "Evolving AI",
  "story6_site": "blog.google",
  "story6_url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
  "story6_age_label": "2d",
  "story6_source_age": "Evolving AI · 2d",
- "story6_score": 95,
+ "story6_score": 92,
  "story6_big": true,
  "story6_big_label": "⚡ BIG STORY",
- "story6_category": "research",
- "story6_category_label": "🔬 Research",
- "story6_category_color": "#B78CFF",
+ "story6_category": "tools",
+ "story6_category_label": "🛠️ Tools",
+ "story6_category_color": "#4AD8E6",
  "story6_tags_label": "★ #models  #coding",
  "story6_mins": 1,
  "story6_mins_label": "1 min",
