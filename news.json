@@ -368,7 +368,7 @@
  "status_label": "Back at 6 am",
  "state": "sleepy",
  "byte_state": "sleepy",
- "byte_line": "Byte is asleep… 🌙",
+ "byte_line": "Antenna off, dreams on ✨",
  "count_new": 12,
  "count_label": "12 new stories",
  "count_pill": "🌙 Back at 6 am",
@@ -688,7 +688,7 @@
   }
  ],
  "updated_at": 1798801814393,
- "updated_label": "23:41 IST",
+ "updated_label": "00:11 IST",
  "story1_rank": "01",
  "story1_headline": "Anthropic catches SpaceX copying Claude",
  "story1_title": "Anthropic Reportedly Catches SpaceX Copying Claude to Train Grok",
